@@ -55,6 +55,34 @@ src = "GenshinImpact.exe"
 
 每个覆盖项可填写 `channel`、`install_kind` 或两者。安装方式使用 `files`、`sophon`、`archive` 或 `installer`。同时命中时，双条件优先于单条件，最高优先级有多条命中就终止发布。生成目标时会核对直装文件表或 Sophon 全量索引中的精确路径与非零大小，归档和向导要求入口与适配器验收的路径一致。解析后的路径写入目标清单的 `entry`，供安装验收和启动共用。
 
+## 手动风控处理
+
+用户在 **游戏设置 → 安装 → 风控处理** 中预览、应用整套或还原整套。规则使用有序的 `[[risk_control.rules]]` 表数组。所有 `path` 都相对于收据中的游戏目录，即使主程序在深层目录，`./Hello.exe` 也位于游戏根。省略 `risk_control` 或设置 `rules = []` 表示无规则。每条规则都可以用字符串数组 `channels`、`qualities`、`versions` 筛选，三项同时匹配才生效。版本与已安装版本精确比较，旧安装也可手动处理。
+
+| `action` | 声明与效果 |
+| --- | --- |
+| `disable` | 指定 `path`，将原名改为同目录的 `<原名>.disable`。重名会报告冲突。 |
+| `install` | 指定 `path`、`url`、字节数 `size`、64 位小写十六进制 `sha256`。资源作者须提供可核验来源的 HTTPS 地址，测试可用字面回环 HTTP。客户端校验通过后写入，已有文件会保留原件。 |
+| `middleware` | 可写 `required = false` 仅提示 Mod 管理尚未支持。默认必需，只要命中就阻止整套应用。 |
+| `launcher` | 指定 Windows 包装程序的 `path`，每套只允许一个。可来自游戏自身或同套 `install`。应用后，运行时向包装程序传入游戏路径和原参数，沿用游戏的 Wine/Proton 环境以及用户的外层包装。缺少前置时在设置中提示处理。 |
+| `set_field` | 指定 UTF-8 文件的 `path`、`format`（`json` 或 `toml`）、`key_path`、`from` 和 `to`。键路径接受字段名和从 0 开始的数组下标。原值与类型均须匹配。 |
+| `replace_text` | 指定 UTF-8 文件的 `path`、字符串 `from` 和 `to`。`match` 为 `whole_line`（默认）或 `literal`，`expected_matches` 默认为 1。命中次数与声明不符时整套报错。 |
+
+例如，资源作者可以声明只在样例版本修改一个字段。其他键、空白和换行保留。
+
+```toml
+[[risk_control.rules]]
+action = "set_field"
+versions = ["1.2.3"]
+path = "./settings.json"
+format = "json"
+key_path = ["ABC"]
+from = "123"
+to = "456"
+```
+
+预览显示命中顺序、文件、下载量和启动前置。安装游戏与普通启动均不会自动应用文件规则。应用后由本地回执固定启动前置和文件结果，游戏校验接受已登记的变更。还原可在资源下线后执行，已被玩家改动的文件会报告冲突并保留现场。测试包装器只用于验收调用顺序，登记正式前置需要核实相应游戏版本、工具来源和文件摘要。
+
 ## 通用安装清单
 
 - **[索引示例](../Game/Wuthering%20Waves/manifests/index.json)**：顶层严格使用 `schema: 2`、`type: "game-install"`、`gameId` 和 `releases`。`gameId` 与配置和交付单一致。每条 `releases` 含 `selection`、`path`、`sha256`；同一渠道和画质只能登记一条，目标路径不可重复。`path` 从游戏包根计算，且必须在 `manifests/releases/` 中；摘要必须与 `package.json` 完全一致。`releases: []` 表示只有游戏资料。

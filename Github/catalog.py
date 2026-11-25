@@ -10,6 +10,7 @@ from pathlib import Path
 from .client_data import CATALOG, entry, json_bytes, write_descriptor
 from .main_routine import verified_entry
 from .publisher import name
+from .wuthering_waves.rules import risk_actions
 
 
 # 维护索引与安装索引分名，避免把尚无执行能力的发行数据交给客户端。
@@ -69,6 +70,8 @@ def write_install_catalog(stage, config, releases=()):
     entries = {}
     for release, selection, relative in checked_releases(releases):
         # 目标表单独固定身份；另一区服即使版本相同也不能被替换使用。
+        # 发布前对当前安装选择验证整套规则；实际执行仍由玩家在桌面端确认。
+        risk_actions(config, selection)
         executable = verified_entry(stage, config.get("main_routine", {}), release)
         target = {"schema": 1, "type": "game-install-target", "gameId": game_id,
                   "selection": selection, "entry": executable, "assets": release.assets, "install": release.install}
