@@ -1,5 +1,5 @@
 # 本文件的版本用于资源维护；游戏版本每次从对应渠道的正式发布索引读取。
-version = 1
+version = "1.0.1"
 
 type = "game"
 id = "wuthering-waves"
@@ -22,9 +22,9 @@ UHD = "超高清画质"
 [risk_control]
 rules = []
 
-# 登记游戏主程序的相对路径，若为空则由用户现在决定。若索引中没有主程序，则无法启动游戏。
+# 主程序相对于安装收据中的游戏目录，文件名包含在 src 中。
 [main_routine]
-src = ""
+src = "Client/Binaries/Win64/Client-Win64-Shipping.exe"
 
 # 同一列表只包含同渠道的官方索引镜像。文件 CDN、分包和清单摘要由索引发布。
 [channels.cn]

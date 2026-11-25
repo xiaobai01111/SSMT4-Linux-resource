@@ -64,8 +64,6 @@ def target(channel, release):
     request = Request(root + "game_files", headers={"Accept-Encoding": "identity", "User-Agent": "SSMT4-Linux"})
     files = assets_from_index(root, request_bytes(request), md5(info["gameFilesMd5"]))
     entry = release.details["entry"]
-    if not any(item["path"] == entry and item["size"] > 0 for item in files):
-        raise ValueError("终末地完整文件表未登记正式启动入口")
     return InstallRelease(channel, "", formal["version"], entry, files, {"kind": "files"})
 
 

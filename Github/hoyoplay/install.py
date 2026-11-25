@@ -1,8 +1,6 @@
 """将官方 Sophon 全量索引交付给客户端，不把旧版归档冒充当前版本。"""
 
-import hashlib
 import shutil
-import subprocess
 from dataclasses import dataclass, field
 from pathlib import Path
 from urllib.request import Request
@@ -10,21 +8,16 @@ from urllib.request import Request
 from ..catalog import InstallRelease
 from ..client_data import entry
 from ..publisher import md5, public_url, request_bytes
-
-
-# 下载的是已定版构建索引，不是游戏分块；交付预算与客户端资源包约束一致。
-LIMIT = 32 << 20
+from .manifest_entry import LIMIT, manifest_bytes
 
 
 def checked_manifest(path, length, digest):
-    # 独立限制 zstd 的窗口和输出；超出官方长度时终止，不等待继续展开。
-    command = ("zstd", "-qdc", "--memory=32MB", "--", str(path))
-    with subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as proc:
-        data = proc.stdout.read(length + 1)
-        if len(data) > length:
-            proc.kill()
-            return False
-        return proc.wait() == 0 and len(data) == length and hashlib.md5(data, usedforsecurity=False).hexdigest() == digest
+    # 损坏的缓存可由正式发布源重新取得，磁盘和工具错误交由上层报告。
+    try:
+        manifest_bytes(path, length, digest)
+        return True
+    except ValueError:
+        return False
 
 
 def fetch_manifest(destination, info):

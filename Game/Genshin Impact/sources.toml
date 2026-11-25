@@ -1,9 +1,17 @@
 # 资源配置版本。正式游戏版本来自各渠道的 HoYoPlay 分支。
-version = 1
+version = "1.0.1"
 type = "game"
 id = "genshin-impact"
 game = "原神"
 default_channel = "cn"
+
+# 主程序相对于安装收据中的游戏目录，文件名包含在 src 中。
+[main_routine]
+src = "YuanShen.exe"
+
+[[main_routine.overrides]]
+channel = "global"
+src = "GenshinImpact.exe"
 
 [entrypoints]
 catalog = "manifests/index.json"

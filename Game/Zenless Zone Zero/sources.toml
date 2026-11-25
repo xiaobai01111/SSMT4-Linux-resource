@@ -1,9 +1,13 @@
 # 资源配置版本。正式游戏版本及可用的场景组件来自 HoYoPlay 构建。
-version = 1
+version = "1.0.1"
 type = "game"
 id = "zenless-zone-zero"
 game = "绝区零"
 default_channel = "cn"
+
+# 主程序相对于安装收据中的游戏目录，文件名包含在 src 中。
+[main_routine]
+src = "ZenlessZoneZero.exe"
 
 [entrypoints]
 catalog = "manifests/index.json"

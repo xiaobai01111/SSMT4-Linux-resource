@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .client_data import CATALOG, entry, json_bytes, write_descriptor
+from .main_routine import verified_entry
 from .publisher import name
 
 
@@ -63,13 +64,14 @@ def checked_releases(releases):
         yield release, selection, relative
 
 
-def write_install_catalog(stage, game_id, releases=()):
+def write_install_catalog(stage, config, releases=()):
+    game_id = config["id"]
     entries = {}
     for release, selection, relative in checked_releases(releases):
         # 目标表单独固定身份；另一区服即使版本相同也不能被替换使用。
+        executable = verified_entry(stage, config.get("main_routine", {}), release)
         target = {"schema": 1, "type": "game-install-target", "gameId": game_id,
-                  "selection": selection, "entry": release.entry, "assets": release.assets,
-                  "install": release.install}
+                  "selection": selection, "entry": executable, "assets": release.assets, "install": release.install}
         path = stage / relative
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(json_bytes(target))
@@ -145,6 +147,6 @@ def publish(config_path, destination, adapter):
         channels = write_publisher_index(config, stage, load_channel)
         # 只有适配器提供可验证的首装目标时，客户端才显示下载入口。
         releases, extra = install_targets(stage, channels) if install_targets else ((), ())
-        manifests = write_install_catalog(stage, config["id"], releases)
+        manifests = write_install_catalog(stage, config, releases)
         write_descriptor(config_path, stage, [*manifests, *extra])
     return destination

@@ -131,8 +131,6 @@ def channel_installs(stage, identity, formal):
     version = formal["version"]
     for quality, reference in formal["qualities"].items():
         files = checked_files(stage, reference, (game, channel, quality, "formal", version))
-        if not any(row["path"] == LAUNCH_ENTRY for row in files):
-            raise ValueError("正式发布缺少启动入口")
         assets = [install_asset(row, cdns) for row in files]
         yield InstallRelease(channel, quality, version, LAUNCH_ENTRY, assets, {"kind": "files"})
 
@@ -153,5 +151,5 @@ def publish(config_path, destination, cache):
             raise ValueError("资源包没有配置渠道")
         index = {"schema": 1, "game": PUBLISHER_GAME, "channels": channels}
         (stage / PUBLISHER_INDEX).write_bytes(json_bytes(index))
-        manifests = write_install_catalog(stage, config["id"], install_releases(stage, index))
+        manifests = write_install_catalog(stage, config, install_releases(stage, index))
         write_descriptor(config_path, stage, manifests)

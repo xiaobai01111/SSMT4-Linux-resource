@@ -84,7 +84,7 @@ class CatalogTests(unittest.TestCase):
         assets = [{"path": "Install.exe", "urls": ["https://cdn.example/Install.exe"], "size": 1,
                    "hash": {"sha256": "a" * 64}}]
         release = catalog.InstallRelease("", "", "1.0", "Install.exe", assets, {"kind": "files"})
-        catalog.write_install_catalog(stage, "other-game", [release])
+        catalog.write_install_catalog(stage, {"id": "other-game"}, [release])
         index = json.loads((stage / "index.json").read_bytes())
         [ref] = index["releases"]
         selection = {"channel": "", "quality": "", "version": "1.0"}
@@ -96,4 +96,4 @@ class CatalogTests(unittest.TestCase):
                                              "selection": selection, "entry": "Install.exe", "assets": assets,
                                              "install": {"kind": "files"}})
         with self.assertRaisesRegex(ValueError, "重复"):
-            catalog.write_install_catalog(stage, "other-game", [release, release])
+            catalog.write_install_catalog(stage, {"id": "other-game"}, [release, release])

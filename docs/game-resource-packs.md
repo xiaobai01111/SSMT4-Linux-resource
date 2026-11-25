@@ -40,6 +40,21 @@ python3 -B -m Github update --game wuthering-waves
 
 `default_channel`、`default_quality` 指向默认选择键，省略等同于空值；非空默认渠道要在 `[channels.<键>]` 声明。`[channels.<键>].name` 和 `[quality_names]` 提供显示标签，[鸣潮配置](../Game/Wuthering%20Waves/sources.toml) 有完整示例。发行商入口字段可放在渠道表供发布端使用，客户端不会据此执行请求或推断可安装版本。
 
+## 声明主程序
+
+`[main_routine].src` 是含文件名的完整相对路径，由安装收据中的游戏目录解析。若 `src = "1/2/3/4/5/6.exe"`，默认位置为 `$HOME/.SSMT4-Linux/Game/<taskid>/<游戏目录>/1/2/3/4/5/6.exe`，主程序名为 `6.exe`。迁移数据目录后以新位置为准。旧资源未声明或默认值为空时沿用发行适配器的 `entry`。用户手动指定的主程序仍优先。
+
+```toml
+[main_routine]
+src = "YuanShen.exe"
+
+[[main_routine.overrides]]
+channel = "global"
+src = "GenshinImpact.exe"
+```
+
+每个覆盖项可填写 `channel`、`install_kind` 或两者。安装方式使用 `files`、`sophon`、`archive` 或 `installer`。同时命中时，双条件优先于单条件，最高优先级有多条命中就终止发布。生成目标时会核对直装文件表或 Sophon 全量索引中的精确路径与非零大小，归档和向导要求入口与适配器验收的路径一致。解析后的路径写入目标清单的 `entry`，供安装验收和启动共用。
+
 ## 通用安装清单
 
 - **[索引示例](../Game/Wuthering%20Waves/manifests/index.json)**：顶层严格使用 `schema: 2`、`type: "game-install"`、`gameId` 和 `releases`。`gameId` 与配置和交付单一致。每条 `releases` 含 `selection`、`path`、`sha256`；同一渠道和画质只能登记一条，目标路径不可重复。`path` 从游戏包根计算，且必须在 `manifests/releases/` 中；摘要必须与 `package.json` 完全一致。`releases: []` 表示只有游戏资料。
