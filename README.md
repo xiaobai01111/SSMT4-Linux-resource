@@ -5,6 +5,12 @@
  'DXVK' 该目录存放DXVK家族URL的配置信息
 
 
+## 3DMigoto 资源来源
+
+[`3DMigoto/sources.toml`](3DMigoto/sources.toml) 登记 XXMI 公共运行库，以及 GIMI、SRMI、WWMI、ZZMI、HIMI、EFMI 导入器。各包按自己的 GitHub Release 标签匹配 Windows x86_64 ZIP 附件；不在本仓库镜像归档，也不包含 SSMT4 的 Bridge。
+
+资源检测会自动发现这份一级目录清单，无须更改总索引。清单只声明来源，包下载、安装和游戏启动由客户端处理。
+
 ## 游戏清单更新
 
 `Game/<游戏目录>/` 使用统一的 [目录、字段和安装清单协议](docs/game-resource-packs.md)。客户端按固定 Git 提交和 `manifests/package.json` 校验数据，只解析规范安装清单；`Github/` 中的发布工具负责转换各发行商的原始数据，不在客户端执行。

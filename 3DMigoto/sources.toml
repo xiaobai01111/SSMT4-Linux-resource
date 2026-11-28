@@ -1,0 +1,59 @@
+# XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
+version = 1
+
+[[sources]]
+id = "xxmi-libs"
+name = "XXMI Libraries"
+provider = "github_releases"
+repo = "SpectrumQT/XXMI-Libs-Package"
+[sources.assets]
+x86_64 = ["XXMI-PACKAGE-{tag}.zip"]
+
+[[sources]]
+id = "gimi"
+name = "GIMI"
+provider = "github_releases"
+repo = "SilentNightSound/GIMI-Package"
+[sources.assets]
+x86_64 = ["GIMI-PACKAGE-{tag}.zip"]
+
+[[sources]]
+id = "srmi"
+name = "SRMI"
+provider = "github_releases"
+repo = "SpectrumQT/SRMI-Package"
+# 仓库已更名，正式发行附件仍使用 SRMI-TEST 前缀。
+[sources.assets]
+x86_64 = ["SRMI-TEST-PACKAGE-{tag}.zip"]
+
+[[sources]]
+id = "wwmi"
+name = "WWMI"
+provider = "github_releases"
+repo = "SpectrumQT/WWMI-Package"
+[sources.assets]
+x86_64 = ["WWMI-PACKAGE-{tag}.zip"]
+
+[[sources]]
+id = "zzmi"
+name = "ZZMI"
+provider = "github_releases"
+repo = "leotorrez/ZZMI-Package"
+[sources.assets]
+x86_64 = ["ZZMI-PACKAGE-{tag}.zip"]
+
+[[sources]]
+id = "himi"
+name = "HIMI"
+provider = "github_releases"
+repo = "leotorrez/HIMI-Package"
+[sources.assets]
+x86_64 = ["HIMI-PACKAGE-{tag}.zip"]
+
+[[sources]]
+id = "efmi"
+name = "EFMI"
+provider = "github_releases"
+repo = "SpectrumQT/EFMI-Package"
+[sources.assets]
+x86_64 = ["EFMI-PACKAGE-{tag}.zip"]
