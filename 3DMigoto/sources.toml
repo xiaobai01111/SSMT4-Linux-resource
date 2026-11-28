@@ -1,5 +1,5 @@
 # XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
-version = 1
+version = 2
 
 [[sources]]
 id = "xxmi-libs"
@@ -12,6 +12,7 @@ x86_64 = ["XXMI-PACKAGE-{tag}.zip"]
 [[sources]]
 id = "gimi"
 name = "GIMI"
+game_id = "genshin-impact"
 provider = "github_releases"
 repo = "SilentNightSound/GIMI-Package"
 [sources.assets]
@@ -20,6 +21,7 @@ x86_64 = ["GIMI-PACKAGE-{tag}.zip"]
 [[sources]]
 id = "srmi"
 name = "SRMI"
+game_id = "honkai-star-rail"
 provider = "github_releases"
 repo = "SpectrumQT/SRMI-Package"
 # 仓库已更名，正式发行附件仍使用 SRMI-TEST 前缀。
@@ -29,6 +31,7 @@ x86_64 = ["SRMI-TEST-PACKAGE-{tag}.zip"]
 [[sources]]
 id = "wwmi"
 name = "WWMI"
+game_id = "wuthering-waves"
 provider = "github_releases"
 repo = "SpectrumQT/WWMI-Package"
 [sources.assets]
@@ -37,6 +40,7 @@ x86_64 = ["WWMI-PACKAGE-{tag}.zip"]
 [[sources]]
 id = "zzmi"
 name = "ZZMI"
+game_id = "zenless-zone-zero"
 provider = "github_releases"
 repo = "leotorrez/ZZMI-Package"
 [sources.assets]
@@ -45,6 +49,7 @@ x86_64 = ["ZZMI-PACKAGE-{tag}.zip"]
 [[sources]]
 id = "himi"
 name = "HIMI"
+game_id = "honkai-impact-3rd"
 provider = "github_releases"
 repo = "leotorrez/HIMI-Package"
 [sources.assets]
@@ -53,6 +58,7 @@ x86_64 = ["HIMI-PACKAGE-{tag}.zip"]
 [[sources]]
 id = "efmi"
 name = "EFMI"
+game_id = "arknights-endfield"
 provider = "github_releases"
 repo = "SpectrumQT/EFMI-Package"
 [sources.assets]

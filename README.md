@@ -9,7 +9,9 @@
 
 [`3DMigoto/sources.toml`](3DMigoto/sources.toml) 登记 XXMI 公共运行库，以及 GIMI、SRMI、WWMI、ZZMI、HIMI、EFMI 导入器。各包按自己的 GitHub Release 标签匹配 Windows x86_64 ZIP 附件；不在本仓库镜像归档，也不包含 SSMT4 的 Bridge。
 
-资源检测会自动发现这份一级目录清单，无须更改总索引。清单只声明来源，包下载、安装和游戏启动由客户端处理。
+每个导入器的 `game_id` 引用 `Game/<游戏目录>/sources.toml` 的顶层 `id`，表示该包对应的游戏，不使用目录名或发行商的渠道标识。未登记的游戏不声明导入器支持；`xxmi-libs` 是公共依赖，不填 `game_id`。
+
+资源检测会自动发现这份一级目录清单，无须在总索引逐条登记；更新已有清单时需同时提高子清单和总索引版本。包下载、安装和游戏启动由客户端处理。
 
 ## 游戏清单更新
 
