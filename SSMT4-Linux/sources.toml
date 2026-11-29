@@ -1,8 +1,14 @@
 # 程序发布源独立于资源总索引。每个来源按照自己的发布响应提取版本。
-version = 1
+version = "1.0.0"
 
 [[sources]]
 name = "SSMT4-Linux"
 release_url = "https://api.github.com/repos/xiaobai01111/SSMT4-Linux/releases/latest"
 tag_pointer = "/tag_name"
 page_url = "https://github.com/xiaobai01111/SSMT4-Linux/releases"
+
+[Release.Notes]
+body = """
+- 在「设置 → 运维 → 版本检测」比较当前程序与发布标签，有新版时可打开发布页。
+- 在「设置 → 运维 → 资源检测」检查并更新已登记的资源清单。
+"""

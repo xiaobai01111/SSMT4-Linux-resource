@@ -5,6 +5,12 @@
  'DXVK' 该目录存放DXVK家族URL的配置信息
 
 
+## 程序发布
+
+[`SSMT4-Linux/sources.toml`](SSMT4-Linux/sources.toml) 的顶层 `version` 是不带 `v` 的 SemVer 字符串，例如 `"1.0.0"`。`[Release.Notes].body` 填写本版面向用户的 Markdown 正文，可使用 TOML 多行字符串。它不是普通资源清单，不需要为此修改资源总索引。
+
+先提交并推送这份清单，再在主仓库的 `release-resource.rev` 中记录该提交的完整 SHA。主仓库以 `v<version>` 标签发布，说明取自同一提交；未提交的清单编辑不会进入构建。
+
 ## 3DMigoto 资源来源
 
 [`3DMigoto/sources.toml`](3DMigoto/sources.toml) 登记 XXMI 公共运行库，以及 GIMI、SRMI、WWMI、ZZMI、HIMI、EFMI 导入器。各包按自己的 GitHub Release 标签匹配 Windows x86_64 ZIP 附件；不在本仓库镜像归档，也不包含 SSMT4 的 Bridge。
