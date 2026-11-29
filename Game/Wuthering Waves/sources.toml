@@ -1,5 +1,5 @@
 # 本文件的版本用于资源维护；游戏版本每次从对应渠道的正式发布索引读取。
-version = "1.0.2"
+version = "1.0.0"
 
 type = "game"
 id = "wuthering-waves"

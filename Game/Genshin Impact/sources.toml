@@ -1,5 +1,5 @@
 # 资源配置版本。正式游戏版本来自各渠道的 HoYoPlay 分支。
-version = "1.0.2"
+version = "1.0.0"
 type = "game"
 id = "genshin-impact"
 game = "原神"

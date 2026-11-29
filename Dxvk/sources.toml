@@ -1,5 +1,5 @@
 # 默认来源使用上游发布的二进制包。匹配规则按顺序尝试。
-version = 1
+version = "1.0.0"
 
 [[sources]]
 id = "dxvk-gplasync"

@@ -1,5 +1,5 @@
 # 两个站点的网络地址、下载边界与游戏映射随资源发布；不登记用户凭据。
-version = 2
+version = "1.0.0"
 nexus_account_url = "https://www.nexusmods.com/users/myaccount?tab=api%20access"
 
 [gamebanana]

@@ -1,5 +1,5 @@
 # 资源配置版本。正式游戏版本及可用的场景组件来自 HoYoPlay 构建。
-version = "1.0.2"
+version = "1.0.0"
 type = "game"
 id = "zenless-zone-zero"
 game = "绝区零"
