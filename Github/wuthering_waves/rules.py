@@ -13,6 +13,7 @@ FIELDS = {
     "install": {"path", "url", "size", "sha256"},
     "set_field": {"path", "format", "key_path", "from", "to"},
     "replace_text": {"path", "match", "from", "to", "expected_matches"},
+    "steam_deck": set(),
 }
 
 
@@ -29,18 +30,24 @@ def valid_key(key):
     return isinstance(key, str) or (type(key) is int and key >= 0)
 
 
-def field_rule(rule):
-    keys = rule["key_path"]
+def field_key_path(keys, encoding):
     if not isinstance(keys, list) or not keys or not all(map(valid_key, keys)):
         raise ValueError("set_field 的 key_path 必须是非空键路径")
+    if encoding == "toml" and not isinstance(keys[0], str):
+        raise ValueError("TOML 根字段须为字符串")
+    return keys
+
+
+def field_rule(rule):
     encoding = rule["format"]
     if encoding not in ("json", "toml"):
         raise ValueError("set_field 需要 json 或 toml 格式")
-    if encoding == "toml" and not isinstance(keys[0], str):
-        raise ValueError("TOML 根字段须为字符串")
-    # 保留声明的类型，核心遇到旧值或类型不匹配时报告冲突。
-    return {"action": "set_field", "path": game_path(rule["path"]), "format": encoding,
-            "key_path": keys, "from": rule["from"], "to": rule["to"]}
+    action = {"action": "set_field", "path": game_path(rule["path"]), "format": encoding,
+              "key_path": field_key_path(rule["key_path"], encoding), "to": rule["to"]}
+    # 省略原值只解除值比较；是否存在且类型匹配仍由核心判断。
+    if "from" in rule:
+        action["from"] = rule["from"]
+    return action
 
 
 def text_rule(rule):
@@ -99,9 +106,15 @@ def launcher_rule(rule):
     return {"action": "launcher", "path": game_path(rule["path"])}
 
 
+def steam_deck_rule(_rule):
+    # 启动变量由客户端固定，资源包只声明启用。
+    return {"action": "steam_deck"}
+
+
 def checked_action(rule):
     handlers = {"disable": disable_rule, "set_field": field_rule, "replace_text": text_rule,
-                "install": install_rule, "launcher": launcher_rule, "middleware": middleware_rule}
+                "install": install_rule, "launcher": launcher_rule, "middleware": middleware_rule,
+                "steam_deck": steam_deck_rule}
     try:
         kind = rule["action"]
         unknown = rule.keys() - {"action", "channels", "qualities", "versions"} - FIELDS[kind]

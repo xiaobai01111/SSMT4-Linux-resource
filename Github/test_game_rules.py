@@ -23,7 +23,7 @@ class GameRuleTests(unittest.TestCase):
         launcher = {"action": "launcher", "path": "./Hello.exe", "channels": ["cn"], "versions": ["1"]}
         mod = {"action": "middleware", "required": False}
         setting = {"action": "set_field", "format": "toml", "path": "a.toml",
-                   "key_path": ["video", "rates", 0], "from": 30, "to": 60}
+                   "key_path": ["video", "rates", 0], "from": 0, "to": 60}
         rows = select(DOWNLOAD, launcher, {**launcher, "qualities": ["SD"]}, mod, setting)
         # 安装和前置使用同一游戏根，筛掉不匹配的画质后保持原始顺序。
         kinds = [row["action"] for row in rows]
@@ -35,6 +35,11 @@ class GameRuleTests(unittest.TestCase):
         self.assertTrue(select({"action": "middleware"})[0]["required"])
         with self.assertRaisesRegex(ValueError, "一个启动前置"):
             select(launcher, launcher)
+
+    def test_steam_deck_rejects_environment_parameters(self):
+        # 即使变量名是规定的 SteamOS，资源包也不能自选变量值。
+        with self.assertRaisesRegex(ValueError, "未知风控字段"):
+            select({"action": "steam_deck", "env": {"SteamOS": "0"}})
 
     def test_invalid_download_even_for_other_versions(self):
         # 每个声明先验证再筛选，防止本轮没有命中时掩盖坏地址或摘要。

@@ -1,5 +1,5 @@
 # 本文件的版本用于资源维护；游戏版本每次从对应渠道的正式发布索引读取。
-version = "1.0.0"
+version = "1.0.1"
 
 type = "game"
 id = "wuthering-waves"
@@ -19,10 +19,21 @@ SD = "标准画质"
 HD = "高清画质"
 UHD = "超高清画质"
 
-# 手动风控规则。添加第一条时，删除 rules = []，填好并取消所需模板的注释。
+# 手动风控规则仅在玩家确认后应用。
 [risk_control]
-rules = []
 # 各动作的 path 均相对于游戏根目录。渠道、画质、版本筛选均可省略，写空数组表示不匹配。
+
+# 修改已存在的 SDK 配置中的渠道字段，不创建配置文件或字段。
+[[risk_control.rules]]
+action = "set_field"
+path = "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKConfig.json"
+format = "json"
+key_path = ["KR_ChannelId"]
+to = "205"
+
+# 应用同一套风控规则时，一并启用 Steam Deck 启动默认值。
+[[risk_control.rules]]
+action = "steam_deck"
 
 # 禁用文件，给原名追加 .disable。
 # [[risk_control.rules]]
@@ -50,13 +61,13 @@ rules = []
 # action = "launcher"
 # path = ""  # Windows 包装程序路径。
 
-# 修改 JSON 或 TOML 字段，原值与类型均须匹配。
+# 修改 JSON 或 TOML 的现有同类型字段，可选 from 约束原值。
 # [[risk_control.rules]]
 # action = "set_field"
 # path = ""  # 目标配置文件。
 # format = "json"  # 可填 json 或 toml。
 # key_path = []  # 字段名或数组下标，例如 ["video", "fps"]。
-# from = ""  # 预期原值，保留原类型。
+# from = ""  # 可选：约束预期原值，保留原类型。
 # to = ""  # 要写入的新值。
 
 # 替换 UTF-8 文本，匹配次数须与声明一致。
