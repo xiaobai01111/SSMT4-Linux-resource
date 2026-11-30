@@ -6,27 +6,27 @@
       "selection": {
         "channel": "bilibili",
         "quality": "",
-        "version": "1.7.2"
+        "version": "1.6.0.1605"
       },
-      "sha256": "bcb8620c00095b2d6ea473b30a2002225510a27160fa8230b5ab7c1d608a4328"
+      "sha256": "c35d8abbb858db400cbd071a7930683c95e79913401375092bc3bcde1801296d"
     },
     {
       "path": "manifests/releases/cn/default.quality.json",
       "selection": {
         "channel": "cn",
         "quality": "",
-        "version": "1.7.2"
+        "version": "1.6.0.1604"
       },
-      "sha256": "ee7383045fb1e1a2a89461dcf80f1d697c152f4d8c6dbfffe3bad78620f4ffee"
+      "sha256": "6aad9f13cf6885526f625c96ab64dc51ca25dda8388d777b73b736adfc17e495"
     },
     {
       "path": "manifests/releases/global/default.quality.json",
       "selection": {
         "channel": "global",
         "quality": "",
-        "version": "1.7.2"
+        "version": "1.6.0.1607"
       },
-      "sha256": "a6c33eca1c68b9525b7d1212f76b4d5644be423a568f49cb83f1996f9f356332"
+      "sha256": "3c93bf271dc83a3796cf3961db04b50e02cbdacdc621eed993aa281088c20b7d"
     }
   ],
   "schema": 2,

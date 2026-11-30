@@ -1,12 +1,14 @@
-"""冻结官方启动器的公开入口和从实际 EXE 计算的校验数据。"""
+"""从同一份官方 NSIS 安装包取得下载介质和安装后启动器的独立凭据。"""
 
 import hashlib
+import re
 import struct
+import subprocess
+import tempfile
 from http.client import HTTPException
+from urllib.parse import parse_qs
 from urllib.request import BaseHandler, Request, build_opener
 
-from ..catalog import CHOICE, RESERVED_PATH
-from ..client_data import entry, json_bytes
 from ..publisher import byte_count, https, url_name
 
 CHUNK_SIZE = 1 << 20
@@ -61,61 +63,76 @@ def read_pe_header(response, sha256):
 
 
 def exe_digest(response):
-    if response.status != 200:
-        raise ValueError("官方启动器未返回完整下载响应")
     sha256 = hashlib.sha256()
     size, minimum = read_pe_header(response, sha256)
     # 多读一个字节区分恰好达限的 EXE 和超限响应。
     for chunk in response_chunks(response, MAX_EXE_SIZE - size + 1):
         sha256.update(chunk)
         size += len(chunk)
-    # 定长 HTTP 响应提前断流时，分块 read 可能只返回 EOF。
-    advertised = byte_count(response.headers.get("Content-Length", size))
-    if not all((minimum <= size <= MAX_EXE_SIZE, size == advertised)):
+    if not minimum <= size <= MAX_EXE_SIZE:
         raise ValueError("官方启动器响应长度不完整或超过大小限制")
     return size, sha256.hexdigest()
 
 
-def exe_filename(url):
-    filename = url_name(url)
-    stem = filename.split(".", 1)[0].rstrip()
-    if not all((filename.lower().endswith(".exe"), len(filename) <= 255, not RESERVED_PATH.fullmatch(stem))):
-        raise ValueError("官方启动器响应没有安全的 EXE 文件名")
-    return filename
+def installer_identity(url, effective):
+    # 终态文件名中的游戏、渠道和子渠道必须与所请求版本相同；签名 URL 不进快照。
+    filename = url_name(effective)
+    match = re.fullmatch(r"[\w-]+_v(\d+\.\d+\.\d+\.\d+)_(\d+)_(\d+)_(\w+)\.exe", filename, re.ASCII)
+    if match is None:
+        raise ValueError("无法识别渠道启动器的文件名和构建号")
+    params = parse_qs(https(url).query)
+    for key, value in zip(("channel", "sub_channel", "ta"), match.groups()[1:]):
+        if params.get(key) != [value]:
+            raise ValueError("启动器安装包名称与所选游戏或渠道不符")
+    return filename, match[1]
 
 
-def download_descriptor(url):
+def save_body(response, file):
+    if response.status != 200:
+        raise ValueError("官方启动器未返回完整下载响应")
+    # 带上限流式落盘，确保分块传输也不会绕过大小限制。
+    file.writelines(response_chunks(response, MAX_EXE_SIZE + 1))
+    size = file.tell()
+    if size > MAX_EXE_SIZE or size != byte_count(response.headers.get("Content-Length", size)):
+        raise ValueError("官方启动器响应长度不完整或超过大小限制")
+
+
+def download_installer(url, file):
     initial = https(url)
     request = Request(url, headers={"Accept-Encoding": "identity", "User-Agent": "SSMT4-Linux"})
     try:
-        with build_opener(HttpsOnly).open(request, timeout=20) as response:
-            filename = exe_filename(response.geturl())
-            size, sha256 = exe_digest(response)
+        with build_opener(HttpsOnly).open(request, timeout=30) as response:
+            identity = installer_identity(url, response.geturl())
+            save_body(response, file)
+            return identity
     except (OSError, HTTPException) as error:
-        # CDN 跳转的查询串只用于请求，不写清单或诊断。
+        # 服务端跳转可能携带短期授权，只在错误中显示初始地址的主机与路径。
         raise OSError(f"{initial.hostname}{initial.path} 下载失败（{type(error).__name__}）") from None
-    return {"url": url, "filename": filename, "size": size, "sha256": sha256}
 
 
-def launcher_sources(sources):
-    for channel, source in sources.items():
-        url = source.get("launcher_installer_url")
-        relative = source.get("prefix_launcher", {}).get("installer")
-        if (url, relative) == (None, None):
-            continue
-        # 发布器必须生成配置所引用的正文，不能交付悬空指针。
-        checks = (url, CHOICE.fullmatch(channel), not RESERVED_PATH.fullmatch(channel),
-                  relative == f"manifests/launchers/{channel}.json")
-        if not all(checks):
-            raise ValueError("渠道启动器需同时配置公开下载入口和同名 launchers JSON 路径")
-        yield relative, url
+def installed_digest(path, version, entry):
+    # 向导从版本目录部署根入口。只读取该精确成员，不执行下载的 Windows 代码。
+    member = f"$0/{version.rsplit('.', 1)[0]}/{entry}"
+    with subprocess.Popen(["7z", "x", "-tNsis", "-so", "-spd", path, member],
+                          stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as proc:
+        try:
+            _, digest = exe_digest(proc.stdout)
+        except BaseException:
+            # 输入不是可执行程序或超限时不再读管道，先停解包器再等待退出。
+            proc.kill()
+            raise
+    if proc.returncode:
+        raise ValueError("无法从完整安装包读取启动器入口")
+    return digest
 
 
-def launcher_installers(stage, sources):
-    for relative, url in launcher_sources(sources):
-        data = download_descriptor(url)
-        # 暂存目录对应 manifests/；交付单仍按包根记录路径。
-        manifest = stage / relative.removeprefix("manifests/")
-        manifest.parent.mkdir(exist_ok=True)
-        manifest.write_bytes(json_bytes(data))
-        yield entry(manifest, relative)
+def launcher_release(url, entry):
+    # 临时文件只供本次发布取证，不将安装介质收入资源仓库。
+    with tempfile.NamedTemporaryFile() as file:
+        filename, version = download_installer(url, file)
+        file.seek(0)
+        size, digest = exe_digest(file)
+        return {"version": version, "entry": entry,
+                "asset": {"path": filename, "urls": [url], "size": size, "hash": {"sha256": digest}},
+                "install": {"kind": "installer", "setup": filename,
+                            "entrySha256": installed_digest(file.name, version, entry)}}

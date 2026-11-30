@@ -35,11 +35,11 @@
 
 需要由官方启动器拉起游戏的渠道，可在 `[channels.<渠道>.prefix_launcher]` 声明显示名 `name`、相对于 Wine `C:` 根目录的可执行文件 `path`（用 `/` 分隔），以及可选的安装器描述符 `installer`（包根相对 JSON 路径）。客户端按**已安装渠道**读取，通过同包 `manifests/package.json` 校验描述符；有描述符时可以在应用内手动下载官方安装器，不会自动执行，运行游戏仍使用已安装的启动器。没有描述符时不会打开浏览器，未声明前置启动器的渠道保持原启动方式，完整游戏安装清单及其入口不变。
 
-终末地发布器从渠道的 `launcher_installer_url` 请求官方公开 HTTPS 入口，按下载到的 Windows EXE 生成 `manifests/launchers/<渠道>.json`，记录固定入口 `url`、文件名 `filename`、实测字节数 `size` 与 `sha256`，并纳入交付单。不会归档 EXE 或保存跳转后的临时签名；下载或校验失败时保留旧快照。
+终末地国服官服、B 服和国际服均把各自的官方启动器安装包作为唯一首装下载。用户确认后，在官方向导中把**启动器**装到确认页显示的 `G:\Arknights Endfield`。SSMT4 验收并启动该目录里的 `Launcher.exe`；游戏下载、更新和启动由它负责。已有任务继续使用接单时的清单。
 
 鸣潮各渠道、各版本可在 **游戏设置 → 安装 → 风控处理** 中预览、应用或还原整套。需要支持省略 `set_field` 原值和 `steam_deck` 的 SSMT4-Linux 客户端。应用时将已有 SDK 配置中的 `KR_ChannelId` 设为字符串 `"205"`，并为该游戏启用 `STEAMDECK=1` 和 `SteamOS=1` 启动默认值。缺少配置文件或字段时不会创建它们，整套应用会失败；普通安装和启动不会自行应用。
 
-在本仓库根目录使用 Python 3.11 或更新版本。拉取 HoYoPlay 和终末地资源还需要 `zstd` 和 `openssl`，仅在线发布时使用：
+在本仓库根目录使用 Python 3.11 或更新版本。在线发布时 HoYoPlay 使用 `zstd`，终末地使用支持 NSIS 的 `7z` 读取安装包中启动器的 SHA-256；不执行厂商程序。
 
 ```sh
 python3 -B -m Github update

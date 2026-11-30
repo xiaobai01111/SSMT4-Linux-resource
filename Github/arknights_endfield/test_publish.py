@@ -1,33 +1,22 @@
-"""终末地卷号和官方启动器的离线发布检查。"""
+"""校验启动器专版、独立入口摘要以及实际交付的三服首装目标。"""
 
 import hashlib
 import io
 import json
 import struct
-import tempfile
 import tomllib
 import unittest
-from pathlib import Path
 from unittest.mock import patch
 from urllib.request import Request
 from urllib.response import addinfourl
 
-from Github import catalog
-from Github.arknights_endfield import launcher, publish
-from Github.arknights_endfield.volumes import ordered_parts
+from Github.arknights_endfield import launcher
 from Github.client_data import entry
 from Github.sync import GAME_ROOT
 
 
-STABLE_URL = "https://publisher.example/launcher?appcode=public&channel=1"
-INSTALLER_PATH = "manifests/launchers/official.json"
-
-
-def launcher_response(data, length=None):
-    # 模拟 urllib 跟随跳转后的终态；签名仅出现在这个响应 URL。
-    signed = "https://cdn.example/files/Launcher.exe?auth_key=fixture"
-    headers = {"Content-Length": str(len(data) if length is None else length)}
-    return addinfourl(io.BytesIO(data), headers, signed, code=200)
+STABLE_URL = "https://publisher.example/launcher?ta=endfield&channel=2&sub_channel=2"
+FILENAME = "Vendor_v1.6.0.42_2_2_endfield.exe"
 
 
 def windows_exe():
@@ -39,109 +28,44 @@ def windows_exe():
     return bytes(data)
 
 
-def install_target(channel, release):
-    # 用最小的正式版文件树覆盖安装索引与启动器描述符共存的路径。
-    assets = [{"path": "Game.exe", "size": 1}]
-    return catalog.InstallRelease(channel, "", release.formal["version"], "Game.exe", assets, {"kind": "files"})
-
-
-def volume(number, query=""):
-    # 测试卷名与生产格式相同，查询参数使用不对应实际地址的样例。
-    return {"url": f"https://publisher.example/windows/archive.zip.{number:03}{query}",
-            "md5": "a" * 32, "package_size": "1"}
-
-
-class PublishTests(unittest.TestCase):
-    def test_volumes_are_sorted_and_signatures_do_not_enter_package(self):
-        parts = ordered_parts([volume(2), volume(1, "?auth_key=fixture")])
-        self.assertEqual([part["path"] for part in parts], ["archive.zip.001", "archive.zip.002"])
-        first, second = parts
-        # 有时效的地址只能交付稳定定位信息，普通资源仍可直接下载。
-        self.assertEqual(first["locator"], "https://publisher.example/windows/archive.zip.001")
-        self.assertTrue(first["urlRequiresRefresh"])
-        self.assertNotIn("url", first)
-        self.assertEqual(second["url"], "https://publisher.example/windows/archive.zip.002")
-
-    def test_missing_volume_rejects_release(self):
-        with self.assertRaisesRegex(ValueError, "缺卷"):
-            ordered_parts([volume(1), volume(3)])
-
-
 class LauncherPublishTests(unittest.TestCase):
-    def prepare_snapshot(self):
-        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
-        # 同一候选包含已配置和未配置渠道，捕获意外的额外下载。
-        self.config = root / "sources.toml"
-        self.config.write_text(f'''
-type = "game"
-id = "fixture"
-version = "1.0.0"
-game = "Fixture"
-default_channel = "official"
-[entrypoints]
-catalog = "manifests/index.json"
-icon = "icon.webp"
-[channels.official]
-launcher_installer_url = "{STABLE_URL}"
-[channels.official.prefix_launcher]
-name = "Launcher"
-path = "Launcher.exe"
-installer = "{INSTALLER_PATH}"
-[channels.other]
-''', encoding="utf-8")
-        (root / "icon.webp").write_bytes(b"fixture icon")
-        self.snapshot = root / "manifests"
-        # 官方 EXE 之外的发行商数据全部离线替换。
-        self.opener = self.enterContext(patch.object(launcher, "build_opener")).return_value
-        # 小夹具也必须走多次分块读取（含 DOS stub）。
+    def prepare_download(self, data, length=None):
+        opener = self.enterContext(patch.object(launcher, "build_opener")).return_value
+        # 模拟跟随跳转后的 CDN 响应；签名只用于当次请求，不应出现在交付单。
+        signed = f"https://cdn.example/files/{FILENAME}?auth_key=fixture"
+        headers = {"Content-Length": str(len(data) if length is None else length)}
+        opener.open.return_value = addinfourl(io.BytesIO(data), headers, signed, code=200)
+        # 小块强制覆盖跨块 PE 头与截断边界。
         self.enterContext(patch.object(launcher, "CHUNK_SIZE", 32))
-        self.enterContext(patch.object(publish, "load_channel", return_value=catalog.Channel(
-            {"entry": "Game.exe"}, {"version": "1.0", "protocol": "fixture"})))
-        self.enterContext(patch.object(publish, "target", side_effect=install_target))
+        return opener
 
-    def test_verified_exe_only_adds_configured_launcher_to_delivery(self):
-        self.prepare_snapshot()
+    def test_separate_setup_and_runtime_proofs(self):
         exe = windows_exe()
-        self.opener.open.return_value = launcher_response(exe)
-        publish.publish(self.config, self.snapshot, None)
-
-        # 发布器必须 GET 稳定入口；终态 CDN 地址只用于这次下载。
-        self.opener.open.assert_called_once()
-        request, = self.opener.open.call_args.args
+        opener = self.prepare_download(exe)
+        # 测试输入只含 PE 头；实际发布清单另行交叉核验。
+        with patch.object(launcher, "installed_digest", return_value="f" * 64):
+            media = launcher.launcher_release(STABLE_URL, "Launcher.exe")
+        request, = opener.open.call_args.args
         self.assertEqual((request.get_method(), request.full_url), ("GET", STABLE_URL))
-        # 未配置的并行渠道不应获得描述符，仍在游戏安装索引中发布。
-        manifest = self.snapshot / "launchers/official.json"
-        self.assertEqual(list(manifest.parent.iterdir()), [manifest])
-        content = manifest.read_bytes()
-        self.assertNotIn(b"auth_key", content)
-        self.assertEqual(json.loads(content), {"filename": "Launcher.exe", "url": STABLE_URL,
-                                               "sha256": hashlib.sha256(exe).hexdigest(), "size": len(exe)})
-        files = json.loads((self.snapshot / "package.json").read_bytes())["files"]
-        self.assertIn(entry(manifest, INSTALLER_PATH), files)
-        releases = json.loads((self.snapshot / "index.json").read_bytes())["releases"]
-        self.assertEqual({row["selection"]["channel"] for row in releases}, {"official", "other"})
+        self.assertEqual(media["asset"], {"path": FILENAME, "urls": [STABLE_URL], "size": len(exe),
+                                         "hash": {"sha256": hashlib.sha256(exe).hexdigest()}})
+        self.assertEqual((media["version"], media["entry"]), ("1.6.0.42", "Launcher.exe"))
+        self.assertEqual(media["install"], {"kind": "installer", "setup": FILENAME, "entrySha256": "f" * 64})
 
-    def assert_unpublished(self, response, error):
-        self.opener.open.return_value = response
-        with self.assertRaisesRegex(ValueError, error):
-            publish.publish(self.config, self.snapshot, None)
-        # 正式目录只有完整候选通过后才出现。
-        self.assertFalse(self.snapshot.exists())
-
-    def test_html_does_not_publish_snapshot(self):
-        self.prepare_snapshot()
-        self.assert_unpublished(launcher_response(b"<html>upstream error</html>" * 5), "不是完整的 Windows EXE")
-
-    def test_truncated_exe_does_not_publish_snapshot(self):
-        self.prepare_snapshot()
+    def test_invalid_media_is_rejected_before_extraction(self):
         exe = windows_exe()
-        self.assert_unpublished(launcher_response(exe, len(exe) + 1), "长度")
+        # 三种不同失败：响应被截断、超出下载上限、完整返回了一页 HTML。
+        cases = [(exe, len(exe) + 1, len(exe)), (exe, len(exe), len(exe) - 1), (b"<html>", 6, len(exe))]
+        for data, size, limit in cases:
+            self.prepare_download(data, size)
+            with patch.object(launcher, "MAX_EXE_SIZE", limit), self.assertRaises(ValueError):
+                launcher.launcher_release(STABLE_URL, "Launcher.exe")
 
-    def test_oversized_exe_does_not_publish_snapshot(self):
-        self.prepare_snapshot()
-        exe = windows_exe()
-        self.enterContext(patch.object(launcher, "MAX_EXE_SIZE", len(exe) - 1))
-        self.assert_unpublished(launcher_response(exe), "大小限制")
+    def test_package_for_other_channel_or_game_is_rejected(self):
+        # 通用版与其他渠道的文件即使也是完整安装包也不可发布。
+        for wrong in (FILENAME.replace("_2_2_", "_1_1_"), FILENAME.replace("_endfield", "_official")):
+            with self.subTest(filename=wrong), self.assertRaisesRegex(ValueError, "渠道"):
+                launcher.installer_identity(STABLE_URL, f"https://cdn.example/{wrong}")
 
     def test_insecure_redirect_is_rejected(self):
         # urllib 的标准跳转处理器允许转向 HTTP 和 FTP，发布器在连接前拦截。
@@ -151,11 +75,32 @@ installer = "{INSTALLER_PATH}"
         with self.assertRaisesRegex(ValueError, "HTTPS"):
             handler.ftp_request(Request("ftp://cdn.example/Launcher.exe"))
 
-    def test_resource_points_to_delivered_launcher(self):
-        # 核对实际交付包中有配置指针引用的文件，避免仅测试声明过的摘要。
+    def test_published_choices_only_download_their_own_launcher(self):
         root = GAME_ROOT / "Arknights Endfield"
-        channels = tomllib.loads((root / "sources.toml").read_text(encoding="utf-8"))["channels"]
-        relative = channels["cn"]["prefix_launcher"]["installer"]
+        config = tomllib.loads((root / "sources.toml").read_text())
         files = json.loads((root / "manifests/package.json").read_bytes())["files"]
-        self.assertIn(entry(root / relative, relative), files)
-        self.assertEqual(json.loads((root / relative).read_bytes())["url"], channels["cn"]["launcher_installer_url"])
+        # 从交付单出发，未被索引引用的正确文件不能掩盖用户实际拿到的错误下载。
+        index = config["entrypoints"]["catalog"]
+        self.assertIn(entry(root / index, index), files)
+        refs = json.loads((root / index).read_bytes())["releases"]
+        self.assertCountEqual([r["selection"]["channel"] for r in refs], ["cn", "bilibili", "global"])
+        for ref in refs:
+            key = ref["selection"]["channel"]
+            with self.subTest(channel=key):
+                proof = entry(root / ref["path"], ref["path"])
+                self.assertIn(proof, files)
+                self.assertEqual(proof["sha256"], ref["sha256"])
+                target = json.loads((root / ref["path"]).read_bytes())
+                asset, = target["assets"]
+                # 安装向导与日常执行程序必须分开，以免每次启动都重跑安装。
+                setup = target["install"]
+                self.assertEqual((target["entry"], setup["kind"], setup["setup"]),
+                                 ("Launcher.exe", "installer", asset["path"]))
+                self.assertNotIn("prefix_launcher", config["channels"][key])
+                url = config["channels"][key]["launcher_installer_url"]
+                self.assertEqual(asset["urls"], [url])
+                self.assertEqual(launcher.installer_identity(url, "https://cdn.example/" + asset["path"]),
+                                 (asset["path"], ref["selection"]["version"]))
+                # 两个 SHA 分别绑定安装包和落盘入口，不能把同一校验值填两次。
+                self.assertRegex(setup["entrySha256"], r"^[0-9a-f]{64}$")
+                self.assertNotEqual(setup["entrySha256"], asset["hash"]["sha256"])
