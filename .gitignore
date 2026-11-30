@@ -1,0 +1,13 @@
+# 本地文档和 Python 清单工具的缓存。
+docs/
+__pycache__/
+*.py[cod]
+/.venv/
+.pytest_cache/
+
+# 仅忽略本机环境与日志；游戏清单、图片和压缩索引属于交付内容。
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
