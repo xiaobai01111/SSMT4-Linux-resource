@@ -1,5 +1,5 @@
 # 渠道参数属于 PC 正式服。预下载按各渠道当前正式版另行查询。
-version = "1.0.1"
+version = "1.0.2"
 type = "game"
 id = "arknights-endfield"
 game = "明日方舟：终末地"
@@ -73,12 +73,13 @@ launcher_appcode = "abYeZZ16BPluCFyT"
 channel = 1
 sub_channel = 1
 entry = "Endfield.exe"
+launcher_installer_url = "https://launcher.hypergryph.com/launcher/get_latest_launcher?appcode=abYeZZ16BPluCFyT&channel=1"
 
 # 仅官服通过 Wine 前缀内已安装的官方启动器运行；安装清单的 entry 仍用于核验游戏本体。
 [channels.cn.prefix_launcher]
 name = "鹰角启动器"
 path = "Program Files/Hypergryph Launcher/Launcher.exe"
-website = "https://endfield.hypergryph.com/"
+installer = "manifests/launchers/cn.json"
 
 # B服的发行来源及查询参数，用于生成该渠道的安装清单。
 [channels.bilibili]

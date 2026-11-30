@@ -2,8 +2,8 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "78c7a4085378d76a45aa0de5dd407f176ac7912b413f135113f84aeadabedf51",
-      "size": 3640
+      "sha256": "b7f9cd9df494e5d10a161a052244e0a17edf355e46b8d07619b642e34f1eb661",
+      "size": 3760
     },
     {
       "path": "background.webp",
@@ -34,6 +34,11 @@
       "path": "manifests/releases/global/default.quality.json",
       "sha256": "a6c33eca1c68b9525b7d1212f76b4d5644be423a568f49cb83f1996f9f356332",
       "size": 653357
+    },
+    {
+      "path": "manifests/launchers/cn.json",
+      "sha256": "cf5b19f0d4b700717603bdc12150b939430a03f6b31f5b8b24b84db05e171eae",
+      "size": 277
     }
   ],
   "id": "arknights-endfield",

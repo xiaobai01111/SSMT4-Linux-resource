@@ -65,8 +65,3 @@ def target(channel, release):
     files = assets_from_index(root, request_bytes(request), md5(info["gameFilesMd5"]))
     entry = release.details["entry"]
     return InstallRelease(channel, "", formal["version"], entry, files, {"kind": "files"})
-
-
-def targets(_stage, channels):
-    # 客户端收到统一文件树，不执行厂商脚本或现场解码私有格式。
-    return [target(channel, release) for channel, release in channels.items()], ()

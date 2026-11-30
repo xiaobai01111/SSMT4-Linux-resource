@@ -4,7 +4,8 @@ from urllib.parse import urlencode
 
 from .. import catalog
 from ..publisher import byte_count, document, md5, name, public_url
-from .install import targets
+from .install import target
+from .launcher import launcher_installers
 from .volumes import archives
 
 
@@ -51,5 +52,10 @@ def load_channel(source):
     return catalog.Channel(details, formal, predownload(source, version))
 
 
+def deliver(stage, sources, channels):
+    # 客户端收到统一文件树和经校验的独立启动器描述符，不解析厂商格式。
+    return [target(channel, release) for channel, release in channels.items()], launcher_installers(stage, sources)
+
+
 def publish(config, output, _cache):
-    catalog.publish(config, output, (load_channel, targets))
+    catalog.publish(config, output, (load_channel, deliver))

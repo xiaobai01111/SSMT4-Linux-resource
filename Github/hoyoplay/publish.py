@@ -100,7 +100,7 @@ def publish(config, output, previous):
     def load(source):
         return load_channel(source, combo(combo_url(source)))
 
-    def deliver(stage, channels):
+    def deliver(stage, _sources, channels):
         return targets(stage, channels, previous)
 
     catalog.publish(config, output, (load, deliver))
