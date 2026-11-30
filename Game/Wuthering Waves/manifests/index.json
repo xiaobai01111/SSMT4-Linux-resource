@@ -1,0 +1,88 @@
+{
+  "gameId": "wuthering-waves",
+  "releases": [
+    {
+      "path": "manifests/releases/bilibili/HD.json",
+      "selection": {
+        "channel": "bilibili",
+        "quality": "HD",
+        "version": "3.8.0"
+      },
+      "sha256": "a0277bd71f49b54865cfcfdfeb52fe38cebc33aa02959fd5f2fe4a2bb10f9abb"
+    },
+    {
+      "path": "manifests/releases/bilibili/SD.json",
+      "selection": {
+        "channel": "bilibili",
+        "quality": "SD",
+        "version": "3.8.0"
+      },
+      "sha256": "5732ecc77d300c2370d1852c424c01984bfe86f4fe54900551ba2e9271b5985d"
+    },
+    {
+      "path": "manifests/releases/bilibili/UHD.json",
+      "selection": {
+        "channel": "bilibili",
+        "quality": "UHD",
+        "version": "3.8.0"
+      },
+      "sha256": "37246cd9ced256e7a889a0e24c002c7448c3d024c4cc90878b110837621522d7"
+    },
+    {
+      "path": "manifests/releases/cn/HD.json",
+      "selection": {
+        "channel": "cn",
+        "quality": "HD",
+        "version": "3.8.0"
+      },
+      "sha256": "e25572382d9c53a52eda7eb4030805bad871dfd401960b0da4cf615a758df67c"
+    },
+    {
+      "path": "manifests/releases/cn/SD.json",
+      "selection": {
+        "channel": "cn",
+        "quality": "SD",
+        "version": "3.8.0"
+      },
+      "sha256": "894cfe936e6625ccf4532efa0752148141b7b8e81fbfc8828150d84b1abf08e9"
+    },
+    {
+      "path": "manifests/releases/cn/UHD.json",
+      "selection": {
+        "channel": "cn",
+        "quality": "UHD",
+        "version": "3.8.0"
+      },
+      "sha256": "8ef328c55e1cc73caa701a9ee7c26c1fdc1abb5ec9679b2d1749ad9655182e40"
+    },
+    {
+      "path": "manifests/releases/global/HD.json",
+      "selection": {
+        "channel": "global",
+        "quality": "HD",
+        "version": "3.8.0"
+      },
+      "sha256": "111cdccc819bb1328ccb12d6457fb26714b4337707e68edd0e582a6ca3602fe3"
+    },
+    {
+      "path": "manifests/releases/global/SD.json",
+      "selection": {
+        "channel": "global",
+        "quality": "SD",
+        "version": "3.8.0"
+      },
+      "sha256": "4704fc1dec8d7c821cfe8eb1f3bedc9a46486530f66b1ee3b2e68fc5d2fc58fe"
+    },
+    {
+      "path": "manifests/releases/global/UHD.json",
+      "selection": {
+        "channel": "global",
+        "quality": "UHD",
+        "version": "3.8.0"
+      },
+      "sha256": "1e57df8639bd8a41fd6a279438af54d3c6617a7ab0a3167e5ebfd2e720c8ef2d"
+    }
+  ],
+  "schema": 2,
+  "type": "game-install"
+}

@@ -1,0 +1,29 @@
+{
+  "assets": [],
+  "entry": "BH3.exe",
+  "gameId": "honkai-impact-3rd",
+  "install": {
+    "components": [
+      {
+        "chunkPrefix": "https://autopatchcn.bh3.com/ptpublic/rel/chunk/chunks/cxi8tkx5vdog/20261120/9.2.0/6GhYtIQmPLGm",
+        "manifest": "manifests/sophon/dee7a377dec0f0c8257bf72518ee3530.zst",
+        "unpackedBytes": 252105,
+        "unpackedMd5": "dee7a377dec0f0c8257bf72518ee3530"
+      },
+      {
+        "chunkPrefix": "https://autopatchcn.bh3.com/ptpublic/rel/chunk/chunks/cxi8tkx5vdog/20261120/9.2.0/6GhYtIQmPLGm",
+        "manifest": "manifests/sophon/088e8629b4b8bc21d5a201a628f75545.zst",
+        "unpackedBytes": 4374200,
+        "unpackedMd5": "088e8629b4b8bc21d5a201a628f75545"
+      }
+    ],
+    "kind": "sophon"
+  },
+  "schema": 1,
+  "selection": {
+    "channel": "cn",
+    "quality": "",
+    "version": "9.2.0"
+  },
+  "type": "game-install-target"
+}

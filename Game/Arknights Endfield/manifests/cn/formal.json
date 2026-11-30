@@ -1,0 +1,454 @@
+{
+  "compressedBytes": 66702449825,
+  "format": "zip",
+  "parts": [
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.001",
+      "md5": "bac353198db654c9791254fcc9076c08",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.001",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.002",
+      "md5": "313e061b100038bccb88a568aa66c51a",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.002",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.003",
+      "md5": "d2a103e67fe2757d9292a5ced425da6c",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.003",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.004",
+      "md5": "fcc98d88d7b884d735cf000ffd95744c",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.004",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.005",
+      "md5": "2466e47233e327064e34b6e6947af43a",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.005",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.006",
+      "md5": "c11b08af3b6608a46826ea879f81a423",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.006",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.007",
+      "md5": "fe10a1e2f7adfd4882f069ab8547c510",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.007",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.008",
+      "md5": "e59874ec276868b45ead76588d437984",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.008",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.009",
+      "md5": "621f4e728018bc4c81814c38245b955b",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.009",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.010",
+      "md5": "9bc688c1d48b2bd13785a69486edcf9d",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.010",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.011",
+      "md5": "252c0058e6786a2a0c594e31dc3e12d6",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.011",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.012",
+      "md5": "536b9d3b1bd0066d168f403770505f29",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.012",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.013",
+      "md5": "4f1f407cc01a2623c5c252e8077c6e8b",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.013",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.014",
+      "md5": "e9257bd5f33922832d7b49d484c51efb",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.014",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.015",
+      "md5": "52fdbed9bef5578075180b9314509588",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.015",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.016",
+      "md5": "ae639bceebdf1a77a930658cf3ecd782",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.016",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.017",
+      "md5": "850f8452b356c1564e5408c173119858",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.017",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.018",
+      "md5": "653e70deef31e2e1a70c9a351b14138d",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.018",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.019",
+      "md5": "27fab43a01aeae618064b25b415e5578",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.019",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.020",
+      "md5": "bde0d7f3708d02785b015e1ccf977a56",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.020",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.021",
+      "md5": "a4095d1565d3d567d34d43b1cbead5ca",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.021",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.022",
+      "md5": "0031caaf13fed32da126d297afe85cde",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.022",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.023",
+      "md5": "7fd9292b538d65eee4977f0537147e69",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.023",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.024",
+      "md5": "8683db6e0c63960aef8b40ba47124f4e",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.024",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.025",
+      "md5": "6d5616108c2f8fb4c2667915bcb1d918",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.025",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.026",
+      "md5": "391ac61c2fc6d9ef138171794eb6e495",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.026",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.027",
+      "md5": "25feec31329810d99adffba88a748bde",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.027",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.028",
+      "md5": "333b66adf13b783c07bafc7735306e12",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.028",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.029",
+      "md5": "755d0d5128aa14993283f0572bf6f8ab",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.029",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.030",
+      "md5": "2a1935bcb078877cb691787ea19411d6",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.030",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.031",
+      "md5": "8a16973b53da58b9edfd3db8c3df8f8a",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.031",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.032",
+      "md5": "2b00cd803fcefbdab46f569ed9772d8e",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.032",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.033",
+      "md5": "6f5bbac8aae121c9ce1acebe8c7b83fb",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.033",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.034",
+      "md5": "11ca715f18b28f8f9a0058f29c4870d3",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.034",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.035",
+      "md5": "e8e92bf92530ba4d482a4e8b943cae5a",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.035",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.036",
+      "md5": "b1defd8aa882e1c6ca377ce86d911472",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.036",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.037",
+      "md5": "6028a1175807aaf7d0f087a1e8aedb96",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.037",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.038",
+      "md5": "3990f3526b1e4fee70c808ccd2e885fe",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.038",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.039",
+      "md5": "db45cd0d5b7974911057f0ff7291edad",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.039",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.040",
+      "md5": "b7b008500448e54f204cff992983a07a",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.040",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.041",
+      "md5": "6a841791399a19a3986a95bbc453048e",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.041",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.042",
+      "md5": "a26ade78c920bc359e57a3e85d9a1b21",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.042",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.043",
+      "md5": "b4e31ad63a2c68c242cff0d4216134d8",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.043",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.044",
+      "md5": "779400434ae371242c6920a621276e80",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.044",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.045",
+      "md5": "b75fa6f2feda4586345faade0b8d7081",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.045",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.046",
+      "md5": "438025924027d93961065a9c6de1e127",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.046",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.047",
+      "md5": "13aa1cc2e1b1f8c4e3de2d459dd1d6eb",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.047",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.048",
+      "md5": "43734cae6d4a25ca116f1936ccbeef40",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.048",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.049",
+      "md5": "65218e6477f42cc3f1556810a5afca1a",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.049",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.050",
+      "md5": "b6b8fb519ea8e5458d890ade6ed83e14",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.050",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.051",
+      "md5": "97ac67d9e937b81b34c3191c92dc7f5b",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.051",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.052",
+      "md5": "ee102f9dbb7a76e73873e9540a8974e7",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.052",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.053",
+      "md5": "031a910d715b8697320d99a1ad7e77e6",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.053",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.054",
+      "md5": "2a0171bad516412ad0cd0953693a7b21",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.054",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.055",
+      "md5": "e999cb644dcae5721d6cbfcb42f1a33e",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.055",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.056",
+      "md5": "cdd02b595c070a319e0f8091fdcdef6f",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.056",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.057",
+      "md5": "285b23cc16b909c84083db3a485843e0",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.057",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.058",
+      "md5": "f941bdaa1ba6ff80db35b50ed14bec75",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.058",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.059",
+      "md5": "06d289beeacfc9b0d38f179b3a43507f",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.059",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.060",
+      "md5": "e716ced3c6c089aba1e3cae75daa8634",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.060",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.061",
+      "md5": "9149b2bbe196a06598bca8d9394fd4c4",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.061",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.062",
+      "md5": "af20f136c746c98e3156434d8caa3e9d",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.062",
+      "size": 1073741824,
+      "urlRequiresRefresh": true
+    },
+    {
+      "locator": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/packs/Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.063",
+      "md5": "1e19a688103aad2fda73f4b4d4018460",
+      "path": "Beyond_Release_v1d7-Rel-cn-11793826-1_prod_obt_official.zip.063",
+      "size": 130456737,
+      "urlRequiresRefresh": true
+    }
+  ],
+  "protocol": "split-zip",
+  "reportedUnpackedBytes": 139616630895,
+  "verification": {
+    "fileRoot": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/update/1/1/Windows/1.7.2_78WBZZcd67UWVkuT/files",
+    "gameFilesMd5": "accfe4e3b6af7344fc43b799fe2640bf"
+  },
+  "version": "1.7.2"
+}

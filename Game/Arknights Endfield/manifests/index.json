@@ -1,0 +1,34 @@
+{
+  "gameId": "arknights-endfield",
+  "releases": [
+    {
+      "path": "manifests/releases/bilibili/default.quality.json",
+      "selection": {
+        "channel": "bilibili",
+        "quality": "",
+        "version": "1.7.2"
+      },
+      "sha256": "bcb8620c00095b2d6ea473b30a2002225510a27160fa8230b5ab7c1d608a4328"
+    },
+    {
+      "path": "manifests/releases/cn/default.quality.json",
+      "selection": {
+        "channel": "cn",
+        "quality": "",
+        "version": "1.7.2"
+      },
+      "sha256": "ee7383045fb1e1a2a89461dcf80f1d697c152f4d8c6dbfffe3bad78620f4ffee"
+    },
+    {
+      "path": "manifests/releases/global/default.quality.json",
+      "selection": {
+        "channel": "global",
+        "quality": "",
+        "version": "1.7.2"
+      },
+      "sha256": "a6c33eca1c68b9525b7d1212f76b4d5644be423a568f49cb83f1996f9f356332"
+    }
+  ],
+  "schema": 2,
+  "type": "game-install"
+}

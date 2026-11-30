@@ -1,0 +1,48 @@
+# 两个站点的网络地址、下载边界与游戏映射随资源发布；不登记用户凭据。
+version = "1.0.0"
+nexus_account_url = "https://www.nexusmods.com/users/myaccount?tab=api%20access"
+
+[gamebanana]
+feed_url = "https://gamebanana.com/apiv11/Game/{game}/Subfeed"
+search_url = "https://gamebanana.com/apiv11/Util/Search/Results"
+details_url = "https://gamebanana.com/apiv11/Mod/{item}"
+website_url = "https://gamebanana.com/mods/{item}"
+file_url = "https://gamebanana.com/dl/{file}"
+download_hosts = ["gamebanana.com", "files.gamebanana.com", "filecache{number}.gamebanana.com"]
+
+[nexus]
+search_url = "https://api.nexusmods.com/v3/mods/search"
+details_url = "https://api.nexusmods.com/v3/games/{game}/mods/{item}"
+files_url = "https://api.nexusmods.com/v3/mods/{item}/files"
+versions_url = "https://api.nexusmods.com/v3/mod-files/{file}/versions"
+download_url = "https://api.nexusmods.com/v3/games/{game}/mod-file-versions/{file}/download-link"
+website_url = "https://www.nexusmods.com/games/{game}/mods/{item}"
+download_hosts = ["*.nexus-cdn.com"]
+
+[games.genshin-impact]
+gamebanana = 8552
+nexus = "genshinimpact"
+websites."Nexus Mods" = "https://www.nexusmods.com/games/genshinimpact/mods"
+
+[games.honkai-star-rail]
+gamebanana = 18366
+nexus = "honkaistarrail"
+websites."Nexus Mods" = "https://www.nexusmods.com/games/honkaistarrail/mods"
+
+[games.wuthering-waves]
+gamebanana = 20357
+nexus = "wutheringwaves"
+websites."Nexus Mods" = "https://www.nexusmods.com/games/wutheringwaves/mods"
+
+[games.zenless-zone-zero]
+gamebanana = 19567
+nexus = "zenlesszonezero"
+websites."Nexus Mods" = "https://www.nexusmods.com/games/zenlesszonezero/mods"
+
+[games.honkai-impact-3rd]
+gamebanana = 10349
+
+[games.arknights-endfield]
+gamebanana = 21842
+nexus = "arknightendfield"
+websites."Nexus Mods" = "https://www.nexusmods.com/games/arknightendfield/mods"

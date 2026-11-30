@@ -1,0 +1,51 @@
+# 资源目录
+
+本目录用于存放 SSMT4-Linux 项目所需的资源文件。
+
+各清单的 `sources.toml` 顶层 `version` 使用不带 `v` 的三段版本字符串，例如 `"1.0.0"`，与上游版本及交付清单的 `schema` 分开。
+
+ 'DXVK' 该目录存放DXVK家族URL的配置信息
+
+
+## 程序发布
+
+[`SSMT4-Linux/sources.toml`](SSMT4-Linux/sources.toml) 的顶层 `version` 是不带 `v` 的 SemVer 字符串，例如 `"1.0.0"`。`[Release.Notes].body` 填写本版面向用户的 Markdown 正文，可使用 TOML 多行字符串。它不是普通资源清单，不需要为此修改资源总索引。
+
+先提交并推送这份清单，再在主仓库的 `release-resource.rev` 中记录该提交的完整 SHA。主仓库以 `v<version>` 标签发布，说明取自同一提交；未提交的清单编辑不会进入构建。
+
+## 3DMigoto 资源来源
+
+[`3DMigoto/sources.toml`](3DMigoto/sources.toml) 登记 XXMI 公共运行库，以及 GIMI、SRMI、WWMI、ZZMI、HIMI、EFMI 导入器。各包按自己的 GitHub Release 标签匹配 Windows x86_64 ZIP 附件；不在本仓库镜像归档，也不包含 SSMT4 的 Bridge。
+
+每个导入器的 `game_id` 引用 `Game/<游戏目录>/sources.toml` 的顶层 `id`，表示该包对应的游戏，不使用目录名或发行商的渠道标识。未登记的游戏不声明导入器支持；`xxmi-libs` 是公共依赖，不填 `game_id`。
+
+资源检测会自动发现这份一级目录清单，无须在总索引逐条登记；更新已有清单时需同时提高子清单和总索引版本。包下载、安装和游戏启动由客户端处理。
+
+## Mod 网站来源
+
+[`Mods/sources.toml`](Mods/sources.toml) 登记 GameBanana 和 Nexus Mods 的 API、网页地址、附件下载主机和各游戏在站点内的标识。`games` 的键是游戏资源的稳定 `id`；站点未登记的游戏只显示已有来源。`websites` 可登记只供浏览器打开的其他网站。
+
+首次发布或修改 Mod 清单时，同时提高总索引版本；后续修改还要提高 Mod 清单版本。Nexus API 密钥、网页签发的下载许可只由各客户端处理，不放入资源仓库。
+
+## 游戏清单更新
+
+`Game/<游戏目录>/` 使用统一的 [目录、字段和安装清单协议](https://github.com/xiaobai01111/SSMT4-Linux-resource/blob/9007127d8d082c2a426fe61efc7868fe196eadb5/docs/game-resource-packs.md)。客户端按固定 Git 提交和 `manifests/package.json` 校验数据，只解析规范安装清单；`Github/` 中的发布工具负责转换各发行商的原始数据，不在客户端执行。
+
+游戏图标和背景分别使用 `icon.webp`、`background.webp`，保留原始尺寸，图标无损编码，背景有损压缩。替换素材时在 `sources.toml` 的 `entrypoints` 登记路径。修改配置、图像或安装清单时，同一提交内更新 `manifests/package.json` 中对应的字节数与 SHA-256；离线检查会在发布前核对交付单。
+
+在本仓库根目录使用 Python 3.11 或更新版本。拉取 HoYoPlay 和终末地资源还需要 `zstd` 和 `openssl`，仅在线发布时使用：
+
+```sh
+python3 -B -m Github update
+python3 -B -m Github update --game wuthering-waves
+python3 -B -m Github snapshot --game wuthering-waves --output /tmp/wuwa-snapshot
+python3 -B -m unittest discover -s Github -t . -v
+```
+
+`update` 默认获取全部已登记游戏的远程清单，校验各自的完整候选后与 `Game/<游戏目录>/manifests/` 逐文件比对。仅写入新增或内容改变的文件，移除远程快照不再包含的条目，未变文件不重写。某款游戏拉取或校验失败时保留旧清单、继续处理其他游戏，最后报告失败。`snapshot` 只生成供对比的候选，不修改本地清单。
+
+游戏交付内容有变化时，`update` 将该游戏 `sources.toml` 的补丁版号加一，如 `"1.0.0" → "1.0.1"`，并同步更新交付单中的配置摘要和字节数。相同内容重复运行时保留已有版号。总索引和其他资源各自独立。
+
+统一的 [GitHub Actions 工作流](.github/workflows/game-resources.yml) 每天 00:17 UTC（北京时间 08:17）定时运行一次，也可手动触发。仅默认分支可发布，工作流将有变化的游戏清单与对应配置放在同一提交中。拉取请求只运行离线测试。
+
+接入新游戏时先按协议发布数据；静态包无需修改客户端，也无须登记更新器。若要自动同步上游，在 `Github/` 加入发布端生成器，并在 [UPDATERS](Github/sync.py) 登记稳定 ID、资源目录名和生成函数。生成函数读取来源配置及旧清单缓存，先生成完整候选，再写交付单。

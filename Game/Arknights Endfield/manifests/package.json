@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "path": "sources.toml",
+      "sha256": "045464898dfa42bca7a031414b9beed4eda16e274347629395ec2d5b5eaf98a8",
+      "size": 3362
+    },
+    {
+      "path": "background.webp",
+      "sha256": "1208634254466fd9e423bdffd3f24d41d5315aca4cd88280e21d92bbe911cf17",
+      "size": 1945364
+    },
+    {
+      "path": "icon.webp",
+      "sha256": "0283629d32f40176df61f794f7444f1b287d278378580d9240dd318b181840af",
+      "size": 130234
+    },
+    {
+      "path": "manifests/index.json",
+      "sha256": "590a898a20c2b00d63a2fefe504235b422592090252ae8e7da672c4867c63a05",
+      "size": 901
+    },
+    {
+      "path": "manifests/releases/bilibili/default.quality.json",
+      "sha256": "bcb8620c00095b2d6ea473b30a2002225510a27160fa8230b5ab7c1d608a4328",
+      "size": 671890
+    },
+    {
+      "path": "manifests/releases/cn/default.quality.json",
+      "sha256": "ee7383045fb1e1a2a89461dcf80f1d697c152f4d8c6dbfffe3bad78620f4ffee",
+      "size": 648861
+    },
+    {
+      "path": "manifests/releases/global/default.quality.json",
+      "sha256": "a6c33eca1c68b9525b7d1212f76b4d5644be423a568f49cb83f1996f9f356332",
+      "size": 653357
+    }
+  ],
+  "id": "arknights-endfield",
+  "schema": 1,
+  "type": "game"
+}

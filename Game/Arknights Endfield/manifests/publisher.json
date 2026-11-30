@@ -1,0 +1,37 @@
+{
+  "channels": {
+    "bilibili": {
+      "entry": "Endfield.exe",
+      "formal": {
+        "path": "bilibili/formal.json",
+        "sha256": "547212c1dc180251de8bbc4cbc11ceae4bd05a9c0b2ce3eccf4ebbb17135aa98",
+        "size": 24231,
+        "version": "1.7.2"
+      },
+      "publisherGameId": "6LL0KJuqHBVz33WK"
+    },
+    "cn": {
+      "entry": "Endfield.exe",
+      "formal": {
+        "path": "cn/formal.json",
+        "sha256": "9ec4388b1709cad972c224203bdf35082d09ae767157b55cb37f09f98699b028",
+        "size": 24231,
+        "version": "1.7.2"
+      },
+      "publisherGameId": "6LL0KJuqHBVz33WK"
+    },
+    "global": {
+      "entry": "Endfield.exe",
+      "formal": {
+        "path": "global/formal.json",
+        "sha256": "dc95d9410ab0120a6e6932f596632214e23c5347d1824525011455ec9f9fbd94",
+        "size": 21965,
+        "version": "1.7.2"
+      },
+      "publisherGameId": "YDUTE5gscDZ229CW"
+    }
+  },
+  "gameId": "arknights-endfield",
+  "schema": 1,
+  "type": "game-resource-catalog"
+}

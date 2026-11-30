@@ -1,0 +1,72 @@
+{
+  "files": [
+    {
+      "path": "sources.toml",
+      "sha256": "1a739f5275769e64268559c51791de78604be27642c2e7171617905fdcb1753c",
+      "size": 3972
+    },
+    {
+      "path": "background.webp",
+      "sha256": "4c8d8fa7a37f5dbce178edcc0d2807dfc27334f7b093bde112f5957d4b99ee6d",
+      "size": 379630
+    },
+    {
+      "path": "icon.webp",
+      "sha256": "afefa882cc0966b5e2ea3ea124ec99c8844c4f94f571b741583332784d3da73f",
+      "size": 752810
+    },
+    {
+      "path": "manifests/index.json",
+      "sha256": "4b60430c80c20bd55c696aa59533dc0ebd71d9d0cdf5e6d2a5822cf76c7d6d68",
+      "size": 2411
+    },
+    {
+      "path": "manifests/releases/bilibili/HD.json",
+      "sha256": "a0277bd71f49b54865cfcfdfeb52fe38cebc33aa02959fd5f2fe4a2bb10f9abb",
+      "size": 823822
+    },
+    {
+      "path": "manifests/releases/bilibili/SD.json",
+      "sha256": "5732ecc77d300c2370d1852c424c01984bfe86f4fe54900551ba2e9271b5985d",
+      "size": 823793
+    },
+    {
+      "path": "manifests/releases/bilibili/UHD.json",
+      "sha256": "37246cd9ced256e7a889a0e24c002c7448c3d024c4cc90878b110837621522d7",
+      "size": 824671
+    },
+    {
+      "path": "manifests/releases/cn/HD.json",
+      "sha256": "e25572382d9c53a52eda7eb4030805bad871dfd401960b0da4cf615a758df67c",
+      "size": 756891
+    },
+    {
+      "path": "manifests/releases/cn/SD.json",
+      "sha256": "894cfe936e6625ccf4532efa0752148141b7b8e81fbfc8828150d84b1abf08e9",
+      "size": 756862
+    },
+    {
+      "path": "manifests/releases/cn/UHD.json",
+      "sha256": "8ef328c55e1cc73caa701a9ee7c26c1fdc1abb5ec9679b2d1749ad9655182e40",
+      "size": 757740
+    },
+    {
+      "path": "manifests/releases/global/HD.json",
+      "sha256": "111cdccc819bb1328ccb12d6457fb26714b4337707e68edd0e582a6ca3602fe3",
+      "size": 689642
+    },
+    {
+      "path": "manifests/releases/global/SD.json",
+      "sha256": "4704fc1dec8d7c821cfe8eb1f3bedc9a46486530f66b1ee3b2e68fc5d2fc58fe",
+      "size": 689613
+    },
+    {
+      "path": "manifests/releases/global/UHD.json",
+      "sha256": "1e57df8639bd8a41fd6a279438af54d3c6617a7ab0a3167e5ebfd2e720c8ef2d",
+      "size": 690491
+    }
+  ],
+  "id": "wuthering-waves",
+  "schema": 1,
+  "type": "game"
+}
