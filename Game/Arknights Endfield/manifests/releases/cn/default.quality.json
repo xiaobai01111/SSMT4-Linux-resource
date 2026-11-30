@@ -16,6 +16,7 @@
   "install": {
     "entrySha256": "0e4dacaaa7022c3b93856f762cae4f7e074ade45f7d096f1eb8f7cb9bc2de2b3",
     "kind": "installer",
+    "prefixEntry": "Program Files/Hypergryph Launcher/Launcher.exe",
     "setup": "HypergryphLauncher_v1.6.0.1604_1_1_endfield.exe"
   },
   "schema": 1,

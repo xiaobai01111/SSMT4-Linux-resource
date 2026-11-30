@@ -8,7 +8,7 @@
         "quality": "",
         "version": "1.6.0.1605"
       },
-      "sha256": "c35d8abbb858db400cbd071a7930683c95e79913401375092bc3bcde1801296d"
+      "sha256": "3ad86792f535818edbc4d74dd368dd688fa3be6b8cd7b46a6664ff43f2c4999d"
     },
     {
       "path": "manifests/releases/cn/default.quality.json",
@@ -17,7 +17,7 @@
         "quality": "",
         "version": "1.6.0.1604"
       },
-      "sha256": "6aad9f13cf6885526f625c96ab64dc51ca25dda8388d777b73b736adfc17e495"
+      "sha256": "ec72413c2848743862c328e348dc28cee18a07f41aa897eee2ff75e0a7764e6e"
     },
     {
       "path": "manifests/releases/global/default.quality.json",
@@ -26,7 +26,7 @@
         "quality": "",
         "version": "1.6.0.1607"
       },
-      "sha256": "3c93bf271dc83a3796cf3961db04b50e02cbdacdc621eed993aa281088c20b7d"
+      "sha256": "ee9439afd16fcceb9aa71c26331288b6f2616b5f675dd44adadd6fa0eb978815"
     }
   ],
   "schema": 2,

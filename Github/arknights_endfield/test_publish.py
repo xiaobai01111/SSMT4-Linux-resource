@@ -11,12 +11,19 @@ from urllib.request import Request
 from urllib.response import addinfourl
 
 from Github.arknights_endfield import launcher
+from Github.arknights_endfield.publish import prefix_path
 from Github.client_data import entry
 from Github.sync import GAME_ROOT
 
 
 STABLE_URL = "https://publisher.example/launcher?ta=endfield&channel=2&sub_channel=2"
 FILENAME = "Vendor_v1.6.0.42_2_2_endfield.exe"
+# 这些路径取自各自的官方向导，不能按渠道名或安装包名拼接。
+PREFIX_ENTRIES = {
+    "cn": "Program Files/Hypergryph Launcher/Launcher.exe",
+    "bilibili": "Program Files/Arknights Endfield bilibili/Launcher.exe",
+    "global": "Program Files/GRYPHLINK/Launcher.exe",
+}
 
 
 def windows_exe():
@@ -75,15 +82,26 @@ class LauncherPublishTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "HTTPS"):
             handler.ftp_request(Request("ftp://cdn.example/Launcher.exe"))
 
+    def test_prefix_entry_is_an_exact_relative_executable(self):
+        path = PREFIX_ENTRIES["cn"]
+        self.assertEqual(prefix_path(path), path)
+        self.assertEqual(prefix_path("Program Files/Vendor/Launcher.EXE"), "Program Files/Vendor/Launcher.EXE")
+        # 前缀入口始终从受管 C: 根解析，不能带相对路径别名或 Windows 盘符。
+        for invalid in (None, "", f"./{path}", f"/{path}", f"C:/{path}", f"../{path}",
+                        path.replace("/", "\\"), "Program Files/CON.exe", "Launcher.dll", ".exe"):
+            with self.subTest(path=invalid), self.assertRaises(ValueError):
+                prefix_path(invalid)
+
     def test_published_choices_only_download_their_own_launcher(self):
         root = GAME_ROOT / "Arknights Endfield"
         config = tomllib.loads((root / "sources.toml").read_text())
         files = json.loads((root / "manifests/package.json").read_bytes())["files"]
+        self.assertIn(entry(root / "sources.toml", "sources.toml"), files)
         # 从交付单出发，未被索引引用的正确文件不能掩盖用户实际拿到的错误下载。
         index = config["entrypoints"]["catalog"]
         self.assertIn(entry(root / index, index), files)
         refs = json.loads((root / index).read_bytes())["releases"]
-        self.assertCountEqual([r["selection"]["channel"] for r in refs], ["cn", "bilibili", "global"])
+        self.assertCountEqual([r["selection"]["channel"] for r in refs], PREFIX_ENTRIES)
         for ref in refs:
             key = ref["selection"]["channel"]
             with self.subTest(channel=key):
@@ -96,6 +114,8 @@ class LauncherPublishTests(unittest.TestCase):
                 setup = target["install"]
                 self.assertEqual((target["entry"], setup["kind"], setup["setup"]),
                                  ("Launcher.exe", "installer", asset["path"]))
+                self.assertEqual(setup["prefixEntry"], PREFIX_ENTRIES[key])
+                self.assertEqual(config["channels"][key]["prefix_entry"], PREFIX_ENTRIES[key])
                 self.assertNotIn("prefix_launcher", config["channels"][key])
                 url = config["channels"][key]["launcher_installer_url"]
                 self.assertEqual(asset["urls"], [url])
@@ -104,3 +124,9 @@ class LauncherPublishTests(unittest.TestCase):
                 # 两个 SHA 分别绑定安装包和落盘入口，不能把同一校验值填两次。
                 self.assertRegex(setup["entrySha256"], r"^[0-9a-f]{64}$")
                 self.assertNotEqual(setup["entrySha256"], asset["hash"]["sha256"])
+                # 安装入口的新增位置不能改变维护记录固定的媒体或版本身份。
+                media = json.loads((root / "manifests" / key / "formal.json").read_bytes())
+                self.assertEqual((asset, target["entry"], ref["selection"]["version"]),
+                                 (media["asset"], media["entry"], media["version"]))
+                # 两个候选位置必须沿用同一份落盘入口摘要。
+                self.assertEqual({k: v for k, v in setup.items() if k != "prefixEntry"}, media["install"])

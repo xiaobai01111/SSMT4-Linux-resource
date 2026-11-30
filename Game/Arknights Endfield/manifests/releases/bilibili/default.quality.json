@@ -16,6 +16,7 @@
   "install": {
     "entrySha256": "525662e8a636dad7261c6de522e3888538d2761f6b229a1a566445019801f323",
     "kind": "installer",
+    "prefixEntry": "Program Files/Arknights Endfield bilibili/Launcher.exe",
     "setup": "HypergryphLauncher_v1.6.0.1605_2_2_endfield.exe"
   },
   "schema": 1,

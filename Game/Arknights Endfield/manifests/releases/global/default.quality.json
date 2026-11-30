@@ -16,6 +16,7 @@
   "install": {
     "entrySha256": "1d981e99fb4e05be293c9b4a7e2dcabee839ad564ec3f0cfc40b46f86c773e09",
     "kind": "installer",
+    "prefixEntry": "Program Files/GRYPHLINK/Launcher.exe",
     "setup": "GRYPHLINK_v1.6.0.1607_6_6_endfield.exe"
   },
   "schema": 1,

@@ -2,8 +2,8 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "1ba13976533dfde29b44941d02463ec00e9006f47c85b180a3603c3178077aeb",
-      "size": 3036
+      "sha256": "b6979b606db7b24b86eda97b2ef898b134bdddd81021d947cc95e4b365218b31",
+      "size": 3225
     },
     {
       "path": "background.webp",
@@ -17,23 +17,23 @@
     },
     {
       "path": "manifests/index.json",
-      "sha256": "e2b5600c7bb0db96ec2eb5e2abed60f1f6514e3bdf7542463138279aedd7f0e0",
+      "sha256": "44549b93db9fbe5a7accd5ff782d8db0f21d123e31c1438912c0920f83f3f7e8",
       "size": 916
     },
     {
       "path": "manifests/releases/bilibili/default.quality.json",
-      "sha256": "c35d8abbb858db400cbd071a7930683c95e79913401375092bc3bcde1801296d",
-      "size": 790
+      "sha256": "3ad86792f535818edbc4d74dd368dd688fa3be6b8cd7b46a6664ff43f2c4999d",
+      "size": 867
     },
     {
       "path": "manifests/releases/cn/default.quality.json",
-      "sha256": "6aad9f13cf6885526f625c96ab64dc51ca25dda8388d777b73b736adfc17e495",
-      "size": 784
+      "sha256": "ec72413c2848743862c328e348dc28cee18a07f41aa897eee2ff75e0a7764e6e",
+      "size": 853
     },
     {
       "path": "manifests/releases/global/default.quality.json",
-      "sha256": "3c93bf271dc83a3796cf3961db04b50e02cbdacdc621eed993aa281088c20b7d",
-      "size": 769
+      "sha256": "ee9439afd16fcceb9aa71c26331288b6f2616b5f675dd44adadd6fa0eb978815",
+      "size": 828
     }
   ],
   "id": "arknights-endfield",

@@ -1,11 +1,11 @@
 # 三个 PC 渠道都下载终末地专版官方启动器；游戏本体由所选渠道的启动器管理。
-version = "1.0.3"
+version = "1.0.4"
 type = "game"
 id = "arknights-endfield"
 game = "明日方舟：终末地"
 default_channel = "cn"
 
-# 安装向导完成后，启动所选目录中的启动器，不运行安装包或游戏本体。
+# 自定义到游戏目录（G:）时使用的入口；C: 默认位置在各渠道单独声明。
 [main_routine]
 src = "Launcher.exe"
 
@@ -67,11 +67,14 @@ background = "background.webp"
 [channels.cn]
 name = "国服官服"
 launcher_installer_url = "https://launcher.hypergryph.com/launcher/get_latest_launcher?appcode=abYeZZ16BPluCFyT&ta=endfield&channel=1&sub_channel=1"
+prefix_entry = "Program Files/Hypergryph Launcher/Launcher.exe"
 
 [channels.bilibili]
 name = "B服"
 launcher_installer_url = "https://launcher.hypergryph.com/launcher/get_latest_launcher?appcode=RhAij5MdwvTWpQ8N&ta=endfield&channel=2&sub_channel=2"
+prefix_entry = "Program Files/Arknights Endfield bilibili/Launcher.exe"
 
 [channels.global]
 name = "国际服"
 launcher_installer_url = "https://launcher.gryphline.com/launcher/get_latest_launcher?appcode=TiaytKBUIEdoEwRT&ta=endfield&channel=6&sub_channel=6"
+prefix_entry = "Program Files/GRYPHLINK/Launcher.exe"
