@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "path": "sources.toml",
+      "sha256": "d4055c15663c7096d1349c270b848d5ea6ccd1aae23d6b7ac80d11c9e6c328e5",
+      "size": 664
+    },
+    {
+      "path": "background.webp",
+      "sha256": "b2cf89b9b8dc20a84a6eace5a7cdc75743adf8710cc72c4a5a56a921a9673277",
+      "size": 564938
+    },
+    {
+      "path": "index.webp",
+      "sha256": "af93cf98721822f5ae8159ce5b22699aad545536b261e2235424ad02b16a74b1",
+      "size": 52650
+    },
+    {
+      "path": "manifests/index.json",
+      "sha256": "283104e79d705f6ecd04f723a6cfc208ae364b5a7533405a2d075135c90fc82f",
+      "size": 99
+    }
+  ],
+  "id": "neverness-to-everness",
+  "schema": 1,
+  "type": "game"
+}

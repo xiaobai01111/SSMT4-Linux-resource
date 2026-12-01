@@ -33,7 +33,7 @@
 
 游戏图标和背景分别使用 `icon.webp`、`background.webp`，保留原始尺寸，图标无损编码，背景有损压缩。替换素材时在 `sources.toml` 的 `entrypoints` 登记路径。修改配置、图像或安装清单时，同一提交内更新 `manifests/package.json` 中对应的字节数与 SHA-256；离线检查会在发布前核对交付单。
 
-《异环》仅发布游戏资料，不提供下载安装。将素材放到 `Game/Neverness to Everness/`，在 `sources.toml` 的 `[entrypoints]` 中设置 `icon = "icon.webp"`，有背景时登记 `background = "background.webp"`，然后运行 `python3 -B -m Github update --game neverness-to-everness`。图标未登记时只生成客户端不发现的 `package.pending.json`。
+《异环》发布游戏资料及[官网国服 PC](https://yh.wanmei.com/download/index.html)正式数据清单。`python3 -B -m Github update --game neverness-to-everness` 追踪正式分支，核对官网 `ResList` 的 MD5，写入 `Game/Neverness to Everness/manifests/publisher.json` 及 `cn/formal.json`。维护清单包含独立文件、`PatcherPak` 内成员的偏移和摘要、可选资源包，不包含游戏二进制或预下载补丁。现有客户端不能读取 `PatcherPak`，因此该清单不是内置下载选项；已有国服游戏目录可以手动选择根目录内的 `Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe` 导入，导入不代表启动已验证。
 
 需要由官方启动器拉起游戏的渠道，可在 `[channels.<渠道>.prefix_launcher]` 声明显示名 `name`、相对于 Wine `C:` 根目录的可执行文件 `path`（用 `/` 分隔），以及可选的安装器描述符 `installer`（包根相对 JSON 路径）。客户端按**已安装渠道**读取，通过同包 `manifests/package.json` 校验描述符；有描述符时可以在应用内手动下载官方安装器，不会自动执行，运行游戏仍使用已安装的启动器。没有描述符时不会打开浏览器，未声明前置启动器的渠道保持原启动方式，完整游戏安装清单及其入口不变。
 
@@ -43,7 +43,7 @@
 
 鸣潮各渠道、各版本可在 **游戏设置 → 安装 → 风控处理** 中预览、应用或还原整套。需要支持省略 `set_field` 原值和 `steam_deck` 的 SSMT4-Linux 客户端。应用时将已有 SDK 配置中的 `KR_ChannelId` 设为字符串 `"205"`，并为该游戏启用 `STEAMDECK=1` 和 `SteamOS=1` 启动默认值。缺少配置文件或字段时不会创建它们，整套应用会失败；普通安装和启动不会自行应用。
 
-在本仓库根目录使用 Python 3.11 或更新版本。在线发布时 HoYoPlay 使用 `zstd`，终末地使用支持 NSIS 的 `7z` 读取安装包中启动器的 SHA-256；不执行厂商程序。
+在本仓库根目录使用 Python 3.11 或更新版本。在线发布时 HoYoPlay 使用 `zstd`，终末地使用支持 NSIS 的 `7z` 读取安装包中启动器的 SHA-256，《异环》使用 OpenSSL 读取官网 `ResList` 元数据；不执行厂商程序。
 
 ```sh
 python3 -B -m Github update
@@ -52,10 +52,10 @@ python3 -B -m Github snapshot --game wuthering-waves --output /tmp/wuwa-snapshot
 python3 -B -m unittest discover -s Github -t . -v
 ```
 
-`update` 默认生成全部已登记游戏的候选，有上游适配器的游戏先拉取远程清单，纯资料包只读取本地配置和素材。校验候选后与 `Game/<游戏目录>/manifests/` 逐文件比对。仅写入新增或内容改变的文件，移除候选中不再包含的条目，未变文件不重写。某款游戏拉取或校验失败时保留旧清单、继续处理其他游戏，最后报告失败。`snapshot` 只生成供对比的候选，不修改本地清单。
+`update` 默认生成全部已登记游戏的候选。各适配器拉取上游并校验候选，然后与 `Game/<游戏目录>/manifests/` 逐文件比对。仅写入新增或内容改变的文件，移除候选中不再包含的条目，未变文件不重写。某款游戏拉取或校验失败时保留旧清单、继续处理其他游戏，最后报告失败。`snapshot` 只生成供对比的候选，不修改本地清单。
 
 游戏交付内容有变化时，`update` 将该游戏 `sources.toml` 的补丁版号加一，如 `"1.0.0" → "1.0.1"`，并同步更新交付单中的配置摘要和字节数。相同内容重复运行时保留已有版号。总索引和其他资源各自独立。
 
 统一的 [GitHub Actions 工作流](.github/workflows/game-resources.yml) 每天 00:17 UTC（北京时间 08:17）定时运行一次，也可手动触发。仅默认分支可发布，工作流将有变化的游戏清单与对应配置放在同一提交中。拉取请求只运行离线测试。
 
-接入新游戏时先按协议发布数据，无须修改客户端。需自动更新的游戏在 [UPDATERS](Github/sync.py) 登记稳定 ID、资源目录名和生成函数；纯资料包复用 `publish_metadata`，有上游数据的游戏使用相应的发布端适配器。生成函数先生成完整候选，再写交付单。
+需自动更新的游戏在 [UPDATERS](Github/sync.py) 登记稳定 ID、资源目录名和生成函数。生成函数先生成完整候选，再写交付单；只有安装目标符合客户端协议时才加入安装索引。

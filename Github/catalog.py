@@ -153,10 +153,3 @@ def publish(config_path, destination, adapter):
         manifests = write_install_catalog(stage, config, releases)
         write_descriptor(config_path, stage, [*manifests, *extra])
     return destination
-
-
-def publish_metadata(config_path, destination, _cache):
-    # 资料包不依赖上游清单，也不生成未经核验的安装目标。
-    config = tomllib.loads(config_path.read_text(encoding="utf-8"))
-    with staged_snapshot(destination) as stage:
-        write_descriptor(config_path, stage, write_install_catalog(stage, config))

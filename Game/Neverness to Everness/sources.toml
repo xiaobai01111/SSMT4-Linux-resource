@@ -1,15 +1,26 @@
 # 资源包版号独立于游戏客户端版本，交付内容变化时由发布工具升版。
-version = "1.0.0"
+version = "1.0.2"
 
 type = "game"
 id = "neverness-to-everness"
 game = "异环"
+default_channel = "cn"
 
 # 登记图标后客户端才会发现此资料包，背景可选。
 [entrypoints]
 catalog = "manifests/index.json"
-icon = ""
+icon = "index.webp"
+background = "background.webp"
 
-# 资料包不发布任何风控动作。
+# 国服来源仅供发布工具采集，不声明可由客户端下载的安装版本。
+[channels.cn]
+name = "国服官服"
+app_id = "1289"
+cdn_roots = [
+  "https://yhcdn1.wmupd.com/clientRes",
+  "https://yhcdn2.wmupd.com/clientRes",
+]
+
+# 不发布任何风控动作。
 [risk_control]
 rules = []
