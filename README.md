@@ -33,7 +33,7 @@
 
 游戏图标和背景分别使用 `icon.webp`、`background.webp`，保留原始尺寸，图标无损编码，背景有损压缩。替换素材时在 `sources.toml` 的 `entrypoints` 登记路径。修改配置、图像或安装清单时，同一提交内更新 `manifests/package.json` 中对应的字节数与 SHA-256；离线检查会在发布前核对交付单。
 
-《异环》发布游戏资料及[官网国服 PC](https://yh.wanmei.com/download/index.html)正式数据清单。`python3 -B -m Github update --game neverness-to-everness` 追踪正式分支，核对官网 `ResList` 的 MD5，写入 `Game/Neverness to Everness/manifests/publisher.json` 及 `cn/formal.json`。维护清单包含独立文件、`PatcherPak` 内成员的偏移和摘要、可选资源包，不包含游戏二进制或预下载补丁。现有客户端不能读取 `PatcherPak`，因此该清单不是内置下载选项；已有国服游戏目录可以手动选择根目录内的 `Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe` 导入，导入不代表启动已验证。
+《异环》支持[官网国服 PC](https://yh.wanmei.com/download/index.html)正式基础本体下载，要求支持 `patcherpak` 的 SSMT4-Linux 客户端。`python3 -B -m Github update --game neverness-to-everness` 追踪正式分支，核对官网 `ResList`，生成同包首装目标和 `manifests/cn/formal.json` 维护清单。客户端从官方 CDN 下载独立文件和整包，再按清单的偏移、大小与 MD5 验收包内成员；不运行安装器。可选分包、预下载和差分不进首装目标；安装完成不代表已验证 Proton 启动。
 
 需要由官方启动器拉起游戏的渠道，可在 `[channels.<渠道>.prefix_launcher]` 声明显示名 `name`、相对于 Wine `C:` 根目录的可执行文件 `path`（用 `/` 分隔），以及可选的安装器描述符 `installer`（包根相对 JSON 路径）。客户端按**已安装渠道**读取，通过同包 `manifests/package.json` 校验描述符；有描述符时可以在应用内手动下载官方安装器，不会自动执行，运行游戏仍使用已安装的启动器。没有描述符时不会打开浏览器，未声明前置启动器的渠道保持原启动方式，完整游戏安装清单及其入口不变。
 

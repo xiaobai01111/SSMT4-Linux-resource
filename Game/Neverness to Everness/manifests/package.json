@@ -2,8 +2,8 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "d4055c15663c7096d1349c270b848d5ea6ccd1aae23d6b7ac80d11c9e6c328e5",
-      "size": 664
+      "sha256": "9ae833110deeb208ea83750c8f8d92ab09b4f04f4ea7add85fec525e192b4afd",
+      "size": 674
     },
     {
       "path": "background.webp",
@@ -17,8 +17,13 @@
     },
     {
       "path": "manifests/index.json",
-      "sha256": "283104e79d705f6ecd04f723a6cfc208ae364b5a7533405a2d075135c90fc82f",
-      "size": 99
+      "sha256": "429d5d3fe1e955fd36309d24cb9e50114c85bfd5663c4e7b006c4a2798e8a899",
+      "size": 363
+    },
+    {
+      "path": "manifests/releases/cn/default.quality.json",
+      "sha256": "6b6b7945224f68b5b081e4680f419fb9aae40a289c845c2bcbddab9d998a2663",
+      "size": 98629
     }
   ],
   "id": "neverness-to-everness",

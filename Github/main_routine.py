@@ -6,7 +6,7 @@ from .hoyoplay.manifest_entry import contains_entry
 from .wuthering_waves.records import relative_path
 
 
-KINDS = {"files", "sophon", "archive", "installer"}
+KINDS = {"files", "sophon", "archive", "installer", "patcherpak"}
 DEVICE = re.compile(r"(?i:con|prn|aux|nul|conin\$|conout\$|(?:com|lpt)[1-9¹²³])")
 
 
@@ -78,7 +78,7 @@ def verified_entry(stage, section, release):
     elif kind == "sophon":
         found = any(contains_entry(stage, component, path) for component in release.install["components"])
     else:
-        # 介质的最终入口由适配器证明，客户端在解包或向导退出后还须验收实际产物。
+        # 分包、归档和向导的入口由适配器证明，客户端发布前还须验收实际产物。
         found = kind in KINDS and path == release.entry
     if not found:
         raise ValueError(f"安装产物缺少声明的主程序 {path}（{release.channel}/{kind}）")

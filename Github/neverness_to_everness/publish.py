@@ -149,6 +149,35 @@ def release(source, cdns, identity):
     return catalog.Channel({"name": source["name"]}, formal)
 
 
+def asset(path, row, roots):
+    # 每个 URL 都是同一个整对象的镜像；包内成员不假装有独立 URL。
+    return {"path": path, "urls": [f"{root}/{row['object']}" for root in roots],
+            "size": row["size"], "hash": {"md5": row["md5"]}}
+
+
+def pack_member(row):
+    # 排除容器成员头偏移和上游分块提示；冻结协议只要正文范围与摘要。
+    return {"path": row["path"], "offset": row["offset"], "size": row["size"], "hash": {"md5": row["md5"]}}
+
+
+def install_release(channel, formal):
+    base, roots = formal["base"], formal["cdnRoots"]
+    assets = [asset(row["path"], row, roots) for row in base["files"]]
+    packs = []
+    # 独立文件保留实际落盘路径，追加的整包则只作为部署介质。
+    for row in base["packs"]:
+        members = [pack_member(item) for item in row["entries"]]
+        packs.append({"asset": len(assets), "members": members})
+        assets.append(asset(f"PatcherPak/{row['md5']}.{row['size']}", row, roots))
+    install = {"kind": "patcherpak", "packs": packs,
+               "unpackedBytes": base["installedBytes"] - sum(row["size"] for row in base["files"])}
+    return catalog.InstallRelease(channel, "", formal["version"], formal["entry"], assets, install)
+
+
+def install_targets(_stage, _sources, channels):
+    # 只交付 config 的 baseTag；可选标签和差分记录不属于本体首装目标。
+    return (install_release(key, channel.formal) for key, channel in channels.items()), ()
+
+
 def publish(config_path, destination, _cache):
-    # PatcherPak 无可用的客户端安装动作，只发布核验后的维护清单。
-    return catalog.publish(config_path, destination, (collect, None))
+    return catalog.publish(config_path, destination, (collect, install_targets))

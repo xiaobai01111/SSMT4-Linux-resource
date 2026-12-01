@@ -98,7 +98,7 @@ class NevernessPublishTests(unittest.TestCase):
         # 未知请求直接让测试失败；例如取还未正式发布的 PC_160。
         return self.responses[request.full_url]
 
-    def test_pack_members_stay_in_verified_maintenance_inventory(self):
+    def test_release_uses_whole_official_objects_and_explicit_members(self):
         self.fixture()
         sync.sync_game(GAME, self.root)
         formal = self.manifests / "cn/formal.json"
@@ -126,11 +126,26 @@ class NevernessPublishTests(unittest.TestCase):
         publisher = json.loads((self.manifests / "publisher.json").read_bytes())
         ref = publisher["channels"]["cn"]["formal"]
         self.assertEqual(ref, {**entry(formal, "cn/formal.json"), "version": "1.5.13"})
-        # 不可下载的上游格式还可用于维护审阅，但不得出现在用户安装版本列表里。
-        self.assertEqual(json.loads(index.read_bytes())["releases"], [])
+        # 发布目标引用独立文件与整包；额外资源包和差分不混入客户端本体的总量。
+        selected, = json.loads(index.read_bytes())["releases"]
+        release = self.source.parent / selected["path"]
+        self.assertEqual(selected["sha256"], entry(release, selected["path"])["sha256"])
+        self.check_release(json.loads(release.read_bytes()))
         package = json.loads((self.manifests / "package.json").read_bytes())
-        paths = ("sources.toml", "index.webp", "background.webp", "manifests/index.json")
+        paths = ("sources.toml", "index.webp", "background.webp", "manifests/index.json", selected["path"])
         self.assertCountEqual(package["files"], [entry(self.source.parent / path, path) for path in paths])
+
+    def check_release(self, target):
+        self.assertEqual(target["entry"], GAME_ENTRY)
+        self.assertEqual(target["selection"], {"channel": "cn", "quality": "", "version": "1.5.13"})
+        loose, media = target["assets"]
+        self.assertEqual((loose["path"], loose["size"], media["size"]), (GAME_ENTRY, 10, 55))
+        self.assertEqual(media["urls"], [f"{root}/PC_150/Res/a/{'a' * 32}.55" for root in (PRIMARY, MIRROR)])
+        action = target["install"]
+        pack, = action["packs"]
+        self.assertEqual((action["kind"], action["unpackedBytes"], pack["asset"]), ("patcherpak", 16, 1))
+        # 传输摘要覆盖整包；每个成品另保留自己的范围和摘要。
+        self.assertEqual(pack["members"][0], {"path": "Client/a.utoc", "offset": 17, "size": 6, "hash": {"md5": "c" * 32}})
 
     def test_bad_checksum_or_pack_boundary_does_not_replace_release(self):
         self.fixture()
