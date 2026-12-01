@@ -149,7 +149,7 @@ def publish(config_path, destination, adapter):
     with staged_snapshot(destination) as stage:
         channels = write_publisher_index(config, stage, load_channel)
         # 只有适配器提供可验证的首装目标时，客户端才显示下载入口。
-        releases, extra = install_targets(stage, channels) if install_targets else ((), ())
+        releases, extra = install_targets(stage, config["channels"], channels) if install_targets else ((), ())
         manifests = write_install_catalog(stage, config, releases)
         write_descriptor(config_path, stage, [*manifests, *extra])
     return destination

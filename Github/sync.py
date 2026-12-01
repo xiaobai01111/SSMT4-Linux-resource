@@ -8,6 +8,7 @@ from pathlib import Path
 from .arknights_endfield.publish import publish as generate_endfield
 from .client_data import stage_game_version
 from .hoyoplay.publish import publish as generate_hoyoplay
+from .neverness_to_everness.publish import publish as generate_nte
 from .snapshot import apply_snapshot
 from .wuthering_waves.publish import publish as generate_wuwa
 
@@ -23,6 +24,7 @@ UPDATERS = {
     "honkai-impact-3rd": ("Honkai Impact 3rd", generate_hoyoplay),
     "zenless-zone-zero": ("Zenless Zone Zero", generate_hoyoplay),
     "arknights-endfield": ("Arknights Endfield", generate_endfield),
+    "neverness-to-everness": ("Neverness to Everness", generate_nte),
 }
 SYNC_ERRORS = (OSError, ValueError, KeyError, TypeError)
 

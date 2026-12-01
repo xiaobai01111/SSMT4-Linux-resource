@@ -1,0 +1,30 @@
+# 资源包版号独立于游戏客户端版本，交付内容变化时由发布工具升版。
+version = "1.0.4"
+
+type = "game"
+id = "neverness-to-everness"
+game = "异环"
+default_channel = "cn"
+
+# 主程序相对于安装后的游戏本体目录；发布时须在官方基础包中核实。
+[main_routine]
+src = "Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe"
+
+# 登记图标后客户端才会发现此资料包，背景可选。
+[entrypoints]
+catalog = "manifests/index.json"
+icon = "index.webp"
+background = "background.webp"
+
+# 国服 PC 正式分支提供基础本体首装；上游的可选分包单独留在维护清单。
+[channels.cn]
+name = "国服官服"
+app_id = "1289"
+cdn_roots = [
+  "https://yhcdn1.wmupd.com/clientRes",
+  "https://yhcdn2.wmupd.com/clientRes",
+]
+
+# 不发布任何风控动作。
+[risk_control]
+rules = []

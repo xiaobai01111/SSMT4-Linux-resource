@@ -1,0 +1,16 @@
+{
+  "channels": {
+    "cn": {
+      "formal": {
+        "path": "cn/formal.json",
+        "sha256": "5743a08bcbbe090315d9acfa99429ad5709f03d6b2aae5e42c36ea1e9eaa9362",
+        "size": 128380,
+        "version": "1.5.13"
+      },
+      "name": "国服官服"
+    }
+  },
+  "gameId": "neverness-to-everness",
+  "schema": 1,
+  "type": "game-resource-catalog"
+}

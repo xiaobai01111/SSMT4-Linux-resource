@@ -1,0 +1,16 @@
+{
+  "gameId": "neverness-to-everness",
+  "releases": [
+    {
+      "path": "manifests/releases/cn/default.quality.json",
+      "selection": {
+        "channel": "cn",
+        "quality": "",
+        "version": "1.5.13"
+      },
+      "sha256": "6b6b7945224f68b5b081e4680f419fb9aae40a289c845c2bcbddab9d998a2663"
+    }
+  ],
+  "schema": 2,
+  "type": "game-install"
+}

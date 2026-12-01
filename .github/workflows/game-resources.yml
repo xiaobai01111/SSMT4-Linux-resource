@@ -54,9 +54,9 @@ jobs:
           python-version: '3.11'
       - name: 安装发布端元数据工具
         run: |
-          if ! command -v zstd >/dev/null || ! command -v openssl >/dev/null; then
+          if ! command -v zstd >/dev/null || ! command -v 7z >/dev/null || ! command -v openssl >/dev/null; then
             sudo apt-get update
-            sudo apt-get install -y zstd openssl
+            sudo apt-get install -y zstd p7zip-full openssl
           fi
       - name: 同步已登记游戏的清单
         id: sync

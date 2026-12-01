@@ -1,13 +1,13 @@
-# 渠道参数属于 PC 正式服。预下载按各渠道当前正式版另行查询。
-version = "1.0.0"
+# 三个 PC 渠道都下载终末地专版官方启动器；游戏本体由所选渠道的启动器管理。
+version = "1.0.4"
 type = "game"
 id = "arknights-endfield"
 game = "明日方舟：终末地"
 default_channel = "cn"
 
-# 默认主程序，src 是相对于安装收据中游戏目录的完整文件路径。
+# 自定义到游戏目录（G:）时使用的入口；C: 默认位置在各渠道单独声明。
 [main_routine]
-src = "Endfield.exe"
+src = "Launcher.exe"
 
 # 手动风控规则。添加第一条时，删除 rules = []，填好并取消所需模板的注释。
 [risk_control]
@@ -64,32 +64,17 @@ catalog = "manifests/index.json"
 icon = "icon.webp"
 background = "background.webp"
 
-# 国服官服的发行来源及查询参数，用于生成该渠道的安装清单。
 [channels.cn]
 name = "国服官服"
-latest_url = "https://launcher.hypergryph.com/api/game/get_latest"
-appcode = "6LL0KJuqHBVz33WK"
-launcher_appcode = "abYeZZ16BPluCFyT"
-channel = 1
-sub_channel = 1
-entry = "Endfield.exe"
+launcher_installer_url = "https://launcher.hypergryph.com/launcher/get_latest_launcher?appcode=abYeZZ16BPluCFyT&ta=endfield&channel=1&sub_channel=1"
+prefix_entry = "Program Files/Hypergryph Launcher/Launcher.exe"
 
-# B服的发行来源及查询参数，用于生成该渠道的安装清单。
 [channels.bilibili]
 name = "B服"
-latest_url = "https://launcher.hypergryph.com/api/game/get_latest"
-appcode = "6LL0KJuqHBVz33WK"
-launcher_appcode = "abYeZZ16BPluCFyT"
-channel = 2
-sub_channel = 2
-entry = "Endfield.exe"
+launcher_installer_url = "https://launcher.hypergryph.com/launcher/get_latest_launcher?appcode=RhAij5MdwvTWpQ8N&ta=endfield&channel=2&sub_channel=2"
+prefix_entry = "Program Files/Arknights Endfield bilibili/Launcher.exe"
 
-# 国际服的发行来源及查询参数，用于生成该渠道的安装清单。
 [channels.global]
 name = "国际服"
-latest_url = "https://launcher.gryphline.com/api/game/get_latest"
-appcode = "YDUTE5gscDZ229CW"
-launcher_appcode = "TiaytKBUIEdoEwRT"
-channel = 6
-sub_channel = 6
-entry = "Endfield.exe"
+launcher_installer_url = "https://launcher.gryphline.com/launcher/get_latest_launcher?appcode=TiaytKBUIEdoEwRT&ta=endfield&channel=6&sub_channel=6"
+prefix_entry = "Program Files/GRYPHLINK/Launcher.exe"

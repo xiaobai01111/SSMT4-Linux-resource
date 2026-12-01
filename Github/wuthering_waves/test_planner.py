@@ -3,6 +3,7 @@
 import argparse
 import tomllib
 import unittest
+from itertools import product
 
 from Github.sync import GAME_ID, config_path
 from Github.wuthering_waves.inventory import load_inventory
@@ -12,17 +13,18 @@ from Github.wuthering_waves.rules import risk_actions
 
 DEFAULT_CONFIG = config_path(GAME_ID)
 CONFIG = tomllib.loads(DEFAULT_CONFIG.read_text())
+SDK_PATH = "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKConfig.json"
 
 
-def plan(operation, state, channel=None):
-    request = argparse.Namespace(operation=operation, config=DEFAULT_CONFIG, catalog=None, channel=channel,
-                                 quality="HD", stage="formal")
+def plan(operation, state, **target):
+    request = argparse.Namespace(operation=operation, config=DEFAULT_CONFIG, catalog=None, stage="formal",
+                                 channel=target.get("channel"), quality=target.get("quality", "HD"))
     return build_plan(request, CONFIG, load_inventory(state))
 
 
 def installed(channel):
     # 由真实目标清单生成回执，当作核心已成功执行且全部文件验证通过的事实。
-    receipt = plan("install", {}, channel)["receipt"]
+    receipt = plan("install", {}, channel=channel)["receipt"]
     return {"installed": receipt, "files": receipt["files"]}
 
 
@@ -41,20 +43,20 @@ class PlanningTests(unittest.TestCase):
 
     def test_switch_with_verified_cache(self):
         local = installed("cn")
-        cold = plan("switch", local, "bilibili")
+        cold = plan("switch", local, channel="bilibili")
         # 按冷缓存请求填满目标服缓存；相互切服时匹配项应全部从本机恢复。
         local["cache"] = {"bilibili": {"version": cold["version"], "files": cold["downloads"]}}
-        warm = plan("switch", local, "bilibili")
+        warm = plan("switch", local, channel="bilibili")
         self.assertEqual(warm["download_bytes"], 0)
         # 缓存命中数由两服当天的文件表决定，不绑定某个发行版本的固定数量。
         restored = [a for a in warm["actions"] if a["action"] == "restore_cached"]
         self.assertEqual(len(restored), len(cold["downloads"]))
         self.assertEqual(warm["finalize"][-2]["value"]["appId"], CONFIG["channels"]["bilibili"]["app_id"])
         local["cache"]["bilibili"]["version"] = "0.0.test"
-        expired = plan("switch", local, "bilibili")
+        expired = plan("switch", local, channel="bilibili")
         self.assertEqual(expired["downloads"], cold["downloads"])
         # 国际服使用自己整套清单比对，不使用官/B 服的差异缓存。
-        self.assertEqual(plan("switch", local, "global")["prepare"], [])
+        self.assertEqual(plan("switch", local, channel="global")["prepare"], [])
 
     def test_uninstall_preserves_modified_files(self):
         # 未列入回执的存档和用户改写的原文件都不能作为删除目标。
@@ -68,16 +70,29 @@ class PlanningTests(unittest.TestCase):
 
     def test_requires_own_receipt(self):
         with self.assertRaises(ValueError):
-            plan("switch", {}, "global")
+            plan("switch", {}, channel="global")
         local = installed("cn")
         with self.assertRaises(ValueError):
-            plan("update", local, "bilibili")
+            plan("update", local, channel="bilibili")
+
+
+class ProductionRuleTests(unittest.TestCase):
+    def test_rules_keep_the_same_path_for_all_targets(self):
+        # 适用范围不取决于当前发布索引；缺少路径时由核心安全拒绝，不猜测替代路径。
+        expected = [{"action": "set_field", "path": SDK_PATH, "format": "json",
+                     "key_path": ["KR_ChannelId"], "to": "205"},
+                    {"action": "steam_deck"}]
+        for channel, quality in product(CONFIG["channels"], CONFIG["quality_names"]):
+            with self.subTest(channel=channel, quality=quality):
+                target = {"channel": channel, "quality": quality}
+                self.assertEqual(plan("install", {}, **target)["risk_control"], expected)
+                # 未发布版本没有安装清单，直接验证规则选择。
+                self.assertEqual(risk_actions(CONFIG, {**target, "version": "999.0.0"}), expected)
 
 
 class RiskRuleTests(unittest.TestCase):
     def test_declarative_file_rules(self):
         target = {"channel": "cn", "quality": "HD", "version": "test"}
-        # 仅使用测试路径，生产配置没有任何默认禁用文件或字段。
         field = {"action": "set_field", "format": "json", "key_path": ["ABC"], "from": "102", "to": "205"}
         text = {"action": "replace_text", "from": "ABC=102", "to": "ABC=205"}
         rules = [{"action": "disable", "path": "example.txt"}, {**field, "path": "example.json"},

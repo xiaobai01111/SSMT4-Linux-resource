@@ -1,0 +1,2824 @@
+{
+  "assets": [
+    {
+      "hash": {
+        "md5": "3a1cb9e5814c6a22261824396f79b55d"
+      },
+      "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/libcef.dll",
+      "size": 153114624,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/3/3a1cb9e5814c6a22261824396f79b55d.153114624",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/3/3a1cb9e5814c6a22261824396f79b55d.153114624"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "a30d0cfbec9d48dcd5f314aea1bde86d"
+      },
+      "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/DLSS/Binaries/ThirdParty/Win64/nvngx_dlss.dll",
+      "size": 54778992,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/a/a30d0cfbec9d48dcd5f314aea1bde86d.54778992",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/a/a30d0cfbec9d48dcd5f314aea1bde86d.54778992"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "e36acf2ebb03eedfebc778f2f7ad4f38"
+      },
+      "path": "Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe",
+      "size": 282326624,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/e/e36acf2ebb03eedfebc778f2f7ad4f38.282326624",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/e/e36acf2ebb03eedfebc778f2f7ad4f38.282326624"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "74f5236a11eef97217611f96632684fb"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Movies/FFMpeg/advert/Preview_1.mp4",
+      "size": 254158072,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/7/74f5236a11eef97217611f96632684fb.254158072",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/7/74f5236a11eef97217611f96632684fb.254158072"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "a6fb75d321049b8020d2d8c80e69b13d"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Movies/FFMpeg/advert/Preview_2.mp4",
+      "size": 108337766,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/a/a6fb75d321049b8020d2d8c80e69b13d.108337766",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/a/a6fb75d321049b8020d2d8c80e69b13d.108337766"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "42ce9077a6ea2f8a1d6ea8b9fd1a3370"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Movies/FFMpeg/advert/advert_2.mp4",
+      "size": 77267299,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/4/42ce9077a6ea2f8a1d6ea8b9fd1a3370.77267299",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/4/42ce9077a6ea2f8a1d6ea8b9fd1a3370.77267299"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "3e977689a81f6fb716268ea285c1c7c0"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk0-Windows.pak",
+      "size": 6864216866,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/3/3e977689a81f6fb716268ea285c1c7c0.6864216866",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/3/3e977689a81f6fb716268ea285c1c7c0.6864216866"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "f804b8cd1bede4c1e6b385cf7fe9ffc1"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk0-Windows.ucas",
+      "size": 539490928,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/f/f804b8cd1bede4c1e6b385cf7fe9ffc1.539490928",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/f/f804b8cd1bede4c1e6b385cf7fe9ffc1.539490928"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "12b8dc9f289b09bd361c345daa7fa357"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk1-Windows.ucas",
+      "size": 1955547776,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/1/12b8dc9f289b09bd361c345daa7fa357.1955547776",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/1/12b8dc9f289b09bd361c345daa7fa357.1955547776"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "e34abd424d7c2206d74407fcbecf970d"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk2-Windows.pak",
+      "size": 334636129,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/e/e34abd424d7c2206d74407fcbecf970d.334636129",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/e/e34abd424d7c2206d74407fcbecf970d.334636129"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "e26f5511f3a388b2b172459989896a4e"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk2-Windows.ucas",
+      "size": 2016571744,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/e/e26f5511f3a388b2b172459989896a4e.2016571744",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/e/e26f5511f3a388b2b172459989896a4e.2016571744"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "d93d9775a83f8ebee602270e0b4eec66"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk3-Windows.pak",
+      "size": 1925908043,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/d/d93d9775a83f8ebee602270e0b4eec66.1925908043",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/d/d93d9775a83f8ebee602270e0b4eec66.1925908043"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "3377299149bea559764ad3990c4692f4"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk3-Windows.ucas",
+      "size": 11221990016,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/3/3377299149bea559764ad3990c4692f4.11221990016",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/3/3377299149bea559764ad3990c4692f4.11221990016"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "ca6ea7d7aef5423c52df9c4334dc3ccc"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk4-Windows.ucas",
+      "size": 5740585168,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/c/ca6ea7d7aef5423c52df9c4334dc3ccc.5740585168",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/c/ca6ea7d7aef5423c52df9c4334dc3ccc.5740585168"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "3df92cbc09522522a9d964cfb31c54d7"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk5-Windows.ucas",
+      "size": 2150419968,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/3/3df92cbc09522522a9d964cfb31c54d7.2150419968",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/3/3df92cbc09522522a9d964cfb31c54d7.2150419968"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "146e06b4ca5128abe2a26c8b34b7ceb6"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk0-Windows_0_P.pak",
+      "size": 10505945954,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/1/146e06b4ca5128abe2a26c8b34b7ceb6.10505945954",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/1/146e06b4ca5128abe2a26c8b34b7ceb6.10505945954"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "1ecd25a4a80755092faf37cffdb5f803"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk0-Windows_0_P.ucas",
+      "size": 1038870768,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/1/1ecd25a4a80755092faf37cffdb5f803.1038870768",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/1/1ecd25a4a80755092faf37cffdb5f803.1038870768"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "280274a6165af2a06e9e7d6ab3a69906"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk1-Windows_0_P.ucas",
+      "size": 1413031744,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/2/280274a6165af2a06e9e7d6ab3a69906.1413031744",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/2/280274a6165af2a06e9e7d6ab3a69906.1413031744"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "c3b8eae5d60e1eddde29d0e3c766a292"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk2-Windows_0_P.ucas",
+      "size": 3772445168,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/c/c3b8eae5d60e1eddde29d0e3c766a292.3772445168",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/c/c3b8eae5d60e1eddde29d0e3c766a292.3772445168"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "10b59ddefff91090d4c0e614087cfd8f"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk3-Windows_0_P.pak",
+      "size": 1616426450,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/1/10b59ddefff91090d4c0e614087cfd8f.1616426450",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/1/10b59ddefff91090d4c0e614087cfd8f.1616426450"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "6dd381a8f651dc573f6b696c0256d52c"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk3-Windows_0_P.ucas",
+      "size": 13620088544,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/6/6dd381a8f651dc573f6b696c0256d52c.13620088544",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/6/6dd381a8f651dc573f6b696c0256d52c.13620088544"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "2559145a29dd92500052447a971b759e"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk4-Windows_0_P.ucas",
+      "size": 14527198304,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/2/2559145a29dd92500052447a971b759e.14527198304",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/2/2559145a29dd92500052447a971b759e.14527198304"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "c6d22fff52683488b79f03322703311e"
+      },
+      "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk5-Windows_0_P.ucas",
+      "size": 3997223312,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/c/c6d22fff52683488b79f03322703311e.3997223312",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/c/c6d22fff52683488b79f03322703311e.3997223312"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "a1e9d83e97b8cb9998653bae519a994a"
+      },
+      "path": "PatcherPak/a1e9d83e97b8cb9998653bae519a994a.163540408",
+      "size": 163540408,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/a/a1e9d83e97b8cb9998653bae519a994a.163540408",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/a/a1e9d83e97b8cb9998653bae519a994a.163540408"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "f010810e83a4ccad4ddbc27f4bfb68b1"
+      },
+      "path": "PatcherPak/f010810e83a4ccad4ddbc27f4bfb68b1.514921688",
+      "size": 514921688,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/f/f010810e83a4ccad4ddbc27f4bfb68b1.514921688",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/f/f010810e83a4ccad4ddbc27f4bfb68b1.514921688"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "0655ce4be558d573b8fe6a12a55d073c"
+      },
+      "path": "PatcherPak/0655ce4be558d573b8fe6a12a55d073c.129829679",
+      "size": 129829679,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/0/0655ce4be558d573b8fe6a12a55d073c.129829679",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/0/0655ce4be558d573b8fe6a12a55d073c.129829679"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "07d51c83e403bfec3c9c8934f0972489"
+      },
+      "path": "PatcherPak/07d51c83e403bfec3c9c8934f0972489.170182870",
+      "size": 170182870,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/0/07d51c83e403bfec3c9c8934f0972489.170182870",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/0/07d51c83e403bfec3c9c8934f0972489.170182870"
+      ]
+    }
+  ],
+  "entry": "Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe",
+  "gameId": "neverness-to-everness",
+  "install": {
+    "kind": "patcherpak",
+    "packs": [
+      {
+        "asset": 23,
+        "members": [
+          {
+            "hash": {
+              "md5": "a2db6ee78a520d031dfc5a9dc255b44e"
+            },
+            "offset": 3105,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk5-Windows_0_P.sig",
+            "size": 532
+          },
+          {
+            "hash": {
+              "md5": "4afd30a7bd02f6477039e3591999b0b5"
+            },
+            "offset": 3783,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk2-Windows_0_P.sig",
+            "size": 532
+          },
+          {
+            "hash": {
+              "md5": "a2fdff302323ceea4a0d6b7a609301be"
+            },
+            "offset": 4461,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk4-Windows_0_P.sig",
+            "size": 544
+          },
+          {
+            "hash": {
+              "md5": "fa9470b23c401e3c38885d01c335df35"
+            },
+            "offset": 5151,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk1-Windows_0_P.sig",
+            "size": 2584
+          },
+          {
+            "hash": {
+              "md5": "04d1e5563f54f38679c7b7295ea18883"
+            },
+            "offset": 7881,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk2-Windows_0_P.pak",
+            "size": 23576
+          },
+          {
+            "hash": {
+              "md5": "31568b08354295c3f6b4af653667ff33"
+            },
+            "offset": 31603,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk5-Windows_0_P.pak",
+            "size": 34486
+          },
+          {
+            "hash": {
+              "md5": "99fb201cf222b02cfa7d1db96cd39ea3"
+            },
+            "offset": 66235,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-Base.dat",
+            "size": 74308
+          },
+          {
+            "hash": {
+              "md5": "526b416792008e7bbbbacef22f7ef159"
+            },
+            "offset": 140689,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk3-Windows_0_P.sig",
+            "size": 99188
+          },
+          {
+            "hash": {
+              "md5": "9aaaa526e233062e4ca29c48af2cb945"
+            },
+            "offset": 240023,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk4-Windows_0_P.pak",
+            "size": 229924
+          },
+          {
+            "hash": {
+              "md5": "c1d3c60fedbb62fb94a0ea9747b5a3a5"
+            },
+            "offset": 470093,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk0-Windows_0_P.sig",
+            "size": 641764
+          },
+          {
+            "hash": {
+              "md5": "5f756fa9627ec2e72c166128897f51cd"
+            },
+            "offset": 1112006,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-Setup64.exe",
+            "size": 992568
+          },
+          {
+            "hash": {
+              "md5": "af656f7c80e150a33006b604f30ceffd"
+            },
+            "offset": 2104721,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk1-Windows_0_P.utoc",
+            "size": 1843700
+          },
+          {
+            "hash": {
+              "md5": "1523c3132911234f6e519bc71396dbbd"
+            },
+            "offset": 3948568,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk0-Windows_0_P.utoc",
+            "size": 2766182
+          },
+          {
+            "hash": {
+              "md5": "8b2c7d58b9be4879484222e54b15a9a0"
+            },
+            "offset": 6714897,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk5-Windows_0_P.utoc",
+            "size": 3286822
+          },
+          {
+            "hash": {
+              "md5": "b1ac49963fa1f173f2878e1060f75a30"
+            },
+            "offset": 10001866,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk2-Windows_0_P.utoc",
+            "size": 7296436
+          },
+          {
+            "hash": {
+              "md5": "fc8e959af5cbe91fc0e387d8a635dffb"
+            },
+            "offset": 17298449,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk3-Windows_0_P.utoc",
+            "size": 18092244
+          },
+          {
+            "hash": {
+              "md5": "e0dfca2c678054fb02ab8d9cc09888cd"
+            },
+            "offset": 35390825,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/HTGameBase.dll",
+            "size": 28455904
+          },
+          {
+            "hash": {
+              "md5": "ba5963c9afd81253029dfbca27049941"
+            },
+            "offset": 63846876,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk4-Windows_0_P.utoc",
+            "size": 29850884
+          },
+          {
+            "hash": {
+              "md5": "920fa5c79a4cb2bae48e68cb4aea6f43"
+            },
+            "offset": 93697906,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk1-Windows_0_P.pak",
+            "size": 33664194
+          },
+          {
+            "hash": {
+              "md5": "d0dab537e3e0c813faf49e1423a971c9"
+            },
+            "offset": 127362248,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-Base64.dll",
+            "size": 36178160
+          }
+        ]
+      },
+      {
+        "asset": 24,
+        "members": [
+          {
+            "hash": {
+              "md5": "ecaa88f7fa0bf610a5a26cf545dcd3aa"
+            },
+            "offset": 47861,
+            "path": "Client/WindowsNoEditor/Engine/Config/StagedBuild_HT.ini",
+            "size": 3
+          },
+          {
+            "hash": {
+              "md5": "2eada1ffcee14930f2c53a4d31b95c91"
+            },
+            "offset": 48005,
+            "path": "Client/WindowsNoEditor/Engine/Content/Slate/Cursor/invisible.cur",
+            "size": 326
+          },
+          {
+            "hash": {
+              "md5": "80bde38d805e08237a7b74a19b5401b5"
+            },
+            "offset": 49824,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk5-Windows.sig",
+            "size": 532
+          },
+          {
+            "hash": {
+              "md5": "5e663f76ca8b3e29ead673e1b3931f99"
+            },
+            "offset": 51183,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk4-Windows.sig",
+            "size": 600
+          },
+          {
+            "hash": {
+              "md5": "f3fa22ad0b723e24a7f8e731a5a4a0e1"
+            },
+            "offset": 51929,
+            "path": "Client/WindowsNoEditor/Engine/Content/SlateDebug/Fonts/LastResort.tps",
+            "size": 916
+          },
+          {
+            "hash": {
+              "md5": "9dc97298f577457d5f83fa2fe68f6460"
+            },
+            "offset": 52982,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk1-Windows.sig",
+            "size": 1932
+          },
+          {
+            "hash": {
+              "md5": "1e4ca370ef03b5e21be148d119b970ca"
+            },
+            "offset": 55041,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/global.utoc",
+            "size": 1990
+          },
+          {
+            "hash": {
+              "md5": "4c21f0753188865a7f23a0c645dedda7"
+            },
+            "offset": 62088,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_system-mt-x64.dll",
+            "size": 9728
+          },
+          {
+            "hash": {
+              "md5": "e2b332d1a671329b0f5962bfda9c357b"
+            },
+            "offset": 71957,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_atomic-mt-x64.dll",
+            "size": 17408
+          },
+          {
+            "hash": {
+              "md5": "e98ebd8183e8b1bcfcad6c72083ed0f2"
+            },
+            "offset": 89502,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk2-Windows.sig",
+            "size": 20956
+          },
+          {
+            "hash": {
+              "md5": "575eba56aa4c2e409d643f719cd1dbba"
+            },
+            "offset": 110609,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-string-l1-1-0.dll",
+            "size": 22112
+          },
+          {
+            "hash": {
+              "md5": "575eba56aa4c2e409d643f719cd1dbba"
+            },
+            "offset": 132876,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-string-l1-1-0.dll",
+            "size": 22112
+          },
+          {
+            "hash": {
+              "md5": "76455596ccdd9b075d140fd82ae05790"
+            },
+            "offset": 155136,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-time-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "b83a1737d839d6106bb92d7d4b3dbed4"
+            },
+            "offset": 177410,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-filesystem-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "859c13dfb783115ed36eb95037b7241e"
+            },
+            "offset": 199685,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-environment-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "ab1a23bf00ace7433c859205d518fa5c"
+            },
+            "offset": 221954,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-conio-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "ef40498ce0b6cf020d9ea8ed88992584"
+            },
+            "offset": 244227,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-timezone-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "dace0193b6820ed7812f7346b9382c05"
+            },
+            "offset": 266499,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-sysinfo-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "4649d1ad31dd375bfaea35c9423f1d96"
+            },
+            "offset": 288771,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-profile-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "6362e38d6c8138711da8f3be9bcc72cd"
+            },
+            "offset": 311050,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-processthreads-l1-1-1.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "953139610362f102b41b125ea7208070"
+            },
+            "offset": 333329,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-processthreads-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "26dd73913f6487700025e760df6402ee"
+            },
+            "offset": 355605,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-interlocked-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "855bea02e0a624407c36b109b841db59"
+            },
+            "offset": 377874,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-file-l2-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "75c8a3c1dfe2096f1a2c6ba51de7196f"
+            },
+            "offset": 400143,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-file-l1-2-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "1754ecb52a0c9fb6f11c43476975be9e"
+            },
+            "offset": 422416,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-datetime-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "76455596ccdd9b075d140fd82ae05790"
+            },
+            "offset": 444688,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-time-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "b83a1737d839d6106bb92d7d4b3dbed4"
+            },
+            "offset": 466966,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-filesystem-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "859c13dfb783115ed36eb95037b7241e"
+            },
+            "offset": 489245,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-environment-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "ab1a23bf00ace7433c859205d518fa5c"
+            },
+            "offset": 511518,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-conio-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "ef40498ce0b6cf020d9ea8ed88992584"
+            },
+            "offset": 533795,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-timezone-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "dace0193b6820ed7812f7346b9382c05"
+            },
+            "offset": 556071,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-sysinfo-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "4649d1ad31dd375bfaea35c9423f1d96"
+            },
+            "offset": 578347,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-profile-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "6362e38d6c8138711da8f3be9bcc72cd"
+            },
+            "offset": 600630,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-processthreads-l1-1-1.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "953139610362f102b41b125ea7208070"
+            },
+            "offset": 622913,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-processthreads-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "26dd73913f6487700025e760df6402ee"
+            },
+            "offset": 645193,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-interlocked-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "855bea02e0a624407c36b109b841db59"
+            },
+            "offset": 667466,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-file-l2-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "75c8a3c1dfe2096f1a2c6ba51de7196f"
+            },
+            "offset": 689739,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-file-l1-2-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "1754ecb52a0c9fb6f11c43476975be9e"
+            },
+            "offset": 712016,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-datetime-l1-1-0.dll",
+            "size": 22120
+          },
+          {
+            "hash": {
+              "md5": "c4101780e1a10227eadd8669c42601fa"
+            },
+            "offset": 734287,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-utility-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "4c64207eac5b781b2f28d3c98d86ddfb"
+            },
+            "offset": 756574,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-process-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "2ca6aecd962341ef2565ddc8fd5bc127"
+            },
+            "offset": 778860,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-locale-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "d50203f25306427ccc9935ec45431b95"
+            },
+            "offset": 801144,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-heap-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "ed447c74d9047cbfcc66878b063d31be"
+            },
+            "offset": 823429,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-util-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "35f6657e323c4e5ac56e7697ea3cc54b"
+            },
+            "offset": 845715,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-synch-l1-2-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "d6dad6b6adb40eafdb89da01acf6742b"
+            },
+            "offset": 868001,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-synch-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "251d9a3f3ec2e5a8997ce8d7450e443f"
+            },
+            "offset": 890292,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-rtlsupport-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "162689d6edafcb3eb00fb50d01ee5287"
+            },
+            "offset": 912591,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-processenvironment-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "e6afcee6449426ec7aade8946d995f00"
+            },
+            "offset": 934881,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-namedpipe-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "e80ab3c9dfd2574944f7e823b99d9ca3"
+            },
+            "offset": 957168,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-memory-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "7f629d273ac801725d19df76990a68df"
+            },
+            "offset": 979461,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-localization-l1-2-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "9bfa838217a723d82f2139bd9fa92169"
+            },
+            "offset": 1001755,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-libraryloader-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "c5de5376fe71ca643e633505209da913"
+            },
+            "offset": 1024040,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-heap-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "5f0f6443699fb844cd2a6684ce279b6d"
+            },
+            "offset": 1046327,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-handle-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "b4c1a9ef2cf923a81969faf2f74e5c18"
+            },
+            "offset": 1068614,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-fibers-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "a575281e93dcdc2f95857b7e2b365361"
+            },
+            "offset": 1090908,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-errorhandling-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "31b55653d51de75f30be2eea85aead0f"
+            },
+            "offset": 1113194,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-debug-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "ea89c2fa795992b7cabc1cf64e2d1e1b"
+            },
+            "offset": 1135482,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-console-l1-2-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "8805de8aead10a48193b54f882a7763a"
+            },
+            "offset": 1157770,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-console-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "c4101780e1a10227eadd8669c42601fa"
+            },
+            "offset": 1180061,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-utility-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "4c64207eac5b781b2f28d3c98d86ddfb"
+            },
+            "offset": 1202352,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-process-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "2ca6aecd962341ef2565ddc8fd5bc127"
+            },
+            "offset": 1224642,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-locale-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "d50203f25306427ccc9935ec45431b95"
+            },
+            "offset": 1246930,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-heap-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "ed447c74d9047cbfcc66878b063d31be"
+            },
+            "offset": 1269219,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-util-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "35f6657e323c4e5ac56e7697ea3cc54b"
+            },
+            "offset": 1291509,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-synch-l1-2-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "d6dad6b6adb40eafdb89da01acf6742b"
+            },
+            "offset": 1313799,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-synch-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "251d9a3f3ec2e5a8997ce8d7450e443f"
+            },
+            "offset": 1336094,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-rtlsupport-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "162689d6edafcb3eb00fb50d01ee5287"
+            },
+            "offset": 1358397,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-processenvironment-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "e6afcee6449426ec7aade8946d995f00"
+            },
+            "offset": 1380691,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-namedpipe-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "e80ab3c9dfd2574944f7e823b99d9ca3"
+            },
+            "offset": 1402982,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-memory-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "7f629d273ac801725d19df76990a68df"
+            },
+            "offset": 1425279,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-localization-l1-2-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "9bfa838217a723d82f2139bd9fa92169"
+            },
+            "offset": 1447577,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-libraryloader-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "c5de5376fe71ca643e633505209da913"
+            },
+            "offset": 1469866,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-heap-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "5f0f6443699fb844cd2a6684ce279b6d"
+            },
+            "offset": 1492157,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-handle-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "b4c1a9ef2cf923a81969faf2f74e5c18"
+            },
+            "offset": 1514448,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-fibers-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "a575281e93dcdc2f95857b7e2b365361"
+            },
+            "offset": 1536746,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-errorhandling-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "31b55653d51de75f30be2eea85aead0f"
+            },
+            "offset": 1559036,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-debug-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "ea89c2fa795992b7cabc1cf64e2d1e1b"
+            },
+            "offset": 1581328,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-console-l1-2-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "8805de8aead10a48193b54f882a7763a"
+            },
+            "offset": 1603620,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-console-l1-1-0.dll",
+            "size": 22136
+          },
+          {
+            "hash": {
+              "md5": "d5ed8a131e5962143caee22fb0461417"
+            },
+            "offset": 1649521,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk5-Windows.pak",
+            "size": 24754
+          },
+          {
+            "hash": {
+              "md5": "b4ff2a39685c1a6d43f0e56eb350af3a"
+            },
+            "offset": 1674408,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/X3DAudio1_7.dll",
+            "size": 24920
+          },
+          {
+            "hash": {
+              "md5": "b4ff2a39685c1a6d43f0e56eb350af3a"
+            },
+            "offset": 1699465,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/X3DAudio1_7.dll",
+            "size": 24920
+          },
+          {
+            "hash": {
+              "md5": "98b05e06c6ab62d854307a18e38626c0"
+            },
+            "offset": 1724535,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-string-l1-1-0.dll",
+            "size": 26216
+          },
+          {
+            "hash": {
+              "md5": "c9103f6861fa14345cfb763189292cb4"
+            },
+            "offset": 1750900,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-stdio-l1-1-0.dll",
+            "size": 26216
+          },
+          {
+            "hash": {
+              "md5": "bb6023337b1f327d65bd07c13ced515e"
+            },
+            "offset": 1777267,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-runtime-l1-1-0.dll",
+            "size": 26216
+          },
+          {
+            "hash": {
+              "md5": "48ba542c275d6ace740b4aa548157473"
+            },
+            "offset": 1803634,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-convert-l1-1-0.dll",
+            "size": 26216
+          },
+          {
+            "hash": {
+              "md5": "98b05e06c6ab62d854307a18e38626c0"
+            },
+            "offset": 1830004,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-string-l1-1-0.dll",
+            "size": 26216
+          },
+          {
+            "hash": {
+              "md5": "c9103f6861fa14345cfb763189292cb4"
+            },
+            "offset": 1856373,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-stdio-l1-1-0.dll",
+            "size": 26216
+          },
+          {
+            "hash": {
+              "md5": "bb6023337b1f327d65bd07c13ced515e"
+            },
+            "offset": 1882744,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-runtime-l1-1-0.dll",
+            "size": 26216
+          },
+          {
+            "hash": {
+              "md5": "48ba542c275d6ace740b4aa548157473"
+            },
+            "offset": 1909115,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-convert-l1-1-0.dll",
+            "size": 26216
+          },
+          {
+            "hash": {
+              "md5": "8142799f92638d67267278d2fcab85e0"
+            },
+            "offset": 1935480,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-core-file-l1-1-0.dll",
+            "size": 26232
+          },
+          {
+            "hash": {
+              "md5": "8142799f92638d67267278d2fcab85e0"
+            },
+            "offset": 1961865,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-core-file-l1-1-0.dll",
+            "size": 26232
+          },
+          {
+            "hash": {
+              "md5": "a6c2eecc89b696cb2e7aa52c08f3fecb"
+            },
+            "offset": 1988250,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-multibyte-l1-1-0.dll",
+            "size": 30328
+          },
+          {
+            "hash": {
+              "md5": "4c344ba3ea55d42a089abee91273bae3"
+            },
+            "offset": 2018726,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-math-l1-1-0.dll",
+            "size": 30328
+          },
+          {
+            "hash": {
+              "md5": "a6c2eecc89b696cb2e7aa52c08f3fecb"
+            },
+            "offset": 2049211,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-multibyte-l1-1-0.dll",
+            "size": 30328
+          },
+          {
+            "hash": {
+              "md5": "4c344ba3ea55d42a089abee91273bae3"
+            },
+            "offset": 2079691,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-math-l1-1-0.dll",
+            "size": 30328
+          },
+          {
+            "hash": {
+              "md5": "3fd1b584dfc280ec26121b85e8ffec9e"
+            },
+            "offset": 2110161,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/msvcp140_codecvt_ids.dll",
+            "size": 31856
+          },
+          {
+            "hash": {
+              "md5": "3fd1b584dfc280ec26121b85e8ffec9e"
+            },
+            "offset": 2142163,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/msvcp140_codecvt_ids.dll",
+            "size": 31856
+          },
+          {
+            "hash": {
+              "md5": "509918b756be5861b5167b541182190e"
+            },
+            "offset": 2208657,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_chrono-mt-x64.dll",
+            "size": 35840
+          },
+          {
+            "hash": {
+              "md5": "eb221297b66b80f34d1b959438cb85ad"
+            },
+            "offset": 2244629,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/msvcp140_1.dll",
+            "size": 35920
+          },
+          {
+            "hash": {
+              "md5": "eb221297b66b80f34d1b959438cb85ad"
+            },
+            "offset": 2280685,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/msvcp140_1.dll",
+            "size": 35920
+          },
+          {
+            "hash": {
+              "md5": "f453241dec90dbfa5b7322cc4a67a143"
+            },
+            "offset": 2316772,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll",
+            "size": 37888
+          },
+          {
+            "hash": {
+              "md5": "a69972e2fc0e624f0dca5a4ff84f2e1c"
+            },
+            "offset": 2354802,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/vcruntime140_threads.dll",
+            "size": 38480
+          },
+          {
+            "hash": {
+              "md5": "a69972e2fc0e624f0dca5a4ff84f2e1c"
+            },
+            "offset": 2393428,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/vcruntime140_threads.dll",
+            "size": 38480
+          },
+          {
+            "hash": {
+              "md5": "86022b054628e3f079c0c8db40d0fe2f"
+            },
+            "offset": 2432063,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/snapshot_blob.bin",
+            "size": 48390
+          },
+          {
+            "hash": {
+              "md5": "20a577acf3ba0428a9277c5893f4ba73"
+            },
+            "offset": 2480597,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_iostreams-mt-x64.dll",
+            "size": 49152
+          },
+          {
+            "hash": {
+              "md5": "cd1f16736ccc5dd8c8ce8525957f4cfb"
+            },
+            "offset": 2529906,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll",
+            "size": 49152
+          },
+          {
+            "hash": {
+              "md5": "c0c0b4c611561f94798b62eb43097722"
+            },
+            "offset": 2579194,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/vcruntime140_1.dll",
+            "size": 49776
+          },
+          {
+            "hash": {
+              "md5": "c0c0b4c611561f94798b62eb43097722"
+            },
+            "offset": 2629110,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/vcruntime140_1.dll",
+            "size": 49776
+          },
+          {
+            "hash": {
+              "md5": "ac8c21705eebc1dc2b11d2195deb4f93"
+            },
+            "offset": 2679028,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/msvcp140_atomic_wait.dll",
+            "size": 50288
+          },
+          {
+            "hash": {
+              "md5": "ac8c21705eebc1dc2b11d2195deb4f93"
+            },
+            "offset": 2729462,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/msvcp140_atomic_wait.dll",
+            "size": 50288
+          },
+          {
+            "hash": {
+              "md5": "a927e6e58fe20c26e04ec24e8917b8c4"
+            },
+            "offset": 2854569,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_thread-mt-x64.dll",
+            "size": 74752
+          },
+          {
+            "hash": {
+              "md5": "d93d91324a28653d8580420f347190bb"
+            },
+            "offset": 2929472,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/api-ms-win-crt-private-l1-1-0.dll",
+            "size": 75368
+          },
+          {
+            "hash": {
+              "md5": "d93d91324a28653d8580420f347190bb"
+            },
+            "offset": 3004995,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/api-ms-win-crt-private-l1-1-0.dll",
+            "size": 75368
+          },
+          {
+            "hash": {
+              "md5": "e9739ae8b2fa28dcd6f2ef5525da8827"
+            },
+            "offset": 3080494,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/XAPOFX1_5.dll",
+            "size": 77656
+          },
+          {
+            "hash": {
+              "md5": "e9739ae8b2fa28dcd6f2ef5525da8827"
+            },
+            "offset": 3158285,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/XAPOFX1_5.dll",
+            "size": 77656
+          },
+          {
+            "hash": {
+              "md5": "2dfb746efa39ebdd3d68cf94c21d398d"
+            },
+            "offset": 3327554,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/tbbmalloc.dll",
+            "size": 107008
+          },
+          {
+            "hash": {
+              "md5": "2dfb746efa39ebdd3d68cf94c21d398d"
+            },
+            "offset": 3434697,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/tbbmalloc.dll",
+            "size": 107008
+          },
+          {
+            "hash": {
+              "md5": "bfb3091b167550ec6e6454813d3db244"
+            },
+            "offset": 3541836,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/xinput1_3.dll",
+            "size": 107368
+          },
+          {
+            "hash": {
+              "md5": "bfb3091b167550ec6e6454813d3db244"
+            },
+            "offset": 3649339,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/xinput1_3.dll",
+            "size": 107368
+          },
+          {
+            "hash": {
+              "md5": "8b1aeabf23325185c018e0aa3e3a44ae"
+            },
+            "offset": 3756844,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk3-Windows.sig",
+            "size": 118080
+          },
+          {
+            "hash": {
+              "md5": "32da96115c9d783a0769312c0482a62d"
+            },
+            "offset": 3875058,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/vcruntime140.dll",
+            "size": 120400
+          },
+          {
+            "hash": {
+              "md5": "32da96115c9d783a0769312c0482a62d"
+            },
+            "offset": 3995596,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/vcruntime140.dll",
+            "size": 120400
+          },
+          {
+            "hash": {
+              "md5": "f31dd54f8484470f7ab6d6649359a04b"
+            },
+            "offset": 4116179,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkSilenceGenerator.dll",
+            "size": 123880
+          },
+          {
+            "hash": {
+              "md5": "17c559bd53bf76540d56e90292b63f86"
+            },
+            "offset": 4240241,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/Ak3DAudioBedMixer.dll",
+            "size": 126952
+          },
+          {
+            "hash": {
+              "md5": "fe352aca50572f55758d8d77b650d7ae"
+            },
+            "offset": 4367364,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkGain.dll",
+            "size": 132584
+          },
+          {
+            "hash": {
+              "md5": "777963136112a01de8ce2c93dc059869"
+            },
+            "offset": 4500125,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkAudioInput.dll",
+            "size": 132584
+          },
+          {
+            "hash": {
+              "md5": "ead270f776ab3b7a6e10aa51d8e952ec"
+            },
+            "offset": 4632884,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkSineTone.dll",
+            "size": 133096
+          },
+          {
+            "hash": {
+              "md5": "89b3dcf0a92345c3b260f45b21c74855"
+            },
+            "offset": 4766155,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkRecorder.dll",
+            "size": 134632
+          },
+          {
+            "hash": {
+              "md5": "9e9507cfdf25d50c1bc393a1c218c853"
+            },
+            "offset": 4900959,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkDelay.dll",
+            "size": 137704
+          },
+          {
+            "hash": {
+              "md5": "733cfe55790a18958a32b04a7c70a68c"
+            },
+            "offset": 5038841,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkPeakLimiter.dll",
+            "size": 140264
+          },
+          {
+            "hash": {
+              "md5": "8352d5b1c4aa13cc02ec5c100a4b3266"
+            },
+            "offset": 5179238,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/WPOneSDK_64.dll",
+            "size": 141408
+          },
+          {
+            "hash": {
+              "md5": "8aaae801e7dcba2af8e8ca7ccd9c6d13"
+            },
+            "offset": 5320823,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkCompressor.dll",
+            "size": 150504
+          },
+          {
+            "hash": {
+              "md5": "62c3873d30fab47b3bf689d1ecbe7fa2"
+            },
+            "offset": 5471502,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkExpander.dll",
+            "size": 151016
+          },
+          {
+            "hash": {
+              "md5": "ad0dfa81f57a44d2ef0756b331360eb2"
+            },
+            "offset": 5622663,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_filesystem-mt-x64.dll",
+            "size": 152576
+          },
+          {
+            "hash": {
+              "md5": "3e2691e2cadd84750767c7f9a299873a"
+            },
+            "offset": 5775413,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkToneGen.dll",
+            "size": 153576
+          },
+          {
+            "hash": {
+              "md5": "d4dbba501f9f90f6700ba59f1b16faed"
+            },
+            "offset": 5929127,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/WPActivitySDK_64.dll",
+            "size": 156768
+          },
+          {
+            "hash": {
+              "md5": "76bcb8e01b653c6322b5ce662311c392"
+            },
+            "offset": 6086069,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkTremolo.dll",
+            "size": 157160
+          },
+          {
+            "hash": {
+              "md5": "d2c14bed61a021d7cf2736b08acf718e"
+            },
+            "offset": 6243403,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkFlanger.dll",
+            "size": 159720
+          },
+          {
+            "hash": {
+              "md5": "cdb4e2f0ea24b2c1a7bf01b2bdccdd17"
+            },
+            "offset": 6403302,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkParametricEQ.dll",
+            "size": 160744
+          },
+          {
+            "hash": {
+              "md5": "dbca662006c4a767c50614ff65c49ef0"
+            },
+            "offset": 6564207,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/v8_context_snapshot.bin",
+            "size": 165509
+          },
+          {
+            "hash": {
+              "md5": "d2f4a8f4d65e47dd9d50cdbe18642cae"
+            },
+            "offset": 6729895,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkPitchShifter.dll",
+            "size": 167400
+          },
+          {
+            "hash": {
+              "md5": "7bb8b5cdf9c916cd4a688b9fd9b6ce2c"
+            },
+            "offset": 6897478,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkGuitarDistortion.dll",
+            "size": 172520
+          },
+          {
+            "hash": {
+              "md5": "61993bad110e3a935df295702f5c51dc"
+            },
+            "offset": 7070176,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkStereoDelay.dll",
+            "size": 174056
+          },
+          {
+            "hash": {
+              "md5": "948a5f90f1c39b63ac1e2250a708bd7c"
+            },
+            "offset": 7244366,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/WPChatSDK_64.dll",
+            "size": 175200
+          },
+          {
+            "hash": {
+              "md5": "7a0a31f4bb1c194c419d8833b8898c8e"
+            },
+            "offset": 7419747,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.pcl.dll",
+            "size": 176256
+          },
+          {
+            "hash": {
+              "md5": "ad048787b29b4122e6bb2aa0ab4972ca"
+            },
+            "offset": 7596178,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkSynthOne.dll",
+            "size": 178664
+          },
+          {
+            "hash": {
+              "md5": "8a2e8028d83083ce68a5d39f750d0bf7"
+            },
+            "offset": 7775015,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkMotion.dll",
+            "size": 179688
+          },
+          {
+            "hash": {
+              "md5": "93e4eee2cfad36586dc940a1d20552f1"
+            },
+            "offset": 7954888,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.deepdvc.dll",
+            "size": 190592
+          },
+          {
+            "hash": {
+              "md5": "4845614c3e03fd9629e23627e8d696f9"
+            },
+            "offset": 8145624,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_python311-mt-x64.dll",
+            "size": 194048
+          },
+          {
+            "hash": {
+              "md5": "464c6b22cf12bc3ced8b51d801821583"
+            },
+            "offset": 8339851,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkMatrixReverb.dll",
+            "size": 198632
+          },
+          {
+            "hash": {
+              "md5": "5522a6c1bfa29f9d2d90c80832154602"
+            },
+            "offset": 8538667,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.reflex.dll",
+            "size": 198784
+          },
+          {
+            "hash": {
+              "md5": "46a14feaa97fb1d0967ab293527bc3bc"
+            },
+            "offset": 8737591,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_regex-mt-x64.dll",
+            "size": 229376
+          },
+          {
+            "hash": {
+              "md5": "51a7e65a77c0030958b15685b325dad3"
+            },
+            "offset": 9197464,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkConvolutionReverb.dll",
+            "size": 233960
+          },
+          {
+            "hash": {
+              "md5": "721f75dab952db0e8a6a16310376ce94"
+            },
+            "offset": 9431601,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkHarmonizer.dll",
+            "size": 237032
+          },
+          {
+            "hash": {
+              "md5": "b232ba3b8f3a84ff43ba2827d7ff4cef"
+            },
+            "offset": 9668771,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/WPLauncherSDK_64.dll",
+            "size": 239200
+          },
+          {
+            "hash": {
+              "md5": "c63ddf78241d52499f10b00924cf57d7"
+            },
+            "offset": 9908149,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkTimeStretch.dll",
+            "size": 243688
+          },
+          {
+            "hash": {
+              "md5": "d6d2826415632a7dd7d6d80a9c18eb7f"
+            },
+            "offset": 10152012,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkRoomVerb.dll",
+            "size": 250344
+          },
+          {
+            "hash": {
+              "md5": "f1f31dbaa867d5d3db7832fe74956fde"
+            },
+            "offset": 10402549,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/CrankcaseAudioREVModelPlayer.dll",
+            "size": 258184
+          },
+          {
+            "hash": {
+              "md5": "458fd955bb57f4ba8c1b7ece1984aa7c"
+            },
+            "offset": 10660898,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/en-GB.pak",
+            "size": 258784
+          },
+          {
+            "hash": {
+              "md5": "bc5d66a78840bfaff5bfc362de64afb8"
+            },
+            "offset": 10919827,
+            "path": "Client/WindowsNoEditor/Engine/Content/Renderer/TessellationTable.bin",
+            "size": 259568
+          },
+          {
+            "hash": {
+              "md5": "d5ec0963c300f50dd7271980ffd6e06d"
+            },
+            "offset": 11179574,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/MasteringSuite.dll",
+            "size": 260072
+          },
+          {
+            "hash": {
+              "md5": "90a7c0c53ecda606c48d66eb9621469f"
+            },
+            "offset": 11439811,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/en-US.pak",
+            "size": 262167
+          },
+          {
+            "hash": {
+              "md5": "83cf11d532ddded908fb8feb6b702b89"
+            },
+            "offset": 11702143,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/zh-TW.pak",
+            "size": 263978
+          },
+          {
+            "hash": {
+              "md5": "2ffbccab500c49a760a23814e5bd366a"
+            },
+            "offset": 11966286,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/zh-CN.pak",
+            "size": 265445
+          },
+          {
+            "hash": {
+              "md5": "6fd1abfc3bb7051f76502bed89aad34f"
+            },
+            "offset": 12231863,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/msvcp140_2.dll",
+            "size": 267888
+          },
+          {
+            "hash": {
+              "md5": "6fd1abfc3bb7051f76502bed89aad34f"
+            },
+            "offset": 12499887,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/msvcp140_2.dll",
+            "size": 267888
+          },
+          {
+            "hash": {
+              "md5": "a7dbd9246cbdae1447753d6326aaa7f3"
+            },
+            "offset": 12767937,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/id.pak",
+            "size": 279996
+          },
+          {
+            "hash": {
+              "md5": "a3774afbfa0a780af02bbc8e7d3fff2e"
+            },
+            "offset": 13048095,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/et.pak",
+            "size": 282645
+          },
+          {
+            "hash": {
+              "md5": "1c6ce46b2b662bced3460e7de1893b43"
+            },
+            "offset": 13330902,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/nb.pak",
+            "size": 286157
+          },
+          {
+            "hash": {
+              "md5": "b60f4cdcde2712460728c318ecd11f4e"
+            },
+            "offset": 13617221,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sv.pak",
+            "size": 287757
+          },
+          {
+            "hash": {
+              "md5": "43ba10a1a67769457ac86f0538b56ce9"
+            },
+            "offset": 13905140,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fi.pak",
+            "size": 290495
+          },
+          {
+            "hash": {
+              "md5": "c1f5cccd0a9ce79700d8a1f138fee2db"
+            },
+            "offset": 14195797,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ms.pak",
+            "size": 292221
+          },
+          {
+            "hash": {
+              "md5": "dbf67fff020b8f977c6eb83a5ada9ba4"
+            },
+            "offset": 14488180,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/da.pak",
+            "size": 293792
+          },
+          {
+            "hash": {
+              "md5": "c2eacfed7055cf089ef4eef0319da36a"
+            },
+            "offset": 14782134,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sw.pak",
+            "size": 295655
+          },
+          {
+            "hash": {
+              "md5": "77fedb396ef1a078c815bfe2ee70209e"
+            },
+            "offset": 15077951,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/nl.pak",
+            "size": 295863
+          },
+          {
+            "hash": {
+              "md5": "4d83210379212cbf810d748e70503056"
+            },
+            "offset": 15373976,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/tr.pak",
+            "size": 306063
+          },
+          {
+            "hash": {
+              "md5": "7e53e5ce0f0ed1c148ddd4bfad667b34"
+            },
+            "offset": 15680201,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/it.pak",
+            "size": 307951
+          },
+          {
+            "hash": {
+              "md5": "b0c6bf050ee8560dceb99f7f941b65b5"
+            },
+            "offset": 15988317,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pt-BR.pak",
+            "size": 308037
+          },
+          {
+            "hash": {
+              "md5": "6a53f36223df445dfe277b1d20a1b77a"
+            },
+            "offset": 16296520,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/es-419.pak",
+            "size": 312442
+          },
+          {
+            "hash": {
+              "md5": "3f92231602c23966a77a8aca67f47c8f"
+            },
+            "offset": 16609127,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pt-PT.pak",
+            "size": 312611
+          },
+          {
+            "hash": {
+              "md5": "496b0eafb9d70a574bf0ed7ec0981df5"
+            },
+            "offset": 16921900,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hr.pak",
+            "size": 313044
+          },
+          {
+            "hash": {
+              "md5": "b95524a75d20ae0b552f56ce20e6c6ed"
+            },
+            "offset": 17235106,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/es.pak",
+            "size": 315159
+          },
+          {
+            "hash": {
+              "md5": "48b63a9e963bba1fa1114f864eaea3b3"
+            },
+            "offset": 17550427,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/de.pak",
+            "size": 316037
+          },
+          {
+            "hash": {
+              "md5": "e230d7ec7fe70fb9437fa0f3e6cb9273"
+            },
+            "offset": 17866626,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sl.pak",
+            "size": 316275
+          },
+          {
+            "hash": {
+              "md5": "b5ccbd77605b7cdc145ed67b518da41f"
+            },
+            "offset": 18183063,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ca.pak",
+            "size": 318594
+          },
+          {
+            "hash": {
+              "md5": "18674de0b16be676410983a14f4f4612"
+            },
+            "offset": 18501819,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ko.pak",
+            "size": 318635
+          },
+          {
+            "hash": {
+              "md5": "5060adb00536f7955bde136d42a0e956"
+            },
+            "offset": 18820616,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ro.pak",
+            "size": 320345
+          },
+          {
+            "hash": {
+              "md5": "2123e24de95db36a407e051d5f935c68"
+            },
+            "offset": 19141088,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/tbb12.dll",
+            "size": 321024
+          },
+          {
+            "hash": {
+              "md5": "2123e24de95db36a407e051d5f935c68"
+            },
+            "offset": 19462243,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/tbb12.dll",
+            "size": 321024
+          },
+          {
+            "hash": {
+              "md5": "d8e2cdec28b919b43a8cf8b9a3653737"
+            },
+            "offset": 19783398,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/concrt140.dll",
+            "size": 322672
+          },
+          {
+            "hash": {
+              "md5": "d8e2cdec28b919b43a8cf8b9a3653737"
+            },
+            "offset": 20106205,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/concrt140.dll",
+            "size": 322672
+          },
+          {
+            "hash": {
+              "md5": "f9cfb40f6bf2bec048a5e528d41ddb3c"
+            },
+            "offset": 20429040,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fil.pak",
+            "size": 325067
+          },
+          {
+            "hash": {
+              "md5": "df826bb020ab7f6ab269cc16bf413ea7"
+            },
+            "offset": 20754269,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/pl.pak",
+            "size": 325355
+          },
+          {
+            "hash": {
+              "md5": "eb11415a7c49ff67a7eec63945f2ce74"
+            },
+            "offset": 21079786,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/cs.pak",
+            "size": 325971
+          },
+          {
+            "hash": {
+              "md5": "ecc4fcc7d8ac383fc8b29a2243bc729d"
+            },
+            "offset": 21405919,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sk.pak",
+            "size": 331329
+          },
+          {
+            "hash": {
+              "md5": "6f61733994c4e7396f26884edc23e663"
+            },
+            "offset": 21737410,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/lv.pak",
+            "size": 334614
+          },
+          {
+            "hash": {
+              "md5": "8cbaf4c42722a8dfafc1f163a4e77d55"
+            },
+            "offset": 22072186,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hu.pak",
+            "size": 336131
+          },
+          {
+            "hash": {
+              "md5": "6fe4f372d1a88c446ab949520cd73ff4"
+            },
+            "offset": 22408479,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/lt.pak",
+            "size": 337360
+          },
+          {
+            "hash": {
+              "md5": "f90a48e4af5d40522cf5ba3e114913cd"
+            },
+            "offset": 22746001,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fr.pak",
+            "size": 343306
+          },
+          {
+            "hash": {
+              "md5": "82920fec369816bfcd1ada12e0eb8edb"
+            },
+            "offset": 23089457,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/boost_program_options-mt-x64.dll",
+            "size": 345088
+          },
+          {
+            "hash": {
+              "md5": "0f8bdf046d2bb1e593a490cce4af81bf"
+            },
+            "offset": 23434678,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/vccorlib140.dll",
+            "size": 351824
+          },
+          {
+            "hash": {
+              "md5": "0f8bdf046d2bb1e593a490cce4af81bf"
+            },
+            "offset": 23786639,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/vccorlib140.dll",
+            "size": 351824
+          },
+          {
+            "hash": {
+              "md5": "bdfe79afd9c2eea9db6cb43404efd10f"
+            },
+            "offset": 24138625,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/vi.pak",
+            "size": 359978
+          },
+          {
+            "hash": {
+              "md5": "eea0ce087807d0c1901f0ef463cb6f4e"
+            },
+            "offset": 24498765,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ja.pak",
+            "size": 380325
+          },
+          {
+            "hash": {
+              "md5": "f9f21c518a726e679c687759564062eb"
+            },
+            "offset": 24879252,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/he.pak",
+            "size": 397651
+          },
+          {
+            "hash": {
+              "md5": "d4e407625cc8cd005866905b86cca2a9"
+            },
+            "offset": 25277051,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/libEGL.dll",
+            "size": 403968
+          },
+          {
+            "hash": {
+              "md5": "cef3427b6d77b15992e7acf757d4d357"
+            },
+            "offset": 25681156,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk0-Windows.sig",
+            "size": 419488
+          },
+          {
+            "hash": {
+              "md5": "9eada272c5be1659523be7b6c4b65459"
+            },
+            "offset": 26100814,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/swiftshader/libEGL.dll",
+            "size": 421888
+          },
+          {
+            "hash": {
+              "md5": "3143227da913e2e17ee1c06515d14999"
+            },
+            "offset": 26522864,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/am.pak",
+            "size": 452150
+          },
+          {
+            "hash": {
+              "md5": "c2c0be35cca79c3b083172ba8f6e1bce"
+            },
+            "offset": 26975176,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/fa.pak",
+            "size": 455382
+          },
+          {
+            "hash": {
+              "md5": "beea7af431e9dcd4ad77a4308bb7b0bc"
+            },
+            "offset": 27430742,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.dlss_g.dll",
+            "size": 459392
+          },
+          {
+            "hash": {
+              "md5": "15903ea3a62c0521d4fb26e8c789cb79"
+            },
+            "offset": 27890296,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ar.pak",
+            "size": 478581
+          },
+          {
+            "hash": {
+              "md5": "29e6ae8c57f684caee75ce292d8e947f"
+            },
+            "offset": 28369039,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/sr.pak",
+            "size": 487444
+          },
+          {
+            "hash": {
+              "md5": "7accb66081b07793b85f49bd98049a26"
+            },
+            "offset": 28856645,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/uk.pak",
+            "size": 512486
+          },
+          {
+            "hash": {
+              "md5": "9c8edf9d0a330f3d6b50e194b14278f1"
+            },
+            "offset": 29369293,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ru.pak",
+            "size": 513810
+          },
+          {
+            "hash": {
+              "md5": "68be7ea62606849b36dc4101db9ff6f5"
+            },
+            "offset": 29883265,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/bg.pak",
+            "size": 515618
+          },
+          {
+            "hash": {
+              "md5": "4f7513ff4de6303088db28dcbcef372c"
+            },
+            "offset": 30399014,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/XAudio2_7.dll",
+            "size": 518488
+          },
+          {
+            "hash": {
+              "md5": "4f7513ff4de6303088db28dcbcef372c"
+            },
+            "offset": 30917637,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/XAudio2_7.dll",
+            "size": 518488
+          },
+          {
+            "hash": {
+              "md5": "f29eeac9e4fef04805e2e0127775830a"
+            },
+            "offset": 31436287,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/el.pak",
+            "size": 564535
+          },
+          {
+            "hash": {
+              "md5": "e948b2d81d89c2e8935c8b76f076a851"
+            },
+            "offset": 32001010,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.interposer.dll",
+            "size": 569472
+          },
+          {
+            "hash": {
+              "md5": "7acbc57d268a691247b4a94fecfa42b4"
+            },
+            "offset": 32570612,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/msvcp140.dll",
+            "size": 575568
+          },
+          {
+            "hash": {
+              "md5": "7acbc57d268a691247b4a94fecfa42b4"
+            },
+            "offset": 33146314,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/msvcp140.dll",
+            "size": 575568
+          },
+          {
+            "hash": {
+              "md5": "99c258194c6a2f3725ef1ecdd61633ac"
+            },
+            "offset": 33722044,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/th.pak",
+            "size": 597955
+          },
+          {
+            "hash": {
+              "md5": "e37e4584e2f218c4d9cad1502ee55bb6"
+            },
+            "offset": 34320161,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/mr.pak",
+            "size": 628384
+          },
+          {
+            "hash": {
+              "md5": "1e29e91f37cab85972bafce24e735dfb"
+            },
+            "offset": 35589981,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/gu.pak",
+            "size": 642545
+          },
+          {
+            "hash": {
+              "md5": "da7c6dabcb26c93b135a99f36f1457d8"
+            },
+            "offset": 36232707,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Media/AppleProResMedia/Binaries/ThirdParty/Win64/ProResToolbox.dll",
+            "size": 652800
+          },
+          {
+            "hash": {
+              "md5": "fdf32f7eb601f4721967e489ffc1a42b"
+            },
+            "offset": 36885669,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/hi.pak",
+            "size": 665934
+          },
+          {
+            "hash": {
+              "md5": "735713f2ae9a845b1821487a192d1d0f"
+            },
+            "offset": 37551765,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/bn.pak",
+            "size": 671277
+          },
+          {
+            "hash": {
+              "md5": "5824e3632bb1a3d0743a472610518402"
+            },
+            "offset": 38223226,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/sl.common.dll",
+            "size": 674432
+          },
+          {
+            "hash": {
+              "md5": "6acbc2e3c0845d52a8af7c9eb8aa29c4"
+            },
+            "offset": 38897820,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/te.pak",
+            "size": 707613
+          },
+          {
+            "hash": {
+              "md5": "e0fcfbe60e84580fa8cec1d1e5b67e59"
+            },
+            "offset": 39605595,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/kn.pak",
+            "size": 746654
+          },
+          {
+            "hash": {
+              "md5": "26737e88032aff83e145283a8a405798"
+            },
+            "offset": 40352411,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ta.pak",
+            "size": 758488
+          },
+          {
+            "hash": {
+              "md5": "5b3d7aaeb81aa3502a57af94866f247d"
+            },
+            "offset": 41111069,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/chrome_100_percent.pak",
+            "size": 780548
+          },
+          {
+            "hash": {
+              "md5": "d534771dcb24d92c11aeb2524e169297"
+            },
+            "offset": 41891779,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/locales/ml.pak",
+            "size": 782773
+          },
+          {
+            "hash": {
+              "md5": "51d0b85251b29a6dd2950114bebd841b"
+            },
+            "offset": 42674690,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk0-Windows.utoc",
+            "size": 788006
+          },
+          {
+            "hash": {
+              "md5": "db4a449e56b18766b1e8f0efacd3a9fa"
+            },
+            "offset": 43462881,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/WwiseProjectDatabase.dll",
+            "size": 831976
+          },
+          {
+            "hash": {
+              "md5": "835591acabfb69a6f9dace12711f2243"
+            },
+            "offset": 44295025,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll",
+            "size": 847440
+          },
+          {
+            "hash": {
+              "md5": "49810b19bdaf9271390ac95c9d2d2ec9"
+            },
+            "offset": 46135328,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-BOOT.sys",
+            "size": 1076336
+          },
+          {
+            "hash": {
+              "md5": "63119ec83661937fcb17566e6885a5e8"
+            },
+            "offset": 47211801,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk4-Windows.pak",
+            "size": 1116998
+          },
+          {
+            "hash": {
+              "md5": "6a44a2235d33b3f154fc50dc72e8ea61"
+            },
+            "offset": 48328929,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/ucrtbase.dll",
+            "size": 1123944
+          },
+          {
+            "hash": {
+              "md5": "6a44a2235d33b3f154fc50dc72e8ea61"
+            },
+            "offset": 49453007,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/ucrtbase.dll",
+            "size": 1123944
+          },
+          {
+            "hash": {
+              "md5": "f9b49a5e3352a5e17b8411b7f1c36050"
+            },
+            "offset": 50577103,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/chrome_elf.dll",
+            "size": 1126400
+          },
+          {
+            "hash": {
+              "md5": "f8890823d5b487261efba17bd63ae903"
+            },
+            "offset": 51703673,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/chrome_200_percent.pak",
+            "size": 1358791
+          },
+          {
+            "hash": {
+              "md5": "ce94029c20227191bf97f6d719b651c5"
+            },
+            "offset": 53062627,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll",
+            "size": 1714176
+          },
+          {
+            "hash": {
+              "md5": "f4322a62dc6427fa9a7ec6f09b253aa1"
+            },
+            "offset": 56617649,
+            "path": "Client/WindowsNoEditor/HT/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkSoundEngineDLL.dll",
+            "size": 1857512
+          },
+          {
+            "hash": {
+              "md5": "f97b15a663eb59ba6a9fc766e703c103"
+            },
+            "offset": 58475307,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
+            "size": 2221984
+          },
+          {
+            "hash": {
+              "md5": "a2c1cdfb561609d7b61d6a04c10579a6"
+            },
+            "offset": 63170221,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/MsQuic/v220/win64/msquic.dll",
+            "size": 2536368
+          },
+          {
+            "hash": {
+              "md5": "605b08c24f4981260154e8f6deddefb3"
+            },
+            "offset": 65706727,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk5-Windows.utoc",
+            "size": 2644950
+          },
+          {
+            "hash": {
+              "md5": "acc98a721d54c98614a8b7361276adff"
+            },
+            "offset": 68351850,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/swiftshader/libGLESv2.dll",
+            "size": 2745856
+          },
+          {
+            "hash": {
+              "md5": "24d519d448832298b4e0325d05249a57"
+            },
+            "offset": 71097840,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/CrashCapture.exe",
+            "size": 2818144
+          },
+          {
+            "hash": {
+              "md5": "ac7a13d566d84f1df5cba32412360775"
+            },
+            "offset": 73916172,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/nvngx_deepdvc.dll",
+            "size": 3144304
+          },
+          {
+            "hash": {
+              "md5": "0957deba0ba33acb7b33513ee20cad4a"
+            },
+            "offset": 77060627,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-Service64.exe",
+            "size": 3275168
+          },
+          {
+            "hash": {
+              "md5": "5d48eca681b31f1e66b0f28f15e34113"
+            },
+            "offset": 83622076,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-BASE.sys",
+            "size": 3288760
+          },
+          {
+            "hash": {
+              "md5": "fa0ea9e5b60e864504e58744243d80b8"
+            },
+            "offset": 86910974,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk1-Windows.utoc",
+            "size": 3333892
+          },
+          {
+            "hash": {
+              "md5": "3ae3a76d956fb8d27c2382dd83993f8f"
+            },
+            "offset": 90245007,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/D3D12/x64/D3D12Core.dll",
+            "size": 3334176
+          },
+          {
+            "hash": {
+              "md5": "b4d2227230c8f7d3b93d53b3c41c25ca"
+            },
+            "offset": 93579329,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-Tray.exe",
+            "size": 4237656
+          },
+          {
+            "hash": {
+              "md5": "222d020bd33c90170a8296adc1b7036a"
+            },
+            "offset": 97817141,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/d3dcompiler_47.dll",
+            "size": 4346120
+          },
+          {
+            "hash": {
+              "md5": "1ef63c31315f1dbfa57b66f6aa4e76ea"
+            },
+            "offset": 102163391,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/CrashSDK.dll",
+            "size": 4603488
+          },
+          {
+            "hash": {
+              "md5": "8ad26ad8818e1859f325771d43b05f2e"
+            },
+            "offset": 106767018,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/EpicWebHelper.exe",
+            "size": 4910592
+          },
+          {
+            "hash": {
+              "md5": "89454f173319872a5fa975b26d028f9d"
+            },
+            "offset": 111677756,
+            "path": "Client/WindowsNoEditor/Engine/Content/SlateDebug/Fonts/LastResort.ttf",
+            "size": 5395052
+          },
+          {
+            "hash": {
+              "md5": "5e8bf5c639eb2eb02bb0729fbb11c3fb"
+            },
+            "offset": 117072987,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll",
+            "size": 5431880
+          },
+          {
+            "hash": {
+              "md5": "377ac5db2893e26b960d232bda606979"
+            },
+            "offset": 122505092,
+            "path": "Client/WindowsNoEditor/HT/Content/RuntimeData/c2917c1ee55a7f35baecd4247ae33d81/88bb766f0cc321759ed2eeb0bc06be5d/0a30119fe690b02858f068588b10f7f9.hpw",
+            "size": 5495680
+          },
+          {
+            "hash": {
+              "md5": "0f39216e0881c7eefbcd96cb5e1751be"
+            },
+            "offset": 128000997,
+            "path": "Client/WindowsNoEditor/HT/Content/RuntimeData/c2917c1ee55a7f35baecd4247ae33d81/88bb766f0cc321759ed2eeb0bc06be5d/0f28a6e9088d5c973c9d6961a810c387.hpw",
+            "size": 5754520
+          },
+          {
+            "hash": {
+              "md5": "b5e7c9c1ce90b5c30b958c7aa12509d3"
+            },
+            "offset": 133755663,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/D3D12/x64/d3d12SDKLayers.dll",
+            "size": 5773344
+          },
+          {
+            "hash": {
+              "md5": "9c297aa318a65e8e132e37574c9198d8"
+            },
+            "offset": 139529134,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/global.ucas",
+            "size": 6172656
+          },
+          {
+            "hash": {
+              "md5": "fa787133b7b31178af5af542345dca06"
+            },
+            "offset": 145701931,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/CrashClientReporter.exe",
+            "size": 6240864
+          },
+          {
+            "hash": {
+              "md5": "49230ad94ed6169933cd0457501d9cb4"
+            },
+            "offset": 158594508,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/amd_fidelityfx_dx12.dll",
+            "size": 6675664
+          },
+          {
+            "hash": {
+              "md5": "e766d6ab0036471af1e606fd77665291"
+            },
+            "offset": 165270323,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/libGLESv2.dll",
+            "size": 6795776
+          },
+          {
+            "hash": {
+              "md5": "b6252587a16744802844fa4e1e5752a1"
+            },
+            "offset": 179174939,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/resources.pak",
+            "size": 7285408
+          },
+          {
+            "hash": {
+              "md5": "e1dee0743e4648d0326a62336742f008"
+            },
+            "offset": 186460483,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/PatcherSDK_x64.dll",
+            "size": 7370336
+          },
+          {
+            "hash": {
+              "md5": "f59b451334cc2fbdb5f1f206e19e1b89"
+            },
+            "offset": 193831005,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/StreamlineCore/Binaries/ThirdParty/Win64/nvngx_dlssg.dll",
+            "size": 7518320
+          },
+          {
+            "hash": {
+              "md5": "6515118ff9a1cdb6ab542dd2cf54e7d3"
+            },
+            "offset": 201349463,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk2-Windows.utoc",
+            "size": 7689526
+          },
+          {
+            "hash": {
+              "md5": "2c3c22a3c9770dba2edb7e44de1a2a3e"
+            },
+            "offset": 209039214,
+            "path": "Client/WindowsNoEditor/HT/Content/RuntimeData/c2917c1ee55a7f35baecd4247ae33d81/078066d69f5c4afc7a7a33abc492f30a/2a2c80a19120b4c6d3cab76839b550f7.hpw",
+            "size": 8337658
+          },
+          {
+            "hash": {
+              "md5": "da533f7b01cd90ad1a61121d3ec1db25"
+            },
+            "offset": 217377097,
+            "path": "Client/WindowsNoEditor/HT/Content/RuntimeData/c2917c1ee55a7f35baecd4247ae33d81/078066d69f5c4afc7a7a33abc492f30a/56cbc435174d96756425181feebdc688.hpw",
+            "size": 8349147
+          },
+          {
+            "hash": {
+              "md5": "ad2be5bd8b28f7a59aa585a8d8ddada6"
+            },
+            "offset": 225726396,
+            "path": "Client/WindowsNoEditor/HT/Content/Movies/FFMpeg/BGMovies/Hotori_Video_4.mp4",
+            "size": 8657835
+          },
+          {
+            "hash": {
+              "md5": "24e8d4deb9b45575e5526c0fbd87ab27"
+            },
+            "offset": 234384456,
+            "path": "Client/WindowsNoEditor/HT/Content/RuntimeData/c2917c1ee55a7f35baecd4247ae33d81/078066d69f5c4afc7a7a33abc492f30a/516d5572f36397d1100b2dcf2c68b6bf.hpw",
+            "size": 8860757
+          },
+          {
+            "hash": {
+              "md5": "80a7528515595d8b0bf99a477a7eff0d"
+            },
+            "offset": 243245361,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/icudtl.dat",
+            "size": 10413488
+          },
+          {
+            "hash": {
+              "md5": "80a7528515595d8b0bf99a477a7eff0d"
+            },
+            "offset": 253659007,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/ThirdParty/CEF3/Win64/Resources/icudtl.dat",
+            "size": 10413488
+          },
+          {
+            "hash": {
+              "md5": "18f5153933cf0fb60583340c213e9fe1"
+            },
+            "offset": 264072641,
+            "path": "Client/WindowsNoEditor/Engine/Extras/Redist/en-us/vc_redist.arm64.exe",
+            "size": 11722888
+          },
+          {
+            "hash": {
+              "md5": "ec4e8425c502eb4752672309c04782c4"
+            },
+            "offset": 275795715,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/NNE/NNERuntimeORT/Binaries/ThirdParty/Onnxruntime/Win64/onnxruntime.dll",
+            "size": 14682160
+          },
+          {
+            "hash": {
+              "md5": "e800ef5ddfcf10126258b80357c3ad95"
+            },
+            "offset": 290478013,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk4-Windows.utoc",
+            "size": 15714404
+          },
+          {
+            "hash": {
+              "md5": "6aa2de43d7794a904a75c001730e463b"
+            },
+            "offset": 306192555,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk3-Windows.utoc",
+            "size": 16877204
+          },
+          {
+            "hash": {
+              "md5": "b920c97a554de17d560acfb4f4d41d02"
+            },
+            "offset": 341080306,
+            "path": "Client/WindowsNoEditor/HT/Binaries/Win64/DML/x64/DirectML.dll",
+            "size": 18527264
+          },
+          {
+            "hash": {
+              "md5": "493cdca9a9c51cb2c1ed645a8a0f9e2b"
+            },
+            "offset": 359607738,
+            "path": "Client/WindowsNoEditor/Engine/Programs/CrashReportClient/Content/Paks/CrashReportClient.pak",
+            "size": 21759921
+          },
+          {
+            "hash": {
+              "md5": "f75b4fb35451403b3164f483a1369dd6"
+            },
+            "offset": 381367796,
+            "path": "Client/WindowsNoEditor/HT/Content/Paks/pakchunk1-Windows.pak",
+            "size": 22944337
+          },
+          {
+            "hash": {
+              "md5": "c0077fe61901918d4e99c9d631245c60"
+            },
+            "offset": 404312277,
+            "path": "Client/WindowsNoEditor/Engine/Extras/Redist/en-us/vc_redist.x64.exe",
+            "size": 25641968
+          },
+          {
+            "hash": {
+              "md5": "d5e0b028b3bd8e3fe1a9dd9094e36919"
+            },
+            "offset": 429954388,
+            "path": "Client/WindowsNoEditor/Engine/Binaries/Win64/CrashReportClient.exe",
+            "size": 27920384
+          },
+          {
+            "hash": {
+              "md5": "cdf14cef11f7a3547548e301147b4a1f"
+            },
+            "offset": 486330984,
+            "path": "Client/WindowsNoEditor/Engine/Plugins/Runtime/Nvidia/DLSS/Binaries/ThirdParty/Win64/nvngx_dlssd.dll",
+            "size": 28590704
+          }
+        ]
+      },
+      {
+        "asset": 25,
+        "members": [
+          {
+            "hash": {
+              "md5": "1332ab44fd989b7446daa95bcb61ab67"
+            },
+            "offset": 29532652,
+            "path": "Client/WindowsNoEditor/HT/Content/Movies/FFMpeg/advert/advert_1.mp4",
+            "size": 30452116
+          }
+        ]
+      },
+      {
+        "asset": 26,
+        "members": [
+          {
+            "hash": {
+              "md5": "495e4ca8a6bf822a00dedf19fcdbd08d"
+            },
+            "offset": 5401,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/global.utoc",
+            "size": 2054
+          },
+          {
+            "hash": {
+              "md5": "5bdeed7e19e4ea8bbd23f17e7b2481bd"
+            },
+            "offset": 10007501,
+            "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/global.ucas",
+            "size": 6651424
+          }
+        ]
+      }
+    ],
+    "unpackedBytes": 645547316
+  },
+  "schema": 1,
+  "selection": {
+    "channel": "cn",
+    "quality": "",
+    "version": "1.5.13"
+  },
+  "type": "game-install-target"
+}
