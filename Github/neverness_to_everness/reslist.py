@@ -7,9 +7,6 @@ from itertools import chain
 from ..main_routine import game_path
 from ..publisher import byte_count, md5, name
 
-# 此入口来自国服正式清单，不从资源包目录名或 EXE 后缀猜测。
-ENTRY = "Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe"
-
 
 def read_xml(data, tag):
     # 只接收发布方的 UTF-8 清单，不展开 DTD 或实体。
@@ -149,6 +146,4 @@ def inventory(config, xml, version):
     if len(declared) != len(rows) or declared.pop("baseTag", None) != (version, size):
         raise ValueError("异环正式配置的分包声明无效")
     base = group(xml, size)
-    if not any(row["path"] == ENTRY and row["size"] for row in base["files"]):
-        raise ValueError("异环国服正式清单缺少游戏主程序")
-    return {"entry": ENTRY, "base": base, "optional": optional_groups(xml.findall("BaseVersion"), declared)}
+    return {"base": base, "optional": optional_groups(xml.findall("BaseVersion"), declared)}

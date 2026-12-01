@@ -1,10 +1,14 @@
 # 资源包版号独立于游戏客户端版本，交付内容变化时由发布工具升版。
-version = "1.0.3"
+version = "1.0.4"
 
 type = "game"
 id = "neverness-to-everness"
 game = "异环"
 default_channel = "cn"
+
+# 主程序相对于安装后的游戏本体目录；发布时须在官方基础包中核实。
+[main_routine]
+src = "Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe"
 
 # 登记图标后客户端才会发现此资料包，背景可选。
 [entrypoints]

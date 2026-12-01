@@ -24,7 +24,9 @@ BRANCH = "/PC_150/Version/Windows"
 BOOT = "/publish_PC/Version/Windows/config.xml"
 CONFIG = PRIMARY + BRANCH + "/config.xml"
 LIST = PRIMARY + BRANCH + "/version/1.5.13/ResList.bin.zip"
-GAME_ENTRY = "Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe"
+# 夹具故意不用真实主程序名，避免路径仍来自生产常量时测试也通过。
+GAME_ENTRY = "Fixture/Win64/Configured Client.exe"
+MAIN_ROUTINE = f'[main_routine]\nsrc = "{GAME_ENTRY}"\n'
 DIGEST = "0123456789abcdef" * 2
 
 # 包成员没有独立对象；安装体积不能直接累加 CDN 传输字节数。
@@ -79,7 +81,7 @@ class NevernessPublishTests(unittest.TestCase):
         self.source = sync.config_path(GAME, self.root)
         self.source.parent.mkdir(parents=True)
         self.source.write_text(f'type = "game"\nid = "{GAME}"\nversion = "1.0.0"\ngame = "异环"\n'
-                               'default_channel = "cn"\n[entrypoints]\ncatalog = "manifests/index.json"\n'
+                               f'default_channel = "cn"\n{MAIN_ROUTINE}[entrypoints]\ncatalog = "manifests/index.json"\n'
                                'icon = "index.webp"\nbackground = "background.webp"\n[channels.cn]\nname = "国服官服"\n'
                                f'app_id = "1289"\ncdn_roots = ["{PRIMARY}", "{MIRROR}"]\n', encoding="utf-8")
         # 两张图用不同的内容，能发现交付文件路径与摘要串用。
@@ -146,6 +148,21 @@ class NevernessPublishTests(unittest.TestCase):
         self.assertEqual((action["kind"], action["unpackedBytes"], pack["asset"]), ("patcherpak", 16, 1))
         # 传输摘要覆盖整包；每个成品另保留自己的范围和摘要。
         self.assertEqual(pack["members"][0], {"path": "Client/a.utoc", "offset": 17, "size": 6, "hash": {"md5": "c" * 32}})
+
+    def test_invalid_main_routine_preserves_published_release(self):
+        self.fixture()
+        sync.sync_game(GAME, self.root)
+        config = self.source.read_text(encoding="utf-8")
+        snapshot = {path: path.read_bytes() for path in self.manifests.rglob("*.json")}
+        # 缺少声明或路径在基础包之外都不得改用另一个文件，也不得覆盖旧快照。
+        for declaration, error in (("", r"\[main_routine\]\.src"),
+                                   ('[main_routine]\nsrc = "Client/Missing.exe"\n', "Client/Missing.exe")):
+            invalid = config.replace(MAIN_ROUTINE, declaration)
+            self.source.write_text(invalid, encoding="utf-8")
+            with self.subTest(error=error), self.assertRaisesRegex(ValueError, error):
+                sync.sync_game(GAME, self.root)
+            self.assertEqual({path: path.read_bytes() for path in self.manifests.rglob("*.json")}, snapshot)
+            self.assertEqual(self.source.read_text(encoding="utf-8"), invalid)
 
     def test_bad_checksum_or_pack_boundary_does_not_replace_release(self):
         self.fixture()

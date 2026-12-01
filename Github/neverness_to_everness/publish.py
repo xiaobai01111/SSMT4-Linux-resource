@@ -6,12 +6,15 @@ import io
 import json
 import re
 import subprocess
+import tomllib
 import zipfile
 import zlib
+from functools import partial
 from urllib.request import Request
 
 from .. import catalog
 from ..game_version import version_parts
+from ..main_routine import game_path
 from ..publisher import md5, name, public_url, request_bytes
 from .reslist import inventory, read_xml
 
@@ -122,16 +125,22 @@ def unpack(data, app_id):
     return inflate(result.stdout, size)
 
 
-def collect(source):
+def collect(source, entry):
     app_id = source["app_id"]
     if not re.fullmatch(r"[0-9]{1,8}", app_id):
         raise ValueError("异环渠道的 app_id 无效")
     # 只从配置登记的官方节点读取，同一个 ResList 在分支与版本路径下固定。
     cdns = tuple(public_url(url.rstrip("/")) for url in source["cdn_roots"])
-    return release(source, cdns, formal_branch(app_id, cdns))
+    formal = release(app_id, cdns, formal_branch(app_id, cdns))
+    # ResList 只验证已配置的入口是正式基础包中的独立文件，不替资源包选择主程序。
+    files = formal["base"]["files"]
+    if not any(row["path"] == entry and row["size"] for row in files):
+        raise ValueError(f"异环国服正式清单缺少游戏主程序：{entry}")
+    formal["entry"] = entry
+    return catalog.Channel({"name": source["name"]}, formal)
 
 
-def release(source, cdns, identity):
+def release(app_id, cdns, identity):
     branch, config = identity
     version = config.findtext("ResVersion")
     # 版本原文进入 CDN 路径，不能用不受约束的上游字符串。
@@ -139,14 +148,13 @@ def release(source, cdns, identity):
     roots = tuple(root + "/" + branch for root in cdns)
     path = f"{WINDOWS}/version/{version}/ResList.bin.zip"
     want = md5(config.findtext("Extra/listHash"))
-    xml = unpack(request_metadata(roots, path), source["app_id"])
+    xml = unpack(request_metadata(roots, path), app_id)
     # 校验解压后的原始 XML，而不是只验证 ZIP 可解开。
     if hashlib.md5(xml, usedforsecurity=False).hexdigest() != want:
         raise ValueError(f"异环 {version} ResList 的 MD5 与正式分支不符")
     lists = inventory(config, read_xml(xml, "ResList"), version)
-    formal = {"protocol": "perfect-world-patcher", "version": version, "branch": branch, "cdnRoots": roots,
-              "configUrl": roots[0] + WINDOWS + "/config.xml", "resListUrl": roots[0] + path, "listMd5": want, **lists}
-    return catalog.Channel({"name": source["name"]}, formal)
+    return {"protocol": "perfect-world-patcher", "version": version, "branch": branch, "cdnRoots": roots,
+            "configUrl": roots[0] + WINDOWS + "/config.xml", "resListUrl": roots[0] + path, "listMd5": want, **lists}
 
 
 def asset(path, row, roots):
@@ -180,4 +188,10 @@ def install_targets(_stage, _sources, channels):
 
 
 def publish(config_path, destination, _cache):
-    return catalog.publish(config_path, destination, (collect, install_targets))
+    config = tomllib.loads(config_path.read_text(encoding="utf-8"))
+    # 与其他资源包一样从配置取精确路径，不在索引缺失时猜测 EXE。
+    try:
+        entry = game_path(config["main_routine"]["src"])
+    except (KeyError, TypeError, ValueError) as error:
+        raise ValueError(f"异环 [main_routine].src 无效：{error}") from error
+    return catalog.publish(config_path, destination, (partial(collect, entry=entry), install_targets))
