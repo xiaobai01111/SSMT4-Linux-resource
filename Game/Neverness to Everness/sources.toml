@@ -1,0 +1,15 @@
+# 资源包版号独立于游戏客户端版本，交付内容变化时由发布工具升版。
+version = "1.0.0"
+
+type = "game"
+id = "neverness-to-everness"
+game = "异环"
+
+# 登记图标后客户端才会发现此资料包，背景可选。
+[entrypoints]
+catalog = "manifests/index.json"
+icon = ""
+
+# 资料包不发布任何风控动作。
+[risk_control]
+rules = []

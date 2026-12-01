@@ -33,6 +33,8 @@
 
 游戏图标和背景分别使用 `icon.webp`、`background.webp`，保留原始尺寸，图标无损编码，背景有损压缩。替换素材时在 `sources.toml` 的 `entrypoints` 登记路径。修改配置、图像或安装清单时，同一提交内更新 `manifests/package.json` 中对应的字节数与 SHA-256；离线检查会在发布前核对交付单。
 
+《异环》仅发布游戏资料，不提供下载安装。将素材放到 `Game/Neverness to Everness/`，在 `sources.toml` 的 `[entrypoints]` 中设置 `icon = "icon.webp"`，有背景时登记 `background = "background.webp"`，然后运行 `python3 -B -m Github update --game neverness-to-everness`。图标未登记时只生成客户端不发现的 `package.pending.json`。
+
 需要由官方启动器拉起游戏的渠道，可在 `[channels.<渠道>.prefix_launcher]` 声明显示名 `name`、相对于 Wine `C:` 根目录的可执行文件 `path`（用 `/` 分隔），以及可选的安装器描述符 `installer`（包根相对 JSON 路径）。客户端按**已安装渠道**读取，通过同包 `manifests/package.json` 校验描述符；有描述符时可以在应用内手动下载官方安装器，不会自动执行，运行游戏仍使用已安装的启动器。没有描述符时不会打开浏览器，未声明前置启动器的渠道保持原启动方式，完整游戏安装清单及其入口不变。
 
 终末地国服官服、B 服和国际服均把各自的官方启动器安装包作为唯一首装下载。用户确认后，在官方向导中可保留默认的 `C:` 安装位置，也可把**启动器**装到确认页显示的 `G:\Arknights Endfield`。SSMT4 校验并记录实际安装位置的 `Launcher.exe`；游戏下载、更新和启动由它负责。已有任务继续使用接单时的清单。
@@ -50,10 +52,10 @@ python3 -B -m Github snapshot --game wuthering-waves --output /tmp/wuwa-snapshot
 python3 -B -m unittest discover -s Github -t . -v
 ```
 
-`update` 默认获取全部已登记游戏的远程清单，校验各自的完整候选后与 `Game/<游戏目录>/manifests/` 逐文件比对。仅写入新增或内容改变的文件，移除远程快照不再包含的条目，未变文件不重写。某款游戏拉取或校验失败时保留旧清单、继续处理其他游戏，最后报告失败。`snapshot` 只生成供对比的候选，不修改本地清单。
+`update` 默认生成全部已登记游戏的候选，有上游适配器的游戏先拉取远程清单，纯资料包只读取本地配置和素材。校验候选后与 `Game/<游戏目录>/manifests/` 逐文件比对。仅写入新增或内容改变的文件，移除候选中不再包含的条目，未变文件不重写。某款游戏拉取或校验失败时保留旧清单、继续处理其他游戏，最后报告失败。`snapshot` 只生成供对比的候选，不修改本地清单。
 
 游戏交付内容有变化时，`update` 将该游戏 `sources.toml` 的补丁版号加一，如 `"1.0.0" → "1.0.1"`，并同步更新交付单中的配置摘要和字节数。相同内容重复运行时保留已有版号。总索引和其他资源各自独立。
 
 统一的 [GitHub Actions 工作流](.github/workflows/game-resources.yml) 每天 00:17 UTC（北京时间 08:17）定时运行一次，也可手动触发。仅默认分支可发布，工作流将有变化的游戏清单与对应配置放在同一提交中。拉取请求只运行离线测试。
 
-接入新游戏时先按协议发布数据；静态包无需修改客户端，也无须登记更新器。若要自动同步上游，在 `Github/` 加入发布端生成器，并在 [UPDATERS](Github/sync.py) 登记稳定 ID、资源目录名和生成函数。生成函数读取来源配置及旧清单缓存，先生成完整候选，再写交付单。
+接入新游戏时先按协议发布数据，无须修改客户端。需自动更新的游戏在 [UPDATERS](Github/sync.py) 登记稳定 ID、资源目录名和生成函数；纯资料包复用 `publish_metadata`，有上游数据的游戏使用相应的发布端适配器。生成函数先生成完整候选，再写交付单。

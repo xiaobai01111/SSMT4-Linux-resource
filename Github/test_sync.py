@@ -66,6 +66,34 @@ class SyncTests(unittest.TestCase):
         package = json.loads((self.manifest(game) / "package.json").read_bytes())
         self.assertIn(entry(config, "sources.toml"), package["files"])
 
+    def test_neverness_to_everness_publishes_registered_artwork_without_downloads(self):
+        self.root = Path(self.enterContext(tempfile.TemporaryDirectory()), "Game")
+        game = "neverness-to-everness"
+        config = sync.config_path(game, self.root)
+        config.parent.mkdir(parents=True)
+        metadata = (f'type = "game"\nid = "{game}"\nversion = "1.0.0"\ngame = "异环"\n'
+                    '[entrypoints]\ncatalog = "manifests/index.json"\n')
+        config.write_text(metadata + 'icon = ""\n', encoding="utf-8")
+        manifests = self.manifest(game)
+        # 图标未登记时，候选只能交付待发布描述符，不给客户端发现。
+        sync.generate(game, manifests, self.root)
+        self.assertEqual({path.name for path in manifests.iterdir()}, {"index.json", "package.pending.json"})
+        icon, background = (config.with_name(name) for name in ("icon.webp", "background.webp"))
+        for image, content in ((icon, b"icon-test"), (background, b"background-test")):
+            image.write_bytes(content)
+        self.assertFalse(sync.sync_game(game, self.root))
+        # 登记素材后，正式交付单必须绑定配置、索引与两张图的实际字节。
+        config.write_text(metadata + 'icon = "icon.webp"\nbackground = "background.webp"\n', encoding="utf-8")
+        self.assertTrue(sync.sync_game(game, self.root))
+        self.assertEqual({path.name for path in manifests.iterdir()}, {"index.json", "package.json"})
+        index = manifests / "index.json"
+        self.assertEqual(json.loads(index.read_bytes())["releases"], [])
+        files = json.loads((manifests / "package.json").read_bytes())["files"]
+        self.assertCountEqual(files, [entry(config, config.name), entry(index, "manifests/index.json"),
+                                      entry(icon, icon.name), entry(background, background.name)])
+        self.assertFalse(sync.sync_game(game, self.root))
+        self.assertEqual(tomllib.loads(config.read_text(encoding="utf-8"))["version"], "1.0.1")
+
     def test_bump_preserves_comments_newlines_and_nested_versions(self):
         root = Path(self.enterContext(tempfile.TemporaryDirectory()))
         source = root / "sources.toml"
