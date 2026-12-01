@@ -9,6 +9,12 @@
         "version": "3.3.0"
       },
       "installFolder": "ZenlessZoneZero Game",
+      "predownload": {
+        "path": "cn/predownload.json",
+        "sha256": "f81766f29449f006125f898377bab20b46bb8834e51fbab3aa1ecc3a4ee35905",
+        "size": 618727,
+        "version": "3.4.0"
+      },
       "publisherBiz": "nap_cn",
       "publisherGameId": "x6znKlJ0xK"
     },
@@ -21,6 +27,12 @@
         "version": "3.3.0"
       },
       "installFolder": "ZenlessZoneZero Game",
+      "predownload": {
+        "path": "global/predownload.json",
+        "sha256": "b0d4e752a11bd39ba7f6b999b20c112654631249ede0e6a47868adab22eeab3e",
+        "size": 626143,
+        "version": "3.4.0"
+      },
       "publisherBiz": "nap_global",
       "publisherGameId": "U5hbdsT9W7"
     }
