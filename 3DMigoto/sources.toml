@@ -1,5 +1,5 @@
 # XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
-version = "1.2.0"
+version = "1.3.0"
 
 
 
@@ -38,7 +38,10 @@ provider = "github_releases"
 repo = "SpectrumQT/WWMI-Package"
 [sources.assets]
 x86_64 = ["WWMI-PACKAGE-{tag}.zip"]
-# 未验证独立 WWMI 后端实际替换原 Mod 的模型和贴图，不登记 DX12。
+# 后端身份与 Bridge 的启动能力独立；此条登记不改变 WWMI 的 DX11 模式。
+[sources.dx12_status]
+importer = "wwmi-dx12-rt"
+version = "v1.0.8"
 
 [[sources]]
 id = "zzmi"
@@ -60,6 +63,20 @@ sha256 = "9f76b68a869246cd40b506d91acfc8ca7ead2dbce10239e3406f9eb5da94c9ad"
 id = "zzmidx12"
 version = "V0.1.0"
 sha256 = "c7d1c9eb82fc6b547e3950e16e98033f22edb7112cac3555fca17605d0024c06"
+
+# 首次安装使用完整运行包。ZIP 的大小与摘要不同于上面的单个 DLL。
+[[sources]]
+id = "projectbunny"
+name = "ProjectBunny"
+provider = "github_releases"
+repo = "StarBobis/ProjectBunny"
+[sources.assets]
+x86_64 = ["ProjectBunny-PACKAGE-{tag}.zip"]
+[sources.pinned]
+version = "v1.3.28"
+size = 10696511
+sha256 = "2833578ee493d349ba4c78df6fbf406fabd86d925eb1152db830319988e91f13"
+published_at = "2026-11-30T08:06:04Z"
 
 [[sources]]
 id = "zzmidx12"
