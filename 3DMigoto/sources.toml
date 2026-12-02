@@ -1,7 +1,10 @@
 # XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
-version = "1.4.0"
+version = "1.5.0"
 
-
+[github_releases]
+releases_url = "https://api.github.com/repos/{repo}/releases"
+release_url = "https://api.github.com/repos/{repo}/releases/tags/{tag}"
+download_url = "https://github.com/{repo}/releases/download/{tag}/{name}"
 
 [[sources]]
 id = "xxmi-libs"
