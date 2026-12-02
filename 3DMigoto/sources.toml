@@ -1,5 +1,5 @@
 # XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
-version = "1.3.0"
+version = "1.4.0"
 
 
 
@@ -42,6 +42,24 @@ x86_64 = ["WWMI-PACKAGE-{tag}.zip"]
 [sources.dx12_status]
 importer = "wwmi-dx12-rt"
 version = "v1.0.8"
+
+# 原版使用已安装的 ReShade 完整版，与上面的 RT 验证状态独立。
+[sources.wwmi_dx12]
+package = "wwmi-dx12"
+runtime_sha256 = "54be2dacca76cc31813c313d3cf2456db746505c01d7b24cd9bb7467ae04215d"
+
+[[sources]]
+id = "wwmi-dx12"
+name = "WWMI-DX12"
+provider = "github_releases"
+repo = "lekarsenten/wwmi-dx12"
+[sources.assets]
+x86_64 = ["wwmi-dx12-{version}.zip"]
+[sources.pinned]
+version = "v2026.11.2"
+size = 22909969
+sha256 = "d89e731ea32ed0af6fdce6cee276294b3ca06aaba3d763fda99f4179fdf82eef"
+published_at = "2026-11-20T21:55:52Z"
 
 [[sources]]
 id = "zzmi"
