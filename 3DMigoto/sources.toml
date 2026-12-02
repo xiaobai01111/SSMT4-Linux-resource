@@ -1,5 +1,5 @@
 # XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
-version = "1.0.0"
+version = "1.1.0"
 
 
 
@@ -38,6 +38,7 @@ provider = "github_releases"
 repo = "SpectrumQT/WWMI-Package"
 [sources.assets]
 x86_64 = ["WWMI-PACKAGE-{tag}.zip"]
+# 未验证独立 WWMI 后端实际替换原 Mod 的模型和贴图，不登记 DX12。
 
 [[sources]]
 id = "zzmi"
@@ -47,6 +48,12 @@ provider = "github_releases"
 repo = "leotorrez/ZZMI-Package"
 [sources.assets]
 x86_64 = ["ZZMI-PACKAGE-{tag}.zip"]
+# HoYoPlay 的 DX12 模式使用 -use-d3d12；只登记 ProjectBunny 专用 Mod，不复用 ZZMI 的 DX11 Mod。
+# 摘要对应 ProjectBunny 同版本单独发布的 d3d12.dll。
+[sources.dx12]
+argument = "-use-d3d12"
+version = "v1.3.28"
+sha256 = "9f76b68a869246cd40b506d91acfc8ca7ead2dbce10239e3406f9eb5da94c9ad"
 
 [[sources]]
 id = "himi"
