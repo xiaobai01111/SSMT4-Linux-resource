@@ -1,5 +1,5 @@
 # XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
-version = "1.1.0"
+version = "1.2.0"
 
 
 
@@ -55,6 +55,20 @@ argument = "-use-d3d12"
 version = "v1.3.28"
 sha256 = "9f76b68a869246cd40b506d91acfc8ca7ead2dbce10239e3406f9eb5da94c9ad"
 
+# ZZMIDX12 使用独立发行包中根目录 d3dx.ini 的摘要。
+[sources.dx12.adapter]
+id = "zzmidx12"
+version = "V0.1.0"
+sha256 = "c7d1c9eb82fc6b547e3950e16e98033f22edb7112cac3555fca17605d0024c06"
+
+[[sources]]
+id = "zzmidx12"
+name = "ZZMIDX12"
+provider = "github_releases"
+repo = "StarBobis/ZZMIDX12-Package"
+[sources.assets]
+x86_64 = ["ZZMIDX12-Package-{tag}.zip"]
+
 [[sources]]
 id = "himi"
 name = "HIMI"
@@ -72,3 +86,7 @@ provider = "github_releases"
 repo = "SpectrumQT/EFMI-Package"
 [sources.assets]
 x86_64 = ["EFMI-PACKAGE-{tag}.zip"]
+# 仅供显示验证状态，不登记 Vulkan 启动后端。
+[sources.vulkan]
+importer = "efmi-vulkan"
+version = "v0.2.1"
