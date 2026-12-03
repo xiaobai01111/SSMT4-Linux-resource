@@ -72,7 +72,7 @@ provider = "github_releases"
 repo = "leotorrez/ZZMI-Package"
 [sources.assets]
 x86_64 = ["ZZMI-PACKAGE-{tag}.zip"]
-# HoYoPlay 的 DX12 模式使用 -use-d3d12；只登记 ProjectBunny 专用 Mod，不复用 ZZMI 的 DX11 Mod。
+# 绝区零 DX12 使用 -use-d3d12；ProjectBunny 不复用 ZZMI 的 DX11 Mod。
 # 摘要对应 ProjectBunny 同版本单独发布的 d3d12.dll。
 [sources.dx12]
 argument = "-use-d3d12"

@@ -1,5 +1,5 @@
 # 程序发布源独立于资源总索引。每个来源按照自己的发布响应提取版本。
-version = "1.0.0"
+version = "1.0.1"
 
 [[sources]]
 name = "SSMT4-Linux"
@@ -7,15 +7,3 @@ release_url = "https://api.github.com/repos/xiaobai01111/SSMT4-Linux/releases/la
 tag_pointer = "/tag_name"
 page_url = "https://github.com/xiaobai01111/SSMT4-Linux/releases"
 
-[Release.Notes]
-body = """
-SSMT4-Linux 是面向 Linux 玩家的游戏启动器与 Mod 管理工具。它把游戏库、兼容环境和模组放在同一个桌面应用中。每款游戏都有独立的工作区，切换游戏时会沿用各自的启动配置。
-
-## 核心功能
-
-- **游戏库**：常玩的游戏可以固定在 Dock 上。每款游戏单独保存封面、背景、启动参数和环境变量，为一款游戏调整设置不会覆盖其他游戏的配置。
-- **兼容环境**：支持 Linux 原生启动和 Proton 启动。不同游戏可以使用不同的 Proton 版本和 Wine 前缀，图形兼容层既可随 Proton，也可单独选择 DXVK 或 VKD3D 版本。
-- **Mod 管理**：支持为已适配的游戏管理 3DMigoto 导入器，从 GameBanana 和 Nexus Mods 浏览、搜索模组。下载的 Mod 默认停用，玩家可以分别决定哪些模组参与游戏运行。
-- **下载与文件校验**：下载中心集中展示游戏、兼容组件和 Mod 的任务进度与历史记录。对于有校验清单的游戏，可离线核对游戏文件是否缺失或被修改，不改动存档和额外添加的模组。
-- **更新与诊断**：程序版本和游戏资源分别检查更新。系统信息页展示显卡与图形驱动信息，日志查看器汇集启动器、兼容层和游戏的输出，方便排查启动或显示问题。
-"""
