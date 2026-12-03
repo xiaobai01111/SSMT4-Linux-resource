@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "4c10fb828634194d68a1a7652cfe9eecb49690acd1de72cccee007204759f663",
+      "sha256": "2b1f81ad5976ad3fdbd4be3ec81c42a5bafb5cb9497fe2fd5ee1c03f1d0ba71a",
       "size": 3190
     },
     {
@@ -17,18 +17,18 @@
     },
     {
       "path": "manifests/index.json",
-      "sha256": "8f42b524ba5f05360250f3a4a076fbc8e90e288a8f833cfa12692e6da5280190",
+      "sha256": "1e1da3388966384adc0a5f0d46df7143f3e5d6f258f2520ff0a34d6655cd622d",
       "size": 627
     },
     {
       "path": "manifests/releases/cn/default.quality.json",
-      "sha256": "ab235d1e436ffd93811c33a106ff704a397ef61c0d3eb4e246d66a20824d4f67",
-      "size": 35077
+      "sha256": "8f4a3c4967c41aee84fb7693203fc41a3462cf7a1903dd3001cb43dec8154f3b",
+      "size": 34470
     },
     {
       "path": "manifests/releases/global/default.quality.json",
-      "sha256": "19e208526bae67562f62055210b4063aaf5fddda307a4582680199bb27c31f8b",
-      "size": 35771
+      "sha256": "ece18d5c28930f1aaa8b1e8b37ea56f6a2cd530bbaf35628c32086c4a64f47e6",
+      "size": 35152
     },
     {
       "path": "manifests/sophon/040e27861eda3031a6835c56a5a8f72a.zst",
@@ -56,14 +56,19 @@
       "size": 46271
     },
     {
+      "path": "manifests/sophon/0a5bc9f9e9425570d30c8ab6d331a8e8.zst",
+      "sha256": "18e989d57f810523482ef7375a7234ec25cf6eadbcd294d0afb4de9b2180935b",
+      "size": 4752
+    },
+    {
       "path": "manifests/sophon/0c141140703f30b05b0c7823f27486d4.zst",
       "sha256": "c994ee0d6997f917d6513dd578838d8e96c8efd1e21327a642ade0460393957f",
       "size": 670
     },
     {
-      "path": "manifests/sophon/10b959a5665a3d497f0b9cb4ba39a01d.zst",
-      "sha256": "0a64afc013ff2c8a1ae726713683e0bb02810c79db028b52a5d22086172dc2ae",
-      "size": 12337
+      "path": "manifests/sophon/1004a8f26ce233b4e5279ab33397cb6b.zst",
+      "sha256": "6a48a99300be19e17bc637acd8f546bab12702938771ddfbfb49d20d6c1ad28e",
+      "size": 8932
     },
     {
       "path": "manifests/sophon/142cb6983eefbb8d7be7d3eb1e19d93d.zst",
@@ -81,9 +86,9 @@
       "size": 589
     },
     {
-      "path": "manifests/sophon/1c706a457b9c02f9b2647325fa6bfa5f.zst",
-      "sha256": "48b4b10fd0686f4e936a09ef1dad22fbbc2721f2feb308384287d7a5d0b55571",
-      "size": 8067
+      "path": "manifests/sophon/1afc12ea812a73d0b256e8684cac67cf.zst",
+      "sha256": "42c6727aded01f49710694df3793dc64afc361a813803d13061d819db779f7b6",
+      "size": 7974
     },
     {
       "path": "manifests/sophon/1e8234fb4ce52285b3bbe87ad4e37483.zst",
@@ -96,9 +101,9 @@
       "size": 43787
     },
     {
-      "path": "manifests/sophon/2153a8e686426be5516be10507f7520a.zst",
-      "sha256": "7acef2b9f9b6e567302502c57a7fe88d388f36b36fbe325cacac6ac72c24578e",
-      "size": 20063
+      "path": "manifests/sophon/1fe8438392db59ed9df7026122760c27.zst",
+      "sha256": "2d8891498f7acfa80eefc8e7d9c4488fa44cd95c35e8975cc4d2b950e8b8e43f",
+      "size": 309857
     },
     {
       "path": "manifests/sophon/224608137bc87b3be036777c56133b34.zst",
@@ -116,24 +121,9 @@
       "size": 35221
     },
     {
-      "path": "manifests/sophon/230d354bf06b1ff459e6b8e6ecef16f3.zst",
-      "sha256": "4a60bbf2e64b3c10e9e4a656ccfdb34dd68e6fca8ca3cba6e63ff02c934add6c",
-      "size": 12227
-    },
-    {
       "path": "manifests/sophon/2310168b67d4c295a90fe0796e1b6a18.zst",
       "sha256": "79246d42f02844ee97da47c17685e3f3c48e20c6fa07db0867db724244279034",
       "size": 13329
-    },
-    {
-      "path": "manifests/sophon/23b0c8a6fa8bbf322fa7bb62597f2979.zst",
-      "sha256": "9b921e12d644f1f38211c7d30bb4f10b53de30b0789f91c915e878a8dd423db7",
-      "size": 7467
-    },
-    {
-      "path": "manifests/sophon/23bd255d8e5734611669c83d41dabe8c.zst",
-      "sha256": "6f91c0db4a87ba9c103d9f8f5c4a4e0f800b86c778283349101d1531e7f993a9",
-      "size": 4756
     },
     {
       "path": "manifests/sophon/245fbddb30198386597154e5d378f8fe.zst",
@@ -146,29 +136,9 @@
       "size": 4237
     },
     {
-      "path": "manifests/sophon/25651fb0a80b07012933f98d0d37866d.zst",
-      "sha256": "9c4b234c0bc42a3bfb975be170f2e0bd2996c51db4fac1b386dadba16fc19c65",
-      "size": 20100
-    },
-    {
-      "path": "manifests/sophon/2af4338cc0a46bdd63df8d9804f7db35.zst",
-      "sha256": "3a6d8399be7981f0df85a3daa266ed8afbe41d0cc0b9716ed8daa03fa41bdbef",
-      "size": 89879
-    },
-    {
-      "path": "manifests/sophon/2b0e16c13c690bdb6d7b3f18e116077b.zst",
-      "sha256": "ad691ae06917d4209bf37471011ad35f2d3220c5ca7b7d0db3dcf01ac3a246e3",
-      "size": 5217458
-    },
-    {
       "path": "manifests/sophon/2b81834dbbed8e9974c07ec7e0bd3e60.zst",
       "sha256": "68f84097662ab529ff7edaaad1d72b1d906073e8463da80f220d6e56a38017a8",
       "size": 22369
-    },
-    {
-      "path": "manifests/sophon/306f1c3b6e0612bb53e51862cd1e0175.zst",
-      "sha256": "878628f2145f59d7ffada875597b91860946793d708bfb0396811fc260843687",
-      "size": 26424
     },
     {
       "path": "manifests/sophon/31cb68177f8846e3c4f1dd1a0d13f533.zst",
@@ -201,6 +171,21 @@
       "size": 61060
     },
     {
+      "path": "manifests/sophon/3d3163f34169919eb4da5ce1c4a1d580.zst",
+      "sha256": "0cb7ba843567ee3d91a52ee8128cdfb60fbd1da5dc53e32f62c0755bca6721a6",
+      "size": 7371
+    },
+    {
+      "path": "manifests/sophon/4203c4c643b68d7f9be5af5b8517eef5.zst",
+      "sha256": "3e9ecfc6c9de57600d7af5628c5c34efe12aefffd0aa1fa404d7023841292572",
+      "size": 23778
+    },
+    {
+      "path": "manifests/sophon/42373a05fd892f52da4060dc6f608883.zst",
+      "sha256": "2f23ddd95366ff1ce2616c98063b7d7ef36586c9283ad722e964b25068b19e32",
+      "size": 41053
+    },
+    {
       "path": "manifests/sophon/4364cc283d4cd7e0aabcc8ae01123c71.zst",
       "sha256": "7b77b539d76b2f9070e5bc9361f7367f996c463c0b8e82416846d631fb08f7da",
       "size": 3453
@@ -211,11 +196,6 @@
       "size": 67979
     },
     {
-      "path": "manifests/sophon/46a76746898b443885197529e0e8e03f.zst",
-      "sha256": "1cc3b6ed182dd1852d0740eb37e93182d9d68fcdc325719337e3114af825cee5",
-      "size": 141104
-    },
-    {
       "path": "manifests/sophon/4bcb970c1d7bc298003c63cdabefdba3.zst",
       "sha256": "1248ddaac574d49fa1c1a54afe175258cd791897ffec7336a76ce0193c2b4ae8",
       "size": 27456
@@ -224,11 +204,6 @@
       "path": "manifests/sophon/4d77bad0a9be788df7fc0eb1ad98b678.zst",
       "sha256": "2a6a36c5fcca45fbdf47e9f220aecdda88b3cc0e65b8403bc7f293a665150a4a",
       "size": 31310
-    },
-    {
-      "path": "manifests/sophon/5369faf3c857e246c4cfc37da0503535.zst",
-      "sha256": "738610bac2e6eeb02bb162a3a49ec945340be37247e0fed5bc7f5c2ecd40b2f0",
-      "size": 9387
     },
     {
       "path": "manifests/sophon/54e96aba462e6e1b0b0e8f27db10d4e7.zst",
@@ -251,19 +226,14 @@
       "size": 15795
     },
     {
-      "path": "manifests/sophon/5cd9b5912cfb6ec10fe3e119d2812c91.zst",
-      "sha256": "e3ae9d6be695aca086cfcd803363bc1876c8307bf3f212b070885194b93f39f7",
-      "size": 7800
-    },
-    {
       "path": "manifests/sophon/5ceca86e8296f93705992edf21937bd8.zst",
       "sha256": "8dd8d2345410a639c2755e93739b1a20ef26a5764c13a8632a19a93e10fc4733",
       "size": 592
     },
     {
-      "path": "manifests/sophon/646f65c19d1eac0217228446a3a4953b.zst",
-      "sha256": "70c92d75115fdca576766433c7031aca73cb78a219d31a82cd0950b12fb1aba2",
-      "size": 28730
+      "path": "manifests/sophon/636bd57601ea7fd5761318aed6b55029.zst",
+      "sha256": "8679debcef22de10b766060b908b8a376ef776ee88b57b75db67a2e693ba9d15",
+      "size": 386
     },
     {
       "path": "manifests/sophon/65ce126ae0c2227c884a6cb47c69a12d.zst",
@@ -271,14 +241,14 @@
       "size": 2653
     },
     {
+      "path": "manifests/sophon/65e76ca3428b916f377f86f0202dc897.zst",
+      "sha256": "4b38f3b1e1ff0cee23dc24a3c0ddf4d73e31f4831e20293beb4a12253d5167dd",
+      "size": 7458
+    },
+    {
       "path": "manifests/sophon/660e63b174aec2c54b5cdab0122aed85.zst",
       "sha256": "939c312c0e57f6795c607cd008c0368027d1a9943b47d1a1c21881c7f7794af6",
       "size": 47029
-    },
-    {
-      "path": "manifests/sophon/671d9671b830bd7adcc4e13664ac8b2f.zst",
-      "sha256": "803dfe5c7689b47b791bb71df84238f9926e6602f529f1e64d93fd761a7f9ec1",
-      "size": 152608
     },
     {
       "path": "manifests/sophon/6af7694eacc2a2fd056f34684c9ab4b2.zst",
@@ -296,6 +266,11 @@
       "size": 1543
     },
     {
+      "path": "manifests/sophon/7238be592a5fd2742759b5c12efa93d1.zst",
+      "sha256": "5f3d75c3a5dcd65afa3840b507661eebfcf7fc65e6c34fffd997016252669d71",
+      "size": 6600
+    },
+    {
       "path": "manifests/sophon/73d12a0d3afb06527fb8e5f0f0e3f39f.zst",
       "sha256": "a3449ac3f1b19f48c6d3a99aa184f76d376eb32698af78ea661552eb8e218d07",
       "size": 34697
@@ -306,9 +281,9 @@
       "size": 11362
     },
     {
-      "path": "manifests/sophon/7710d855f76df74a62e2a41421851c4d.zst",
-      "sha256": "f26b60a508f72d54d8748c9a8865d99a4acbe76ed72e8dd068c13f993d5e552e",
-      "size": 8656
+      "path": "manifests/sophon/7741cacb48dfecb0e2962c3b714fbefc.zst",
+      "sha256": "cb26c065785aac0e39e5a0f0a72251fa08afb54847e4de06d7564f03c38b51eb",
+      "size": 20067
     },
     {
       "path": "manifests/sophon/78a5689f691d255e71e4d30cb0306026.zst",
@@ -326,9 +301,14 @@
       "size": 50300
     },
     {
-      "path": "manifests/sophon/7b5bbce19b1a6a1747f13450d3c4f723.zst",
-      "sha256": "a1e3c901b938eb47c485f001afbcebde44a8a8445cbc164693fd2483b69db9da",
-      "size": 10868
+      "path": "manifests/sophon/7b78af7b3241997e44ce6427b3823319.zst",
+      "sha256": "2d8ab7609905e80dfb1893d0ee90165c760312645278b09f450467bf91c76b16",
+      "size": 12251
+    },
+    {
+      "path": "manifests/sophon/7bf7a56c8d72743cae1a0915af674b77.zst",
+      "sha256": "b084045a45c24d2deb6bd049a99287615f29e792bb7a6e8811a5c0eb1dd16e66",
+      "size": 10817
     },
     {
       "path": "manifests/sophon/7ffd78d237a9dc93ebb22eb5562af6d4.zst",
@@ -336,29 +316,19 @@
       "size": 3816
     },
     {
-      "path": "manifests/sophon/81a8b3fcd2dec034d9079a9c24103d13.zst",
-      "sha256": "f3ad74ab3abcb6e9fdc65fbb5b9ed3a1e08ff85774745379b8cdb64d9b66bc1c",
-      "size": 41149
-    },
-    {
       "path": "manifests/sophon/82d20b6e2521f0eca2f1b037c044919f.zst",
       "sha256": "848a5b66d21f3b698598e51c6962793ee4f3645566025a45c909e07d8eaf08b0",
       "size": 31340
     },
     {
-      "path": "manifests/sophon/874247e78edf89d92a86f38a895324b7.zst",
-      "sha256": "3a06783c11bbaecfd35f4623d494399ad106e5034bddd82b876cc5443286dce3",
-      "size": 7462
-    },
-    {
-      "path": "manifests/sophon/8ad42f1f433fd4c88ee6728f8361f6d3.zst",
-      "sha256": "93c491055809f1a30b27954923ccdac2051de10708f2c7e85ca95224a4528163",
-      "size": 28915
-    },
-    {
       "path": "manifests/sophon/8ea5255d8c6c4d32d864a801d7130e46.zst",
       "sha256": "471ecb16b9d66e0d0e61a16e93666b33fcb1f721a4440a09fb700ad1fa2de5f8",
       "size": 2415
+    },
+    {
+      "path": "manifests/sophon/90811836ada6cc2e051cb89be1cc4a4c.zst",
+      "sha256": "04d077714d7f46ab5d567c6031c4ec3cb975f7a0e9496a202ffa1af0265a6997",
+      "size": 7615
     },
     {
       "path": "manifests/sophon/9136c624d5ce2b367812fe5822da9741.zst",
@@ -371,19 +341,24 @@
       "size": 6940
     },
     {
+      "path": "manifests/sophon/979ec84999861ab190f7b77fbc0a97b8.zst",
+      "sha256": "f1369b487f086bf4e49fcba71e67b2a4592224f1c7f5f2af902d9beb23d1759a",
+      "size": 20097
+    },
+    {
       "path": "manifests/sophon/997aa542b01252444ffdfc19bcb5cad5.zst",
       "sha256": "2151ad5e87691ace87388fd913c31f7a39880b66293228b4adb42fa6c6e4a02f",
       "size": 589
     },
     {
-      "path": "manifests/sophon/9c338c9fd0f48decf1318da2aa020178.zst",
-      "sha256": "4b2f910a551def02a46b3e65414a4ab46c3703750a436c3d4c128aa652d1b037",
-      "size": 20468
+      "path": "manifests/sophon/9a2182b91c4997f1a4aa13a12b7208f8.zst",
+      "sha256": "e76d5ba3b362c05d5685c068cb822d571d07953dc70a7c2a734f4c8fc3410cdd",
+      "size": 27834
     },
     {
-      "path": "manifests/sophon/9f77329e3fffd002c0a88841bdde5a0a.zst",
-      "sha256": "51b7597d213e986eb1eb90632870d98ca3b3f6418e5b44f3b6cd6e6661ac4e47",
-      "size": 9279
+      "path": "manifests/sophon/9e52d5132ba03a37ec0161c5cedbaafc.zst",
+      "sha256": "19c69094ca43de18b03b7398c64dad7432ad3aa47cd8facde759284ee0f4b72e",
+      "size": 4937940
     },
     {
       "path": "manifests/sophon/a407216782f8a52536bd778e701b5106.zst",
@@ -396,19 +371,14 @@
       "size": 12793
     },
     {
-      "path": "manifests/sophon/a72f204248b84c044c9a83f440293666.zst",
-      "sha256": "20a68b8e99b7f359565c3e41662b62673fcce4485a394906a94c1de80d75195f",
-      "size": 385
+      "path": "manifests/sophon/a7ce5c8d8c4e8be7723687aa4ef26ec8.zst",
+      "sha256": "f13801aaf618b0064b5affeb9a5d897972e380e2460adce42f46714cdaca0ff3",
+      "size": 7465
     },
     {
       "path": "manifests/sophon/a9f33ce6f632d738e3d254aaa0867408.zst",
       "sha256": "2191984f51a8af433f85db6dc1e48e5ae541df04f86918b10eb630475e00855a",
       "size": 26140
-    },
-    {
-      "path": "manifests/sophon/abc52f647d08f8a85afea923a7abd04b.zst",
-      "sha256": "4714b001c280d3c1456d3a00132766786db896ab9179e5b1463e377a996220b4",
-      "size": 7463
     },
     {
       "path": "manifests/sophon/ad985e71abb664e571ea9e0f7b33eded.zst",
@@ -419,11 +389,6 @@
       "path": "manifests/sophon/ae144efa04d0bc01575314cada052a39.zst",
       "sha256": "0791a89745bb79d0c0ea0de9d6b3b1b0dd1342d6e2262ea28706ccd7cc63b002",
       "size": 4475
-    },
-    {
-      "path": "manifests/sophon/af41b48d8b96f20e66547e9a9e6eda9f.zst",
-      "sha256": "0950cc4dbfde37adff39d1c5d791b226dffbe33d26b260176f89b2f5d3c132c6",
-      "size": 8916
     },
     {
       "path": "manifests/sophon/afe4bacf219807b51fc2acf882d56ca8.zst",
@@ -446,14 +411,34 @@
       "size": 2502
     },
     {
+      "path": "manifests/sophon/b47cc888fd121afb2ac2d6eb8fdabb7e.zst",
+      "sha256": "5c3e1711c065e993cc346a36eab246fb4807a6eab99310394a88ca095c02fe22",
+      "size": 26753
+    },
+    {
+      "path": "manifests/sophon/ba9313a586354320a5cac786fde1af20.zst",
+      "sha256": "0376f4488ec70cded15f9306699d6f81db36dab554ec9fd85cc5ce89783eea9b",
+      "size": 12133
+    },
+    {
+      "path": "manifests/sophon/bd35fd46121fd7d8e3216c9abf6ce0f3.zst",
+      "sha256": "b55c02e8c19ad90f5bd967929f2e1e27ad9b29cbae7f59cc7966759fce3a1179",
+      "size": 9183
+    },
+    {
+      "path": "manifests/sophon/bed190745d6a12da0014e43cfc2d1d8f.zst",
+      "sha256": "23d2386f2e4a9e76d1eacb36cf3482b32d9c26638bde97652d20105f6e1975c8",
+      "size": 7803
+    },
+    {
+      "path": "manifests/sophon/bfc31b7946ce0ce1431370f007bf3256.zst",
+      "sha256": "8984a9af66f3b1bff264d3810929e0587ccb2a48dba70730a0bfaba18f70b126",
+      "size": 25412
+    },
+    {
       "path": "manifests/sophon/c00f5f2c9737a0eab52ca3e18e33a510.zst",
       "sha256": "073d7880a44201349370c93ac10ce459259ac77ad416826251486ec66caa05e6",
       "size": 16621
-    },
-    {
-      "path": "manifests/sophon/c071719af437b2e405335f797e63c770.zst",
-      "sha256": "5611ede7dd46e00077f38578d42a102fcebe330144bb75165e37d60092c1a5b1",
-      "size": 26807
     },
     {
       "path": "manifests/sophon/c6a6389b103a6a6230dd06a96ed89e92.zst",
@@ -461,19 +446,19 @@
       "size": 665
     },
     {
-      "path": "manifests/sophon/c7209c2f616c65d9a334fad4007e36cf.zst",
-      "sha256": "f4c8a7e76d09656389be1d12438e304ad455244d0892ee73b3546c89df0b0004",
-      "size": 23774
-    },
-    {
-      "path": "manifests/sophon/caf0e0781e49723371fd729090a10f26.zst",
-      "sha256": "e1b540dfedaca9d69c2e79c9254b2075222406defe6ae3614f4a5fc2b098c59d",
-      "size": 6594
+      "path": "manifests/sophon/cc3918f3056583f4e34764e8f5653fd4.zst",
+      "sha256": "130ba25b054af127f52a7f9a157037c966e637ef6fd8a18e1b67482654934a31",
+      "size": 9393
     },
     {
       "path": "manifests/sophon/cc6d415c1986ae6932d04fffdbc2c90d.zst",
       "sha256": "7f95d392defb6e236d30e581705574cd73cb22f218dc2fd610c6b1ebd02a07a0",
       "size": 4311
+    },
+    {
+      "path": "manifests/sophon/cd63f5ef6cc9e5abd63bdbb9fd834802.zst",
+      "sha256": "0a1c6b9190adb05050957a85bfa908595754300c96a2ea2b7a05d04321bed2cf",
+      "size": 28488
     },
     {
       "path": "manifests/sophon/cf41a1a2ebb3b55ce228d5386dc45d72.zst",
@@ -496,9 +481,9 @@
       "size": 3072
     },
     {
-      "path": "manifests/sophon/d9379da11b7187a58a87973c6e99c9d2.zst",
-      "sha256": "e170f51401ec965b4f88cc403aee3d538557ff254366ee2a05621b1bc6751acd",
-      "size": 10352
+      "path": "manifests/sophon/d7186f211aa8b9513725d8701abacafa.zst",
+      "sha256": "3f38b82fce9e213f848d696d44fa57a5b83a64a420b96ff7fde30098f3f78b7a",
+      "size": 10783
     },
     {
       "path": "manifests/sophon/da06c2b5a558fe0e25a48d61a4da1d3b.zst",
@@ -519,6 +504,11 @@
       "path": "manifests/sophon/ddb3c06d93c9f42aa7334f70dfe6c2b6.zst",
       "sha256": "fe5b0754fe57ce7682bf36522a8ed8025e82df899563dca66263e2f188fc3b5c",
       "size": 3741
+    },
+    {
+      "path": "manifests/sophon/df0a1736ca8e114cb2f0ab5e4a43da96.zst",
+      "sha256": "08cd573e7a27e00e4ebfc33e3e9ef8cc514549a4ee5c30389fa3104af5fbe1a9",
+      "size": 91126
     },
     {
       "path": "manifests/sophon/e0a2784f1646aff94ca7c21ee44f0917.zst",
@@ -546,14 +536,24 @@
       "size": 32706
     },
     {
-      "path": "manifests/sophon/e90c703ead5b950a2984e0e7c1304fe5.zst",
-      "sha256": "8638f996fe7882321f6f48bc8d41802798b35f8348ae2716347cd9b9f58b8714",
-      "size": 5221576
+      "path": "manifests/sophon/e9405b4eb4f515fad11616458a0be27e.zst",
+      "sha256": "16604889641f6699928ba7d0055ea566404272173500f74beb29eef729ddd2d6",
+      "size": 319688
     },
     {
-      "path": "manifests/sophon/eb17e3e028b07bfa99e93f10bbb429ce.zst",
-      "sha256": "8cacf1bc7b69b5d8f105e3995880e42f5e9c09cb8f67347e6ff3e4c3c265cf35",
-      "size": 10814
+      "path": "manifests/sophon/ec79b126c3d2af2c17d942a667a9ce54.zst",
+      "sha256": "968d07a388ffb3a23de22c0f833d362de7c244f91a3ae4b24e4a39665da9e756",
+      "size": 8559
+    },
+    {
+      "path": "manifests/sophon/ecc6ae1e3714304ddbd9808ff17e8970.zst",
+      "sha256": "022126b8948de860e6cd148ddb7c7cca1ddda1dce68d00c6faafb8ff6bca9c6f",
+      "size": 11078
+    },
+    {
+      "path": "manifests/sophon/ed9bba74e11dda2190c268ccba14be1c.zst",
+      "sha256": "8853fa4fe260ad89ee1a0973c3bbc292e821cf108e4747ec0f2f3d1667153741",
+      "size": 4937469
     },
     {
       "path": "manifests/sophon/ee05bc8d8e5ad94cb136cce4657f59ec.zst",
@@ -564,6 +564,11 @@
       "path": "manifests/sophon/efd72f5918a7ff6322cfdcf54c29bb2e.zst",
       "sha256": "ae3d930954cdc65394d66c78af3e935ac3f88dfbeb8f5804cf92586a7ee51135",
       "size": 48701
+    },
+    {
+      "path": "manifests/sophon/f0ad6a57017a5523470a346a7226eb0a.zst",
+      "sha256": "9286069b23775d4e6dc083965b4f0b929b8abea6581f7a5130ec6bd8d48652a7",
+      "size": 10258
     },
     {
       "path": "manifests/sophon/f160ad16a7b30581cb78b00a50cd4611.zst",
@@ -586,14 +591,9 @@
       "size": 2510
     },
     {
-      "path": "manifests/sophon/f5776a0eb3501d24553001a95625b189.zst",
-      "sha256": "2dd0327ab4cd57b583c97ba2b91e37c73a76e851cda5eea2ddcfbaa8e9897f08",
-      "size": 29377
-    },
-    {
-      "path": "manifests/sophon/f8a74adf14e91fdfa0339ec0bf2208ab.zst",
-      "sha256": "84889154a5451e966df0f24b77a8cddeeddd998c077a6c55a7a595fcd9ae1892",
-      "size": 34314
+      "path": "manifests/sophon/f742f046146daaed3067775719a8a01b.zst",
+      "sha256": "8ab2af9d42d0cf56aba725944f306fdad512bd7c4c37c22123e9170e797c11cc",
+      "size": 24387
     },
     {
       "path": "manifests/sophon/f96e5612e80eb42e682f932ecc3f2cab.zst",
@@ -604,16 +604,6 @@
       "path": "manifests/sophon/fb249505a4f0b2105dac2dd5335dd6da.zst",
       "sha256": "ea6f9ff6729f20332fe3ba705c7e964ac1e5210e023d638d2c75cf75d673a038",
       "size": 578
-    },
-    {
-      "path": "manifests/sophon/fc1d36e7be55697c203279e15b8d5826.zst",
-      "sha256": "1a9b7e78b9453a33ce4e3a5ff07bf7920d42bbfa54166ed1dbec409866c08134",
-      "size": 11177
-    },
-    {
-      "path": "manifests/sophon/ffce26609ff10798ff8b00f9460f69c5.zst",
-      "sha256": "dbc273582c31cf2ce14899a9a573b8bc1d93a0f09fef60179b0ed3369ac99c5a",
-      "size": 7616
     },
     {
       "path": "manifests/sophon/ffd0cea462f861c54da7aa075e5e64c1.zst",

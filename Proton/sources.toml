@@ -1,5 +1,10 @@
 # 来源清单的发布版本。每个来源使用稳定的 id 标识已安装的版本。
-version = "1.0.0"
+version = "1.1.0"
+
+# 提供方按协议在根地址后添加仓库和发行路径；{host} 使用该来源的 Forgejo 主机名。
+[api]
+github_releases = "https://api.github.com/repos"
+forgejo_releases = "https://{host}/api/v1/repos"
 
 [[sources]]
 id = "ge-proton"
@@ -60,5 +65,6 @@ name = "DW-Proton"
 provider = "forgejo_releases"
 host = "dawn.wine"
 repo = "dawn-winery/dwproton"
+package_type = "binary"
 [sources.assets]
 x86_64 = ["{tag}-x86_64.tar.xz", "{tag}.tar.xz"]

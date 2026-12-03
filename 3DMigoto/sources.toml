@@ -1,7 +1,10 @@
 # XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
-version = "1.0.0"
+version = "1.5.0"
 
-
+[github_releases]
+releases_url = "https://api.github.com/repos/{repo}/releases"
+release_url = "https://api.github.com/repos/{repo}/releases/tags/{tag}"
+download_url = "https://github.com/{repo}/releases/download/{tag}/{name}"
 
 [[sources]]
 id = "xxmi-libs"
@@ -38,6 +41,28 @@ provider = "github_releases"
 repo = "SpectrumQT/WWMI-Package"
 [sources.assets]
 x86_64 = ["WWMI-PACKAGE-{tag}.zip"]
+# 后端身份与 Bridge 的启动能力独立；此条登记不改变 WWMI 的 DX11 模式。
+[sources.dx12_status]
+importer = "wwmi-dx12-rt"
+version = "v1.0.8"
+
+# 原版使用已安装的 ReShade 完整版，与上面的 RT 验证状态独立。
+[sources.wwmi_dx12]
+package = "wwmi-dx12"
+runtime_sha256 = "54be2dacca76cc31813c313d3cf2456db746505c01d7b24cd9bb7467ae04215d"
+
+[[sources]]
+id = "wwmi-dx12"
+name = "WWMI-DX12"
+provider = "github_releases"
+repo = "lekarsenten/wwmi-dx12"
+[sources.assets]
+x86_64 = ["wwmi-dx12-{version}.zip"]
+[sources.pinned]
+version = "v2026.11.2"
+size = 22909969
+sha256 = "d89e731ea32ed0af6fdce6cee276294b3ca06aaba3d763fda99f4179fdf82eef"
+published_at = "2026-11-20T21:55:52Z"
 
 [[sources]]
 id = "zzmi"
@@ -47,6 +72,40 @@ provider = "github_releases"
 repo = "leotorrez/ZZMI-Package"
 [sources.assets]
 x86_64 = ["ZZMI-PACKAGE-{tag}.zip"]
+# 绝区零 DX12 使用 -use-d3d12；ProjectBunny 不复用 ZZMI 的 DX11 Mod。
+# 摘要对应 ProjectBunny 同版本单独发布的 d3d12.dll。
+[sources.dx12]
+argument = "-use-d3d12"
+version = "v1.3.28"
+sha256 = "9f76b68a869246cd40b506d91acfc8ca7ead2dbce10239e3406f9eb5da94c9ad"
+
+# ZZMIDX12 使用独立发行包中根目录 d3dx.ini 的摘要。
+[sources.dx12.adapter]
+id = "zzmidx12"
+version = "V0.1.0"
+sha256 = "c7d1c9eb82fc6b547e3950e16e98033f22edb7112cac3555fca17605d0024c06"
+
+# 首次安装使用完整运行包。ZIP 的大小与摘要不同于上面的单个 DLL。
+[[sources]]
+id = "projectbunny"
+name = "ProjectBunny"
+provider = "github_releases"
+repo = "StarBobis/ProjectBunny"
+[sources.assets]
+x86_64 = ["ProjectBunny-PACKAGE-{tag}.zip"]
+[sources.pinned]
+version = "v1.3.28"
+size = 10696511
+sha256 = "2833578ee493d349ba4c78df6fbf406fabd86d925eb1152db830319988e91f13"
+published_at = "2026-11-30T08:06:04Z"
+
+[[sources]]
+id = "zzmidx12"
+name = "ZZMIDX12"
+provider = "github_releases"
+repo = "StarBobis/ZZMIDX12-Package"
+[sources.assets]
+x86_64 = ["ZZMIDX12-Package-{tag}.zip"]
 
 [[sources]]
 id = "himi"
@@ -65,3 +124,7 @@ provider = "github_releases"
 repo = "SpectrumQT/EFMI-Package"
 [sources.assets]
 x86_64 = ["EFMI-PACKAGE-{tag}.zip"]
+# 仅供显示验证状态，不登记 Vulkan 启动后端。
+[sources.vulkan]
+importer = "efmi-vulkan"
+version = "v0.2.1"
