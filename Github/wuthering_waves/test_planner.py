@@ -13,7 +13,6 @@ from Github.wuthering_waves.rules import risk_actions
 
 DEFAULT_CONFIG = config_path(GAME_ID)
 CONFIG = tomllib.loads(DEFAULT_CONFIG.read_text())
-SDK_PATH = "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKConfig.json"
 
 
 def plan(operation, state, **target):
@@ -77,11 +76,9 @@ class PlanningTests(unittest.TestCase):
 
 
 class ProductionRuleTests(unittest.TestCase):
-    def test_rules_keep_the_same_path_for_all_targets(self):
-        # 适用范围不取决于当前发布索引；缺少路径时由核心安全拒绝，不猜测替代路径。
-        expected = [{"action": "set_field", "path": SDK_PATH, "format": "json",
-                     "key_path": ["KR_ChannelId"], "to": "205"},
-                    {"action": "steam_deck"}]
+    def test_all_targets_keep_only_the_steam_deck_rule(self):
+        # 各渠道和画质保留 Steam Deck 规则，不覆盖玩家的渠道号。
+        expected = [{"action": "steam_deck"}]
         for channel, quality in product(CONFIG["channels"], CONFIG["quality_names"]):
             with self.subTest(channel=channel, quality=quality):
                 target = {"channel": channel, "quality": quality}
