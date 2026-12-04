@@ -24,12 +24,12 @@ UHD = "超高清画质"
 # 各动作的 path 均相对于游戏根目录。渠道、画质、版本筛选均可省略，写空数组表示不匹配。
 
 # 修改已存在的 SDK 配置中的渠道字段，不创建配置文件或字段。
-[[risk_control.rules]]
-action = "set_field"
-path = "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKConfig.json"
-format = "json"
-key_path = ["KR_ChannelId"]
-to = "205"
+# [[risk_control.rules]]
+# action = "set_field"
+# path = "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKConfig.json"
+# format = "json"
+# key_path = ["KR_ChannelId"]
+# to = "205"
 
 # 应用同一套风控规则时，一并启用 Steam Deck 启动默认值。
 [[risk_control.rules]]
