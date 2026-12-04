@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "abefa1d247aa9ab229bcc7a776f1ebbd2838d78e5df720c78b4b344fa1f38273",
+      "sha256": "2c889f0d9f694d59bfe2e25d949dc96c624874be59cea8f6bd777b9ac0f464d9",
       "size": 846
     },
     {
@@ -17,12 +17,12 @@
     },
     {
       "path": "manifests/index.json",
-      "sha256": "429d5d3fe1e955fd36309d24cb9e50114c85bfd5663c4e7b006c4a2798e8a899",
+      "sha256": "775b9a5e9fae6de66c00822665d6bbc8767479b3529e91c041f6aa006c87d096",
       "size": 363
     },
     {
       "path": "manifests/releases/cn/default.quality.json",
-      "sha256": "6b6b7945224f68b5b081e4680f419fb9aae40a289c845c2bcbddab9d998a2663",
+      "sha256": "2f35f350f9cab9df1ca574fa56f972dd293a65146c0464807591738dd3fb4b3c",
       "size": 98629
     }
   ],
