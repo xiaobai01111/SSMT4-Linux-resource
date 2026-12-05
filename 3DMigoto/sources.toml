@@ -1,5 +1,5 @@
-# XXMI 公共运行库和各导入器独立发布，按上游 ZIP 附件名匹配。
-version = "1.5.0"
+# XXMI 公共运行库和各导入器独立发布；原版 WWMI-DX12 另行登记 ReShade。
+version = "1.6.0"
 
 [github_releases]
 releases_url = "https://api.github.com/repos/{repo}/releases"
@@ -46,10 +46,11 @@ x86_64 = ["WWMI-PACKAGE-{tag}.zip"]
 importer = "wwmi-dx12-rt"
 version = "v1.0.8"
 
-# 原版使用已安装的 ReShade 完整版，与上面的 RT 验证状态独立。
+# 原版使用独立的 ReShade 完整版发行包，与上面的 RT 验证状态无关。
 [sources.wwmi_dx12]
 package = "wwmi-dx12"
 runtime_sha256 = "54be2dacca76cc31813c313d3cf2456db746505c01d7b24cd9bb7467ae04215d"
+reshade = "reshade-addon"
 
 [[sources]]
 id = "wwmi-dx12"
@@ -63,6 +64,19 @@ version = "v2026.11.2"
 size = 22909969
 sha256 = "d89e731ea32ed0af6fdce6cee276294b3ca06aaba3d763fda99f4179fdf82eef"
 published_at = "2026-11-20T21:55:52Z"
+
+[[sources]]
+id = "reshade-addon"
+name = "ReShade（完整附加组件支持）"
+provider = "direct"
+[sources.pinned]
+version = "6.8.0"
+size = 4318424
+sha256 = "afe4c8f13048306307983b8b3d41d5bf00a86820440b0e57dea10950e1176445"
+published_at = "2026-08-02T14:27:02Z"
+[sources.pinned.direct]
+url = "https://reshade.me/downloads/ReShade_Setup_6.8.0_Addon.exe"
+runtime_sha256 = "0cee63f9c9f13f3ac909c5b4903f4dbb4b719a7ab3b4f13b0deaf83c814b94f7"
 
 [[sources]]
 id = "zzmi"
