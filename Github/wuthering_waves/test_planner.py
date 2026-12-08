@@ -1,6 +1,7 @@
 """用已发布快照验证从安装回执到本机差额计划的正常入口。"""
 
 import argparse
+import hashlib
 import tomllib
 import unittest
 from itertools import product
@@ -13,7 +14,9 @@ from Github.wuthering_waves.rules import risk_actions
 
 DEFAULT_CONFIG = config_path(GAME_ID)
 CONFIG = tomllib.loads(DEFAULT_CONFIG.read_text())
-SDK_PATH = "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKConfig.json"
+BITMAP_PATH = "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKWebViewOSR/usebitmap.flag"
+BITMAP_VERSION = "3.8.0"
+EMPTY_SHA256 = hashlib.sha256(b"").hexdigest()
 
 
 def plan(operation, state, **target):
@@ -77,17 +80,35 @@ class PlanningTests(unittest.TestCase):
 
 
 class ProductionRuleTests(unittest.TestCase):
-    def test_rules_keep_the_same_path_for_all_targets(self):
-        # 适用范围不取决于当前发布索引；缺少路径时由核心安全拒绝，不猜测替代路径。
-        expected = [{"action": "set_field", "path": SDK_PATH, "format": "json",
-                     "key_path": ["KR_ChannelId"], "to": "205"},
-                    {"action": "steam_deck"}]
+    def assert_rule_scope(self, actions, bitmap):
+        self.assertIn({"action": "steam_deck"}, actions)
+        fields = (rule["key_path"] for rule in actions if rule["action"] == "set_field")
+        self.assertNotIn(["KR_ChannelId"], fields)
+        # 下载镜像可换；目标路径和空文件的交付凭据不能变。
+        markers = [(rule["size"], rule["sha256"]) for rule in actions
+                   if rule["action"] == "install" and rule["path"] == BITMAP_PATH]
+        self.assertEqual(markers, [(0, EMPTY_SHA256)] if bitmap else [])
+
+    def test_bitmap_rule_requires_cn_and_exact_version(self):
+        # 当前发布索引会继续升版，固定输入才能始终覆盖命中与未命中。
+        cases = (("cn", BITMAP_VERSION, True), ("cn", "3.8.1", False),
+                 ("bilibili", BITMAP_VERSION, False), ("global", BITMAP_VERSION, False))
+        for channel, version, bitmap in cases:
+            with self.subTest(channel=channel, version=version):
+                target = {"channel": channel, "quality": "HD", "version": version}
+                self.assert_rule_scope(risk_actions(CONFIG, target), bitmap)
+
+    def test_install_rules_follow_the_published_target(self):
         for channel, quality in product(CONFIG["channels"], CONFIG["quality_names"]):
             with self.subTest(channel=channel, quality=quality):
-                target = {"channel": channel, "quality": quality}
-                self.assertEqual(plan("install", {}, **target)["risk_control"], expected)
-                # 未发布版本没有安装清单，直接验证规则选择。
-                self.assertEqual(risk_actions(CONFIG, {**target, "version": "999.0.0"}), expected)
+                result = plan("install", {}, channel=channel, quality=quality)
+                bitmap = channel == "cn" and result["version"] == BITMAP_VERSION
+                self.assert_rule_scope(result["risk_control"], bitmap)
+
+    def test_switch_leaves_source_channel_rule_behind(self):
+        # 转服计划应采用目标快照的规则，不能沿用已安装回执里的动作。
+        result = plan("switch", installed("cn"), channel="bilibili")
+        self.assert_rule_scope(result["risk_control"], False)
 
 
 class RiskRuleTests(unittest.TestCase):

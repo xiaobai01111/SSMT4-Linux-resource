@@ -41,7 +41,7 @@
 
 终末地发布器把 `[channels.<渠道>].prefix_entry` 写入安装器目标的 `install.prefixEntry`，不是旧的 `prefix_launcher`。这里填写相对于受管 Wine `C:` 根目录（`drive_c`）的精确 `.exe` 路径，使用 `/` 分隔，不带盘符或 `./`。`[main_routine].src` 仍是 `G:` 游戏目录内的备用入口；两处使用同一个 `entrySha256` 验收。
 
-鸣潮各渠道、各版本可在 **游戏设置 → 安装 → 风控处理** 中预览、应用或还原整套。需要支持省略 `set_field` 原值和 `steam_deck` 的 SSMT4-Linux 客户端。应用时将已有 SDK 配置中的 `KR_ChannelId` 设为字符串 `"205"`，并为该游戏启用 `STEAMDECK=1` 和 `SteamOS=1` 启动默认值。缺少配置文件或字段时不会创建它们，整套应用会失败；普通安装和启动不会自行应用。
+鸣潮各渠道、各版本可在 **游戏设置 → 安装 → 风控处理** 中预览、应用或还原整套规则。应用后为该游戏启用 `STEAMDECK=1` 和 `SteamOS=1` 启动默认值，不改写 SDK 渠道号。仅国服官服 `3.8.0` 额外安装空的 `usebitmap.flag`，用于处理网页层白屏。普通安装和启动不会自动应用这套规则。
 
 在本仓库根目录使用 Python 3.11 或更新版本。在线发布时 HoYoPlay 使用 `zstd`，终末地使用支持 NSIS 的 `7z` 读取安装包中启动器的 SHA-256，《异环》使用 OpenSSL 读取官网 `ResList` 元数据；不执行厂商程序。
 
