@@ -1,5 +1,5 @@
 # 三个 PC 渠道都下载终末地专版官方启动器；游戏本体由所选渠道的启动器管理。
-version = "1.0.4"
+version = "1.0.0"
 type = "game"
 id = "arknights-endfield"
 game = "明日方舟：终末地"

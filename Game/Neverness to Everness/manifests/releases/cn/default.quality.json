@@ -24,13 +24,13 @@
     },
     {
       "hash": {
-        "md5": "f272f30670016a01873720fda2d5b18d"
+        "md5": "e36acf2ebb03eedfebc778f2f7ad4f38"
       },
       "path": "Client/WindowsNoEditor/HT/Binaries/Win64/HTGame.exe",
-      "size": 282329696,
+      "size": 282326624,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/f/f272f30670016a01873720fda2d5b18d.282329696",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/f/f272f30670016a01873720fda2d5b18d.282329696"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/e/e36acf2ebb03eedfebc778f2f7ad4f38.282326624",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/e/e36acf2ebb03eedfebc778f2f7ad4f38.282326624"
       ]
     },
     {
@@ -167,101 +167,101 @@
     },
     {
       "hash": {
-        "md5": "d28e75804cd3340b87fc76302dba62bc"
+        "md5": "146e06b4ca5128abe2a26c8b34b7ceb6"
       },
       "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk0-Windows_0_P.pak",
-      "size": 10505958242,
+      "size": 10505945954,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/d/d28e75804cd3340b87fc76302dba62bc.10505958242",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/d/d28e75804cd3340b87fc76302dba62bc.10505958242"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/1/146e06b4ca5128abe2a26c8b34b7ceb6.10505945954",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/1/146e06b4ca5128abe2a26c8b34b7ceb6.10505945954"
       ]
     },
     {
       "hash": {
-        "md5": "26b1e17f77032d206f0b89d2c0817d6f"
+        "md5": "1ecd25a4a80755092faf37cffdb5f803"
       },
       "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk0-Windows_0_P.ucas",
-      "size": 1042269904,
+      "size": 1038870768,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/2/26b1e17f77032d206f0b89d2c0817d6f.1042269904",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/2/26b1e17f77032d206f0b89d2c0817d6f.1042269904"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/1/1ecd25a4a80755092faf37cffdb5f803.1038870768",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/1/1ecd25a4a80755092faf37cffdb5f803.1038870768"
       ]
     },
     {
       "hash": {
-        "md5": "55cf1953f5f9f43295861fa61908dbc4"
+        "md5": "280274a6165af2a06e9e7d6ab3a69906"
       },
       "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk1-Windows_0_P.ucas",
-      "size": 1413041968,
+      "size": 1413031744,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/5/55cf1953f5f9f43295861fa61908dbc4.1413041968",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/5/55cf1953f5f9f43295861fa61908dbc4.1413041968"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/2/280274a6165af2a06e9e7d6ab3a69906.1413031744",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/2/280274a6165af2a06e9e7d6ab3a69906.1413031744"
       ]
     },
     {
       "hash": {
-        "md5": "4ce44859de8b8595b32ec59f4113ce08"
+        "md5": "c3b8eae5d60e1eddde29d0e3c766a292"
       },
       "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk2-Windows_0_P.ucas",
-      "size": 3775042144,
+      "size": 3772445168,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/4/4ce44859de8b8595b32ec59f4113ce08.3775042144",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/4/4ce44859de8b8595b32ec59f4113ce08.3775042144"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/c/c3b8eae5d60e1eddde29d0e3c766a292.3772445168",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/c/c3b8eae5d60e1eddde29d0e3c766a292.3772445168"
       ]
     },
     {
       "hash": {
-        "md5": "e6179c1fece8a69e3d2e81ec547b2f30"
+        "md5": "10b59ddefff91090d4c0e614087cfd8f"
       },
       "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk3-Windows_0_P.pak",
-      "size": 1616337442,
+      "size": 1616426450,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/e/e6179c1fece8a69e3d2e81ec547b2f30.1616337442",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/e/e6179c1fece8a69e3d2e81ec547b2f30.1616337442"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/1/10b59ddefff91090d4c0e614087cfd8f.1616426450",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/1/10b59ddefff91090d4c0e614087cfd8f.1616426450"
       ]
     },
     {
       "hash": {
-        "md5": "51e5a7ea9e6d6d08c4f92c2756676739"
+        "md5": "6dd381a8f651dc573f6b696c0256d52c"
       },
       "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk3-Windows_0_P.ucas",
-      "size": 13620277696,
+      "size": 13620088544,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/5/51e5a7ea9e6d6d08c4f92c2756676739.13620277696",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/5/51e5a7ea9e6d6d08c4f92c2756676739.13620277696"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/6/6dd381a8f651dc573f6b696c0256d52c.13620088544",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/6/6dd381a8f651dc573f6b696c0256d52c.13620088544"
       ]
     },
     {
       "hash": {
-        "md5": "dd9a6221b5aca474d939a53830270b7b"
+        "md5": "2559145a29dd92500052447a971b759e"
       },
       "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk4-Windows_0_P.ucas",
-      "size": 14524256480,
+      "size": 14527198304,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/d/dd9a6221b5aca474d939a53830270b7b.14524256480",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/d/dd9a6221b5aca474d939a53830270b7b.14524256480"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/2/2559145a29dd92500052447a971b759e.14527198304",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/2/2559145a29dd92500052447a971b759e.14527198304"
       ]
     },
     {
       "hash": {
-        "md5": "a7bf7e4f84c43f7dd873db6d565342e6"
+        "md5": "c6d22fff52683488b79f03322703311e"
       },
       "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk5-Windows_0_P.ucas",
-      "size": 3998282144,
+      "size": 3997223312,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/a/a7bf7e4f84c43f7dd873db6d565342e6.3998282144",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/a/a7bf7e4f84c43f7dd873db6d565342e6.3998282144"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/c/c6d22fff52683488b79f03322703311e.3997223312",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/c/c6d22fff52683488b79f03322703311e.3997223312"
       ]
     },
     {
       "hash": {
-        "md5": "ef0116e6be7f0a27650aa9284b9ccbb2"
+        "md5": "a1e9d83e97b8cb9998653bae519a994a"
       },
-      "path": "PatcherPak/ef0116e6be7f0a27650aa9284b9ccbb2.163544032",
-      "size": 163544032,
+      "path": "PatcherPak/a1e9d83e97b8cb9998653bae519a994a.163540408",
+      "size": 163540408,
       "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/e/ef0116e6be7f0a27650aa9284b9ccbb2.163544032",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/e/ef0116e6be7f0a27650aa9284b9ccbb2.163544032"
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/a/a1e9d83e97b8cb9998653bae519a994a.163540408",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/a/a1e9d83e97b8cb9998653bae519a994a.163540408"
       ]
     },
     {
@@ -277,17 +277,6 @@
     },
     {
       "hash": {
-        "md5": "07d51c83e403bfec3c9c8934f0972489"
-      },
-      "path": "PatcherPak/07d51c83e403bfec3c9c8934f0972489.170182870",
-      "size": 170182870,
-      "urls": [
-        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/0/07d51c83e403bfec3c9c8934f0972489.170182870",
-        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/0/07d51c83e403bfec3c9c8934f0972489.170182870"
-      ]
-    },
-    {
-      "hash": {
         "md5": "0655ce4be558d573b8fe6a12a55d073c"
       },
       "path": "PatcherPak/0655ce4be558d573b8fe6a12a55d073c.129829679",
@@ -295,6 +284,17 @@
       "urls": [
         "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/0/0655ce4be558d573b8fe6a12a55d073c.129829679",
         "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/0/0655ce4be558d573b8fe6a12a55d073c.129829679"
+      ]
+    },
+    {
+      "hash": {
+        "md5": "07d51c83e403bfec3c9c8934f0972489"
+      },
+      "path": "PatcherPak/07d51c83e403bfec3c9c8934f0972489.170182870",
+      "size": 170182870,
+      "urls": [
+        "https://yhcdn1.wmupd.com/clientRes/PC_150/Res/0/07d51c83e403bfec3c9c8934f0972489.170182870",
+        "https://yhcdn2.wmupd.com/clientRes/PC_150/Res/0/07d51c83e403bfec3c9c8934f0972489.170182870"
       ]
     }
   ],
@@ -308,7 +308,7 @@
         "members": [
           {
             "hash": {
-              "md5": "195c33d1f5985eda5b88cc65ebd18ec4"
+              "md5": "a2db6ee78a520d031dfc5a9dc255b44e"
             },
             "offset": 3105,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk5-Windows_0_P.sig",
@@ -316,7 +316,7 @@
           },
           {
             "hash": {
-              "md5": "b473f46f8cfd0173bc515d6d2b8a7a6f"
+              "md5": "4afd30a7bd02f6477039e3591999b0b5"
             },
             "offset": 3783,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk2-Windows_0_P.sig",
@@ -324,7 +324,7 @@
           },
           {
             "hash": {
-              "md5": "eb0c6093c90c34fe436040b93cc0b501"
+              "md5": "a2fdff302323ceea4a0d6b7a609301be"
             },
             "offset": 4461,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk4-Windows_0_P.sig",
@@ -332,7 +332,7 @@
           },
           {
             "hash": {
-              "md5": "1de51a0b9617b1f4edb2ca11fb280c72"
+              "md5": "fa9470b23c401e3c38885d01c335df35"
             },
             "offset": 5151,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk1-Windows_0_P.sig",
@@ -340,131 +340,131 @@
           },
           {
             "hash": {
-              "md5": "b08fb4ab72b93d44d4ff5c4b694d01f3"
+              "md5": "04d1e5563f54f38679c7b7295ea18883"
             },
             "offset": 7881,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk2-Windows_0_P.pak",
-            "size": 23641
+            "size": 23576
           },
           {
             "hash": {
-              "md5": "9e56c9320f4cfddb5f04373c7a8402d3"
+              "md5": "31568b08354295c3f6b4af653667ff33"
             },
-            "offset": 31668,
+            "offset": 31603,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk5-Windows_0_P.pak",
-            "size": 34485
+            "size": 34486
           },
           {
             "hash": {
-              "md5": "14d3a929369d59478055b49b78b76b40"
+              "md5": "99fb201cf222b02cfa7d1db96cd39ea3"
             },
-            "offset": 66299,
+            "offset": 66235,
             "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-Base.dat",
-            "size": 74980
+            "size": 74308
           },
           {
             "hash": {
-              "md5": "673729e945c61ec91d02701ac8da8834"
+              "md5": "526b416792008e7bbbbacef22f7ef159"
             },
-            "offset": 141425,
+            "offset": 140689,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk3-Windows_0_P.sig",
-            "size": 99184
+            "size": 99188
           },
           {
             "hash": {
-              "md5": "a672b96f3bd5bde046a93f73f84e0c54"
+              "md5": "9aaaa526e233062e4ca29c48af2cb945"
             },
-            "offset": 240755,
+            "offset": 240023,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk4-Windows_0_P.pak",
-            "size": 230252
+            "size": 229924
           },
           {
             "hash": {
-              "md5": "8d90688dfe4d30bc6b301463cd479302"
+              "md5": "c1d3c60fedbb62fb94a0ea9747b5a3a5"
             },
-            "offset": 471153,
+            "offset": 470093,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk0-Windows_0_P.sig",
             "size": 641764
           },
           {
             "hash": {
-              "md5": "2c0cd96e2b4a932cd296e101ba40a512"
+              "md5": "5f756fa9627ec2e72c166128897f51cd"
             },
-            "offset": 1113066,
+            "offset": 1112006,
             "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-Setup64.exe",
             "size": 992568
           },
           {
             "hash": {
-              "md5": "0786e8bd792e44e4c6f4e8800a06bf5e"
+              "md5": "af656f7c80e150a33006b604f30ceffd"
             },
-            "offset": 2105781,
+            "offset": 2104721,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk1-Windows_0_P.utoc",
-            "size": 1843748
+            "size": 1843700
           },
           {
             "hash": {
-              "md5": "04f07469c80596d2ce56f4745430f47a"
+              "md5": "1523c3132911234f6e519bc71396dbbd"
             },
-            "offset": 3949676,
+            "offset": 3948568,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk0-Windows_0_P.utoc",
-            "size": 2774070
+            "size": 2766182
           },
           {
             "hash": {
-              "md5": "86ab71afe90d7fd143aab6f3e8f1e043"
+              "md5": "8b2c7d58b9be4879484222e54b15a9a0"
             },
-            "offset": 6723893,
+            "offset": 6714897,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk5-Windows_0_P.utoc",
-            "size": 3285862
+            "size": 3286822
           },
           {
             "hash": {
-              "md5": "6e3009cb7d179125aa782ea2f6f96a7d"
+              "md5": "b1ac49963fa1f173f2878e1060f75a30"
             },
-            "offset": 10009902,
+            "offset": 10001866,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk2-Windows_0_P.utoc",
-            "size": 7297188
+            "size": 7296436
           },
           {
             "hash": {
-              "md5": "90cd7c286cf3df310dc6b92bf9f6bb4e"
+              "md5": "fc8e959af5cbe91fc0e387d8a635dffb"
             },
-            "offset": 17307237,
+            "offset": 17298449,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk3-Windows_0_P.utoc",
-            "size": 18089510
+            "size": 18092244
           },
           {
             "hash": {
-              "md5": "f76db02d3be9a7e11c0ed6638bdf8b96"
+              "md5": "e0dfca2c678054fb02ab8d9cc09888cd"
             },
-            "offset": 35396879,
+            "offset": 35390825,
             "path": "Client/WindowsNoEditor/HT/Binaries/Win64/HTGameBase.dll",
-            "size": 28455312
+            "size": 28455904
           },
           {
             "hash": {
-              "md5": "50f226487b0ba1500044440acda8018f"
+              "md5": "ba5963c9afd81253029dfbca27049941"
             },
-            "offset": 63852338,
+            "offset": 63846876,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk4-Windows_0_P.utoc",
-            "size": 29846916
+            "size": 29850884
           },
           {
             "hash": {
-              "md5": "12ecc37fae6eaa5903e90358914c07cd"
+              "md5": "920fa5c79a4cb2bae48e68cb4aea6f43"
             },
-            "offset": 93699400,
+            "offset": 93697906,
             "path": "Client/WindowsNoEditor/HT/Content/PatchPaks/pakchunk1-Windows_0_P.pak",
-            "size": 33666252
+            "size": 33664194
           },
           {
             "hash": {
-              "md5": "8e54dd52748d0795e3e651f2d4f15bc5"
+              "md5": "d0dab537e3e0c813faf49e1423a971c9"
             },
-            "offset": 127365800,
+            "offset": 127362248,
             "path": "Client/WindowsNoEditor/HT/Binaries/Win64/AntiCheatExpert/ACE-Base64.dll",
-            "size": 36178232
+            "size": 36178160
           }
         ]
       },
@@ -2782,6 +2782,19 @@
         "members": [
           {
             "hash": {
+              "md5": "1332ab44fd989b7446daa95bcb61ab67"
+            },
+            "offset": 29532652,
+            "path": "Client/WindowsNoEditor/HT/Content/Movies/FFMpeg/advert/advert_1.mp4",
+            "size": 30452116
+          }
+        ]
+      },
+      {
+        "asset": 26,
+        "members": [
+          {
+            "hash": {
               "md5": "495e4ca8a6bf822a00dedf19fcdbd08d"
             },
             "offset": 5401,
@@ -2797,28 +2810,15 @@
             "size": 6651424
           }
         ]
-      },
-      {
-        "asset": 26,
-        "members": [
-          {
-            "hash": {
-              "md5": "1332ab44fd989b7446daa95bcb61ab67"
-            },
-            "offset": 29532652,
-            "path": "Client/WindowsNoEditor/HT/Content/Movies/FFMpeg/advert/advert_1.mp4",
-            "size": 30452116
-          }
-        ]
       }
     ],
-    "unpackedBytes": 645550940
+    "unpackedBytes": 645547316
   },
   "schema": 1,
   "selection": {
     "channel": "cn",
     "quality": "",
-    "version": "1.5.14"
+    "version": "1.5.13"
   },
   "type": "game-install-target"
 }

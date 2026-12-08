@@ -1,5 +1,5 @@
 # Resource 清单的发布版本。各子清单在自己的文件头声明版本。
-version = "1.6.0"
+version = "1.0.0"
 
 [[sources]]
 id = "github"

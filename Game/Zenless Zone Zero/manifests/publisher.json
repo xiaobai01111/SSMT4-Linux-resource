@@ -4,11 +4,17 @@
       "entry": "ZenlessZoneZero.exe",
       "formal": {
         "path": "cn/formal.json",
-        "sha256": "13900b31b65cd59d30ddb14a5ac3d6968d359f98e09c7533fe021b60ee4821ad",
-        "size": 623685,
-        "version": "3.4.0"
+        "sha256": "99c2ae93488d436f9b790e3fc8d31d2ab29624a4a3ffac0e779811966132a16c",
+        "size": 159749,
+        "version": "3.3.0"
       },
       "installFolder": "ZenlessZoneZero Game",
+      "predownload": {
+        "path": "cn/predownload.json",
+        "sha256": "f81766f29449f006125f898377bab20b46bb8834e51fbab3aa1ecc3a4ee35905",
+        "size": 618727,
+        "version": "3.4.0"
+      },
       "publisherBiz": "nap_cn",
       "publisherGameId": "x6znKlJ0xK"
     },
@@ -16,11 +22,17 @@
       "entry": "ZenlessZoneZero.exe",
       "formal": {
         "path": "global/formal.json",
-        "sha256": "57b8740debc38fb8d757745f11b78e7106dcacdcb537e3a508a5e90dec7196d1",
-        "size": 631346,
-        "version": "3.4.0"
+        "sha256": "26fb4c36c25745eaf2337f7a4de9b73944fd860cb67d0d5f893b7da534277e3a",
+        "size": 161786,
+        "version": "3.3.0"
       },
       "installFolder": "ZenlessZoneZero Game",
+      "predownload": {
+        "path": "global/predownload.json",
+        "sha256": "b0d4e752a11bd39ba7f6b999b20c112654631249ede0e6a47868adab22eeab3e",
+        "size": 626143,
+        "version": "3.4.0"
+      },
       "publisherBiz": "nap_global",
       "publisherGameId": "U5hbdsT9W7"
     }

@@ -1,5 +1,5 @@
 # 资源包版号独立于游戏客户端版本，交付内容变化时由发布工具升版。
-version = "1.0.5"
+version = "1.0.0"
 
 type = "game"
 id = "neverness-to-everness"

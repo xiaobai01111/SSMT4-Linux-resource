@@ -1,4 +1,4 @@
-version = "1.1.0"
+version = "1.0.0"
 
 [api]
 github_releases = "https://api.github.com/repos"

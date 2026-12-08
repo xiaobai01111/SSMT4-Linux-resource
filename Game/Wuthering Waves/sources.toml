@@ -1,5 +1,5 @@
 # 本文件的版本用于资源维护；游戏版本每次从对应渠道的正式发布索引读取。
-version = "1.0.1"
+version = "1.0.0"
 
 type = "game"
 id = "wuthering-waves"
@@ -34,6 +34,16 @@ UHD = "超高清画质"
 # 应用同一套风控规则时，一并启用 Steam Deck 启动默认值。
 [[risk_control.rules]]
 action = "steam_deck"
+
+# 国服官服 3.8.0 的网页层合成白屏，空标记让 SDK 改用位图绘制。
+[[risk_control.rules]]
+action = "install"
+path = "Client/Binaries/Win64/ThirdParty/KrPcSdk_Mainland/KRSDKRes/KRSDKWebViewOSR/usebitmap.flag"
+url = "https://raw.githubusercontent.com/xiaobai01111/SSMT4-Linux-resource/master/Game/Wuthering%20Waves/usebitmap.flag"
+size = 0
+sha256 = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+channels = ["cn"]
+versions = ["3.8.0"]
 
 # 禁用文件，给原名追加 .disable。
 # [[risk_control.rules]]

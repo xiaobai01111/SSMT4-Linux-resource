@@ -1,5 +1,5 @@
 # XXMI 公共运行库和各导入器独立发布；原版 WWMI-DX12 另行登记 ReShade。
-version = "1.6.0"
+version = "1.0.0"
 
 [github_releases]
 releases_url = "https://api.github.com/repos/{repo}/releases"
