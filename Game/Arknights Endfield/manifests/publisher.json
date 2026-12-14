@@ -3,25 +3,25 @@
     "bilibili": {
       "formal": {
         "path": "bilibili/formal.json",
-        "sha256": "b435bb84db0b4c734c4fbf76fd888ed4e9299a31d31c4a962286db691ebf5e44",
+        "sha256": "0105e0cedbbf50e05564e1bde49722a1c51957c25ca4dedc19c82ce2a9985402",
         "size": 610,
-        "version": "1.6.0.1605"
+        "version": "1.7.3.1705"
       }
     },
     "cn": {
       "formal": {
         "path": "cn/formal.json",
-        "sha256": "d47aeff87f30e116f0ecd84c73cae8ef68006358f7b25d752c7a11caaee783a4",
+        "sha256": "32132984ad0c8812a9da16f30b642862a13ea2f1a104061d26b0e063ebaae653",
         "size": 610,
-        "version": "1.6.0.1604"
+        "version": "1.7.4.1704"
       }
     },
     "global": {
       "formal": {
         "path": "global/formal.json",
-        "sha256": "a8ea38f638c821a3aa81370c35793f16c5eacf404f23842e1d75580f028e89fc",
+        "sha256": "9d6c7812ffc32b78c8f93b4a5a876f84ba7043f62c5a35663eda6cdb5cbc36a8",
         "size": 591,
-        "version": "1.6.0.1607"
+        "version": "1.7.4.1707"
       }
     }
   },

@@ -2,10 +2,10 @@
   "assets": [
     {
       "hash": {
-        "sha256": "b4b06cdb45c88c43fc3952f9810332f2709c3d7250a93016e9a4dc2c5ebaca73"
+        "sha256": "ab05d1948934f831017624ed71c5772f45aef72afcf56fb62e3622bff1314104"
       },
-      "path": "GRYPHLINK_v1.6.0.1607_6_6_endfield.exe",
-      "size": 173933016,
+      "path": "GRYPHLINK_v1.7.4.1707_6_6_endfield.exe",
+      "size": 177768704,
       "urls": [
         "https://launcher.gryphline.com/launcher/get_latest_launcher?appcode=TiaytKBUIEdoEwRT&ta=endfield&channel=6&sub_channel=6"
       ]
@@ -14,16 +14,16 @@
   "entry": "Launcher.exe",
   "gameId": "arknights-endfield",
   "install": {
-    "entrySha256": "1d981e99fb4e05be293c9b4a7e2dcabee839ad564ec3f0cfc40b46f86c773e09",
+    "entrySha256": "a47cd61ed9a211d3d2e59e85d170f8696075c6e47f7df4f73e24e8da960a88b3",
     "kind": "installer",
     "prefixEntry": "Program Files/GRYPHLINK/Launcher.exe",
-    "setup": "GRYPHLINK_v1.6.0.1607_6_6_endfield.exe"
+    "setup": "GRYPHLINK_v1.7.4.1707_6_6_endfield.exe"
   },
   "schema": 1,
   "selection": {
     "channel": "global",
     "quality": "",
-    "version": "1.6.0.1607"
+    "version": "1.7.4.1707"
   },
   "type": "game-install-target"
 }

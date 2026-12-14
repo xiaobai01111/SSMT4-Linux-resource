@@ -9,6 +9,12 @@
         "version": "7.2.0"
       },
       "installFolder": "Genshin Impact Game",
+      "predownload": {
+        "path": "cn/predownload.json",
+        "sha256": "f01b9751932f27eb897e49f75c9ce1832d3cd8641c8dfce0b9a03d7c8c7a0607",
+        "size": 10077,
+        "version": "7.3.0"
+      },
       "publisherBiz": "hk4e_cn",
       "publisherGameId": "1Z8W5NHUQb"
     },
@@ -21,6 +27,12 @@
         "version": "7.2.0"
       },
       "installFolder": "Genshin Impact game",
+      "predownload": {
+        "path": "global/predownload.json",
+        "sha256": "17f7fd732116613470bdc234b45c9ab88ff2733891a0386f88d912fb0721b9be",
+        "size": 10077,
+        "version": "7.3.0"
+      },
       "publisherBiz": "hk4e_global",
       "publisherGameId": "gopR6Cufr3"
     }

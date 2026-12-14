@@ -1,0 +1,308 @@
+{
+  "components": [
+    {
+      "categoryId": "10017",
+      "categoryType": "CATEGORY_TYPE_RESOURCE",
+      "chunks": {
+        "compression": "zstd",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP"
+      },
+      "manifest": {
+        "compressedBytes": 9751557,
+        "compression": "zstd",
+        "unpackedBytes": 18190573,
+        "unpackedMd5": "8218d8c6be651b9d6955b6748b07442f",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP/manifest_bc5cb0c6c8649424_8218d8c6be651b9d6955b6748b07442f"
+      },
+      "matchingField": "game",
+      "name": "游戏资源-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ],
+      "stats": {
+        "chunkCount": 122974,
+        "compressedBytes": 138775463565,
+        "fileCount": 2871,
+        "unpackedBytes": 142786081991
+      }
+    },
+    {
+      "categoryId": "10018",
+      "categoryType": "CATEGORY_TYPE_AUDIO",
+      "chunks": {
+        "compression": "zstd",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP"
+      },
+      "manifest": {
+        "compressedBytes": 1017098,
+        "compression": "zstd",
+        "unpackedBytes": 1886782,
+        "unpackedMd5": "81b1b7582e444fca4201a84508256751",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP/manifest_c4573b366ef83791_81b1b7582e444fca4201a84508256751"
+      },
+      "matchingField": "zh-cn",
+      "name": "语音包-中文-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ],
+      "stats": {
+        "chunkCount": 12848,
+        "compressedBytes": 15024120558,
+        "fileCount": 181,
+        "unpackedBytes": 15025751552
+      }
+    },
+    {
+      "categoryId": "10019",
+      "categoryType": "CATEGORY_TYPE_AUDIO",
+      "chunks": {
+        "compression": "zstd",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP"
+      },
+      "manifest": {
+        "compressedBytes": 1305999,
+        "compression": "zstd",
+        "unpackedBytes": 2421428,
+        "unpackedMd5": "94e8f460e59ecc4723708960e8e21482",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP/manifest_182b299e9085cfd6_94e8f460e59ecc4723708960e8e21482"
+      },
+      "matchingField": "en-us",
+      "name": "语音包-英文-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ],
+      "stats": {
+        "chunkCount": 16516,
+        "compressedBytes": 19415829248,
+        "fileCount": 181,
+        "unpackedBytes": 19417783563
+      }
+    },
+    {
+      "categoryId": "10020",
+      "categoryType": "CATEGORY_TYPE_AUDIO",
+      "chunks": {
+        "compression": "zstd",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP"
+      },
+      "manifest": {
+        "compressedBytes": 1065504,
+        "compression": "zstd",
+        "unpackedBytes": 1975800,
+        "unpackedMd5": "4bc6c6a55b8116be18e308befdcdf399",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP/manifest_10b992b978aeb73d_4bc6c6a55b8116be18e308befdcdf399"
+      },
+      "matchingField": "ko-kr",
+      "name": "语音包-韩文-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ],
+      "stats": {
+        "chunkCount": 13460,
+        "compressedBytes": 15819701972,
+        "fileCount": 181,
+        "unpackedBytes": 15822564940
+      }
+    },
+    {
+      "categoryId": "10021",
+      "categoryType": "CATEGORY_TYPE_AUDIO",
+      "chunks": {
+        "compression": "zstd",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/chunks/cxgf44wie1a8/RQ7qoakgEnmP"
+      },
+      "manifest": {
+        "compressedBytes": 1201227,
+        "compression": "zstd",
+        "unpackedBytes": 2227736,
+        "unpackedMd5": "b239d2fd130304deb38cda8b94c9a827",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/RQ7qoakgEnmP/manifest_732cea592362f17e_b239d2fd130304deb38cda8b94c9a827"
+      },
+      "matchingField": "ja-jp",
+      "name": "语音包-日文-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ],
+      "stats": {
+        "chunkCount": 15189,
+        "compressedBytes": 17844749431,
+        "fileCount": 181,
+        "unpackedBytes": 17847039018
+      }
+    }
+  ],
+  "patches": [
+    {
+      "categoryId": "10017",
+      "categoryType": "CATEGORY_TYPE_RESOURCE",
+      "chunks": {
+        "compression": "none",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/diffs/cxgf44wie1a8/WHup5ewUfMuM/10017"
+      },
+      "fromVersions": {
+        "7.1.0": {
+          "chunkCount": 151,
+          "compressedBytes": 15495339827,
+          "fileCount": 2871,
+          "unpackedBytes": 15495339827
+        },
+        "7.2.0": {
+          "chunkCount": 96,
+          "compressedBytes": 10502123443,
+          "fileCount": 2871,
+          "unpackedBytes": 10502123443
+        }
+      },
+      "manifest": {
+        "compressedBytes": 206932,
+        "compression": "zstd",
+        "unpackedBytes": 919033,
+        "unpackedMd5": "04ef0251d61034569271b6229bdaada1",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/WHup5ewUfMuM/manifest_b16d1fde4df86a6d_04ef0251d61034569271b6229bdaada1"
+      },
+      "matchingField": "game",
+      "name": "游戏资源-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ]
+    },
+    {
+      "categoryId": "10018",
+      "categoryType": "CATEGORY_TYPE_AUDIO",
+      "chunks": {
+        "compression": "none",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/diffs/cxgf44wie1a8/WHup5ewUfMuM/10018"
+      },
+      "fromVersions": {
+        "7.1.0": {
+          "chunkCount": 14,
+          "compressedBytes": 930327332,
+          "fileCount": 181,
+          "unpackedBytes": 930327332
+        },
+        "7.2.0": {
+          "chunkCount": 8,
+          "compressedBytes": 490895192,
+          "fileCount": 181,
+          "unpackedBytes": 490895192
+        }
+      },
+      "manifest": {
+        "compressedBytes": 9294,
+        "compression": "zstd",
+        "unpackedBytes": 35279,
+        "unpackedMd5": "d0e9ef78a998e5e2b2991a044b1f39c9",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/WHup5ewUfMuM/manifest_df92b6f500eed35d_d0e9ef78a998e5e2b2991a044b1f39c9"
+      },
+      "matchingField": "zh-cn",
+      "name": "语音包-中文-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ]
+    },
+    {
+      "categoryId": "10019",
+      "categoryType": "CATEGORY_TYPE_AUDIO",
+      "chunks": {
+        "compression": "none",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/diffs/cxgf44wie1a8/WHup5ewUfMuM/10019"
+      },
+      "fromVersions": {
+        "7.1.0": {
+          "chunkCount": 15,
+          "compressedBytes": 1112887203,
+          "fileCount": 181,
+          "unpackedBytes": 1112887203
+        },
+        "7.2.0": {
+          "chunkCount": 9,
+          "compressedBytes": 582347295,
+          "fileCount": 181,
+          "unpackedBytes": 582347295
+        }
+      },
+      "manifest": {
+        "compressedBytes": 9455,
+        "compression": "zstd",
+        "unpackedBytes": 36741,
+        "unpackedMd5": "1ae9ce792b887361577d4935f6ffdae9",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/WHup5ewUfMuM/manifest_0625096945bf6ae8_1ae9ce792b887361577d4935f6ffdae9"
+      },
+      "matchingField": "en-us",
+      "name": "语音包-英文-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ]
+    },
+    {
+      "categoryId": "10020",
+      "categoryType": "CATEGORY_TYPE_AUDIO",
+      "chunks": {
+        "compression": "none",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/diffs/cxgf44wie1a8/WHup5ewUfMuM/10020"
+      },
+      "fromVersions": {
+        "7.1.0": {
+          "chunkCount": 14,
+          "compressedBytes": 1019144988,
+          "fileCount": 181,
+          "unpackedBytes": 1019144988
+        },
+        "7.2.0": {
+          "chunkCount": 9,
+          "compressedBytes": 522148743,
+          "fileCount": 181,
+          "unpackedBytes": 522148743
+        }
+      },
+      "manifest": {
+        "compressedBytes": 9398,
+        "compression": "zstd",
+        "unpackedBytes": 35258,
+        "unpackedMd5": "2f778e67d00a56b1748c308a360d6971",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/WHup5ewUfMuM/manifest_2bba6ea51654ce1e_2f778e67d00a56b1748c308a360d6971"
+      },
+      "matchingField": "ko-kr",
+      "name": "语音包-韩文-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ]
+    },
+    {
+      "categoryId": "10021",
+      "categoryType": "CATEGORY_TYPE_AUDIO",
+      "chunks": {
+        "compression": "none",
+        "urlPrefix": "https://autopatchcn.yuanshen.com/client_app/sophon/diffs/cxgf44wie1a8/WHup5ewUfMuM/10021"
+      },
+      "fromVersions": {
+        "7.1.0": {
+          "chunkCount": 16,
+          "compressedBytes": 1234493304,
+          "fileCount": 181,
+          "unpackedBytes": 1234493304
+        },
+        "7.2.0": {
+          "chunkCount": 9,
+          "compressedBytes": 610894223,
+          "fileCount": 181,
+          "unpackedBytes": 610894223
+        }
+      },
+      "manifest": {
+        "compressedBytes": 9867,
+        "compression": "zstd",
+        "unpackedBytes": 38313,
+        "unpackedMd5": "c13df8e9d1a6cf15a1a6c9d896fa9006",
+        "url": "https://autopatchcn.yuanshen.com/client_app/sophon/manifests/cxgf44wie1a8/WHup5ewUfMuM/manifest_aa15fddb0764f4cf_c13df8e9d1a6cf15a1a6c9d896fa9006"
+      },
+      "matchingField": "ja-jp",
+      "name": "语音包-日文-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ]
+    }
+  ],
+  "protocol": "sophon",
+  "version": "7.3.0"
+}
