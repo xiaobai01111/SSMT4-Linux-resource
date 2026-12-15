@@ -1,0 +1,26 @@
+# 新建档案的游戏信息初始值。
+[info]
+configName = ""
+displayName = ""
+icon = ""
+cover = ""
+backgroundType = "image"
+image = ""
+video = ""
+fit = "cover"
+loop = true
+muted = true
+
+# 启动选项初始值，加载器类型仅用于展示，不自动启用。
+[launch]
+executable = ""
+args = ""
+cwd = ""
+preScript = ""
+postScript = ""
+prefix = ""
+systemPicker = true
+forceRenderer = false
+migotoEnabled = false
+migotoMode = "dx11"
+env = []

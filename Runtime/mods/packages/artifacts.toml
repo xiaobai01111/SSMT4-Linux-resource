@@ -1,0 +1,69 @@
+proxy_library = "d3d12.dll"
+adapter_config = "d3dx.ini"
+addon = ["wwmi_dx12.addon64", "wwmi_dx12.ini.seed", "wwmi_dx12"]
+
+# 随包固定缓存和部署位置，兼容原有任务目录及收据。
+[storage]
+root = "3DMigoto"
+mounted = "dx12"
+packages = "packages"
+payload = "files"
+deployment_receipt = "deployment.json"
+package_receipt = "receipt.json"
+direct_bridge = "ssmt4-bridge.exe"
+
+# 原生组件标识和按顺序校验的缓存文件。
+[native]
+id = "overtone"
+files = ["overtone-dxgi.dll", "overtone-d3d12.dll", "overtone-start.dll"]
+
+# 着色器编译器的库名和归档成员位置。
+[compiler]
+id = "overtone-dxc"
+library = "dxcompiler.dll"
+member = "bin\\x64\\dxcompiler.dll"
+
+# 安装器来源及应提取的动态库。
+[installer]
+id = "reshade-addon"
+library = "ReShade64.dll"
+
+# 模组库清单、封面候选和恢复目录。
+[library]
+manifest = "overtone.mod.toml"
+profile = "overtone.profile.toml"
+backup = ".ssmt4-overtone.profile.bak"
+removed = "Removed"
+empty = "version = 2\nserial = 0\n\n[drawn]\nselected = []\n"
+covers = [
+  "cover.png",
+  "cover.webp",
+  "cover.jpg",
+  "cover.jpeg",
+  "preview.png",
+  "preview.webp",
+  "preview.jpg",
+  "preview.jpeg",
+]
+recovery = [".overtone", "backups"]
+
+# 会话配置、日志、缓存和禁用目录。
+[session]
+config = "wwmi_dx12.ini"
+log = "wwmi_dx12_addon.log"
+cache = "wwmi-dx12"
+disabled = ["wwmi-dx12", "wwmi_dx12"]
+
+
+# 受签名保护的直启导入器布局和桥接发布内容。
+[importer]
+folder = "Importer"
+library_folder = "XXMI"
+config = "d3dx.ini"
+core = "Core"
+mods = "Mods"
+shaders = "ShaderFixes"
+excluded = [".Mods", "Core/auto_update.xcmd"]
+libraries = ["d3d11.dll", "d3dcompiler_47.dll", "3dmloader.dll"]
+compiler = "d3dcompiler_47.dll"
+compiler_override = "d3dcompiler_47"

@@ -1,0 +1,21 @@
+version = "1.0.0"
+abi = 1
+distribution = "distribution/trust.toml"
+# 运行模块的逻辑名称与相对文件路径，目录从 Runtime 起算。
+[modules]
+gameProfileDefaults = "games/profile/defaults.toml"
+gameRuntimeDefaults = "games/runtime/defaults.toml"
+gameEnvironments = "games/runtime/environments.toml"
+gameRuntimeForm = "games/runtime/form.toml"
+componentLibraries = "components/library.toml"
+environment = "games/runtime/environment.toml"
+nativeLogRules = "games/runtime/logs.toml"
+loaders = "mods/loaders/registry.toml"
+loaderDefaults = "mods/loaders/defaults.toml"
+loaderPolicy = "mods/loaders/policy.toml"
+modWorkspaces = "mods/library/workspaces.toml"
+modPreferences = "mods/library/preferences.toml"
+artifactPolicy = "mods/packages/artifacts.toml"
+toolSettings = "mods/tools/settings.toml"
+hostGraphicsDiagnostics = "system/graphics.toml"
+websiteCatalog = "websites/catalog.toml"

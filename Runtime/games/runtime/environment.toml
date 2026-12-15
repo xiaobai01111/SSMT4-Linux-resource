@@ -1,0 +1,275 @@
+version = 1
+nativeFields = ["mode", "steamAppId"]
+
+# 启动参数中可引用的宿主目录。
+[arguments]
+GAME_DIR = "game"
+PREFIX = "prefix"
+PROTON_DIR = "runtime"
+
+# 图形安装向导的宿主程序、兼容组件和受控环境。
+[installer]
+launcher = "umu-run"
+component = "proton"
+prefix = "WINEPREFIX"
+tool = "PROTONPATH"
+unset = ["STEAM_COMPAT_DATA_PATH", "STEAM_COMPAT_INSTALL_PATH", "EXE", "STORE"]
+values = { PROTON_VERB = "waitforexitandrun", GAMEID = "umu-default" }
+
+# 运行包装器与屏幕参数。包装顺序和实际命令来自资源声明。
+[wrappers]
+tools = [
+  { enabled = "/proton/gameMode", name = "gamemoderun" },
+  { enabled = "/proton/mangoHud", name = "mangohud" },
+]
+displayOverrides = ["DISPLAY", "WAYLAND_DISPLAY"]
+screen = { name = "gamescope", size = "/proton/gamescopeResolution", refresh = "/proton/gamescopeRefresh", fullscreen = "/proton/gamescopeFullscreen", widthArg = "-w", heightArg = "-h", refreshArg = "-r", fullscreenArg = "-f", separator = "--" }
+
+# 宿主管理的运行环境变量及其来源。
+[authority]
+prefix = "WINEPREFIX"
+tool = "PROTONPATH"
+verb = "PROTON_VERB"
+argument = "waitforexitandrun"
+keys = ["GAMEID", "STORE", "EXE"]
+namespaces = ["STEAM_COMPAT_", "UMU_"]
+snapshot = [
+  "WINEPREFIX",
+  "PROTONPATH",
+  "PROTON_VERB",
+  "GAMEID",
+  "SteamAppId",
+  "SteamGameId",
+  "PROTON_LOG",
+  "PROTON_LOG_DIR",
+  "WINEDEBUG",
+  "WINEDLLOVERRIDES",
+  "PROTON_USE_WINED3D",
+  "DXVK_LOG_LEVEL",
+  "DXVK_LOG_PATH",
+  "DXVK_NVAPI_LOG_LEVEL",
+  "VKD3D_DEBUG",
+  "VKD3D_LOG_FILE",
+  "VKD3D_CONFIG",
+  "VKD3D_FEATURE_LEVEL",
+  "VKD3D_SHADER_CACHE_PATH",
+]
+
+# 桥接器与兼容层共用的变量名。
+[bridge]
+overrides = "WINEDLLOVERRIDES"
+legacy = "PROTON_USE_WINED3D"
+addon = "RESHADE_BASE_PATH_OVERRIDE"
+library = "OVERTONE_HOME"
+install = "STEAM_COMPAT_INSTALL_PATH"
+read = "PRESSURE_VESSEL_FILESYSTEMS_RO"
+write = "PRESSURE_VESSEL_FILESYSTEMS_RW"
+
+# 运行日志的调试通道和分类。
+[diagnostics]
+debug = "WINEDEBUG"
+category = "runtime.wine"
+channels = [
+  ["dll", "loaddll"],
+  ["seh", "seh"],
+  ["thread", "thread"],
+  ["process", "process"],
+  ["registry", "reg"],
+  ["sync", "sync"],
+  ["memory", "heap"],
+  ["audio", "mmdevapi"],
+  ["input", "dinput"],
+  ["network", "winsock"],
+  ["mono", "mscoree"],
+  ["gecko", "mshtml"],
+]
+rules = [
+  { key = "DXVK_LOG_LEVEL", component = "dxvk", channel = "graphics.dxvk", levels = ["none", "error", "warn", "info", "debug"] },
+  { key = "DXVK_LOG_PATH", component = "dxvk", fallback = "none" },
+  { key = "DXVK_NVAPI_LOG_LEVEL", component = "dxvk", requires = ["PROTON_ENABLE_NVAPI", "1"], channel = "graphics.dxvk.nvapi", levels = ["none", "none", "none", "none", "info"], fallback = "none" },
+  { key = "VKD3D_DEBUG", component = "vkd3d", replace = ["defaultVkd3dDebug", "none"], channel = "graphics.vkd3d", levels = ["none", "err", "warn", "info", "fixme"] },
+  { key = "VK_LOADER_DEBUG", library = "libvulkan.so.1", channel = "graphics.vulkan.loader", levels = ["", "error", "error,warn", "", "error,warn,info"] },
+  { key = "GST_DEBUG", library = "libgstreamer-1.0.so.0", channel = "runtime.gstreamer", levels = ["0", "1", "2", "", "5"] },
+  { key = "GST_DEBUG_NO_COLOR", library = "libgstreamer-1.0.so.0", channel = "runtime.gstreamer", levels = ["1", "1", "1", "", "1"] },
+]
+
+# 诊断日志重定向使用的开关和目录变量。
+[diagnostics.redirect]
+switch = "PROTON_LOG"
+directory = "PROTON_LOG_DIR"
+identity = "GAMEID"
+prefix = "umu-"
+fallback = "default"
+filePrefix = "steam-"
+files = [
+  ["VKD3D_LOG_FILE", "vkd3d.log", "vkd3d", "graphics.vkd3d"],
+  ["GST_DEBUG_FILE", "gstreamer.log", "gstreamer", "runtime.gstreamer"],
+]
+
+# 识别相互冲突的图形启动参数。
+[graphics]
+conflicts = "(?:(?:force|use)-)?d3d(?:11|12)(?:-(?:no-)?singlethreaded)?|dx(?:11|12)|(?:force-)?(?:vulkan|glcore[0-9]*|opengl(?:core)?|metal)|sm6"
+
+# 兼容组件的安装根目录及库布局。
+[graphics.layout]
+roots = ["files", "dist"]
+shared = "lib"
+base = "wine"
+x64 = { lib = "lib64", aliases = ["x86_64-windows", "x64", "x86_64", "amd64", "win64"] }
+x86 = { lib = "lib", aliases = ["i386-windows", "x32", "x86", "i386", "win32"] }
+
+# DXVK 的架构、库文件和启用条件。
+[[graphics.components]]
+id = "dxvk"
+placeholder = "DXVK_DIR"
+label = "DXVK"
+prefer = "installDxvk"
+libraries = { folder = "dxvk", required = ["dxgi.dll", "d3d11.dll"], optional = ["d3d8.dll", "d3d9.dll", "d3d10.dll", "d3d10_1.dll", "d3d10core.dll"] }
+file = ["configFile", "dxvkConfig"]
+when = [
+  { path = "/runtimeProtocol", is = "windows" },
+  { path = "/dxvk/version", is = "disabled", not = true },
+]
+
+# VKD3D 的架构、库文件和启用条件。
+[[graphics.components]]
+id = "vkd3d"
+placeholder = "VKD3D_DIR"
+label = "VKD3D"
+prefer = "installVkd3d"
+libraries = { folder = "vkd3d-proton", required = ["d3d12.dll", "d3d12core.dll"], optional = [], restore = { "d3d12core.dll" = "d3d12.dll" } }
+when = [
+  { path = "/runtimeProtocol", is = "windows" },
+  { path = "/dxvk/version", is = "disabled", not = true },
+  { path = "/proton/disableD3d12", is = true, not = true },
+]
+
+# DX11 渲染所需的档案覆盖项。
+[[graphics.renderers]]
+graphicsApi = "dx11"
+loaderRequired = ["dxvk"]
+overrides = [
+  { path = "/proton/disableD3d12", value = true },
+  { path = "/vkd3d/forceDx12", value = false },
+]
+
+# DX12 渲染所需的组件和启用条件。
+[[graphics.renderers]]
+graphicsApi = "dx12"
+loaderRequired = ["dxvk", "vkd3d"]
+component = "vkd3d"
+requirements = { direct = "DX12 直启需要启用 DXVK 和 VKD3D。", loader = "DX12 3DMigoto 需要启用 DXVK、VKD3D 和 D3D12。" }
+force = { path = "/vkd3d/forceDx12", argument = "-dx12" }
+overrides = [
+  { path = "/proton/disableD3d12", value = false },
+  { path = "/vkd3d/forceDx12", value = false },
+]
+
+# Steam Deck 运行标识。各变量组可用 games 和 loaders 列表限定游戏与已启用的加载器 ID，省略时不限制，多个条件须同时满足。
+[[groups]]
+target = "steamDeck"
+rules = [
+  { keys = ["STEAMDECK", "SteamOS"], value = { type = "text", text = "1" } },
+]
+
+# 向运行环境传递 Steam 游戏标识。
+[[groups]]
+rules = [
+  { keys = ["SteamAppId", "SteamGameId"], value = { type = "id", label = "Steam App ID", path = "/steamAppId" } },
+]
+
+# Proton 兼容模式、同步和日志变量。
+[[groups]]
+when = [
+  { path = "/runtimeProtocol", is = "windows" },
+]
+rules = [
+  { keys = ["LANG", "LC_ALL", "HOST_LC_ALL"], value = { type = "map", path = "/proton/language", values = { zh-CN = "zh_CN.UTF-8", zh-TW = "zh_TW.UTF-8", en = "en_US.UTF-8", ja = "ja_JP.UTF-8" } } },
+  { keys = ["PROTON_LOG"], value = { type = "flag", any = [{ path = "/proton/log", is = true }] } },
+  { keys = ["PROTON_NO_ESYNC"], value = { type = "flag", any = [{ path = "/proton/esync", is = false }] } },
+  { keys = ["PROTON_NO_FSYNC"], value = { type = "flag", any = [{ path = "/proton/fsync", is = false }] } },
+  { keys = ["WINEDEBUG"], value = { type = "field", path = "/proton/wineDebug" } },
+  { bridgeKey = "overrides", value = { type = "field", path = "/proton/dllOverrides" } },
+  { bridgeKey = "legacy", value = { type = "flag", any = [{ path = "/dxvk/version", is = "disabled" }] } },
+  { keys = ["PROTON_LOG_DIR"], ifAbsent = true, value = { type = "file", name = "prefix" } },
+  { keys = ["GAMEID"], value = { type = "id", path = "/steamAppId", label = "Steam App ID", prefix = "umu-", fallback = "default" } },
+]
+
+# 停用 Steam 叠加层并清理预加载项。
+[[groups]]
+when = [
+  { path = "/runtimeProtocol", is = "windows" },
+  { path = "/proton/disableSteamOverlay", is = true },
+]
+rules = [
+  { keys = ["SteamNoOverlayUIDrawing"], value = { type = "text", text = "1" } },
+  { keys = ["LD_PRELOAD"], value = { type = "removePath", leaf = "gameoverlayrenderer.so" } },
+  { bridgeKey = "overrides", append = ";", value = { type = "text", text = "gameoverlayrenderer,gameoverlayrenderer64=" } },
+]
+
+# 停用 D3D12 对应的扩展和动态库。
+[[groups]]
+when = [
+  { path = "/runtimeProtocol", is = "windows" },
+  { path = "/proton/disableD3d12", is = true },
+]
+rules = [
+  { keys = ["VKD3D_DISABLE_EXTENSIONS"], append = ",", value = { type = "text", text = "VK_EXT_robustness2,VK_KHR_robustness2" } },
+  { bridgeKey = "overrides", append = ";", value = { type = "text", text = "d3d12,d3d12core=" } },
+]
+
+# 停用 GStreamer 媒体支持。
+[[groups]]
+when = [
+  { path = "/runtimeProtocol", is = "windows" },
+  { path = "/proton/gstreamer", is = false },
+]
+rules = [
+  { bridgeKey = "overrides", append = ";", value = { type = "text", text = "winegstreamer=" } },
+]
+
+# DXVK 配置文件及图形选项。
+[[groups]]
+component = "dxvk"
+rules = [
+  { keys = ["DXVK_CONFIG_FILE"], value = { type = "file", name = "dxvkConfig", optional = true } },
+  { keys = ["DXVK_HUD"], value = { type = "field", path = "/dxvk/hud" } },
+  { keys = ["DXVK_FILTER_DEVICE_NAME"], value = { type = "field", path = "/dxvk/gpuFilter" } },
+  { keys = ["DXVK_FILTER_DEVICE_NAME", "DXVK_FILTER_DEVICE_UUID"], when = [{ path = "/dxvk/disableGpuFilter", is = true }], value = { type = "text", text = "" } },
+  { keys = ["DXVK_CONFIG"], append = ";", value = { type = "rounded", path = "/dxvk/maxFps", pattern = "dxvk.maxFrameRate={};dxgi.maxFrameRate={};d3d9.maxFrameRate={}" } },
+  { keys = ["DXVK_CONFIG"], append = ";", value = { type = "map", path = "/dxvk/vsync", values = { on = "dxgi.syncInterval=1;d3d9.presentInterval=1", off = "dxgi.syncInterval=0;d3d9.presentInterval=0" } } },
+  { keys = ["DXVK_CONFIG"], append = ";", when = [{ path = "/dxvk/dlss", is = true }], value = { type = "text", text = "dxvk.enableNvCudaInterop=True" } },
+  { keys = ["DXVK_CONFIG"], append = ";", when = [{ path = "/dxvk/gplAsyncCache", is = true }], value = { type = "text", text = "dxvk.gplAsyncCache=True" } },
+  { keys = ["DXVK_CONFIG"], append = ";", when = [{ path = "/dxvk/disableGpuFilter", is = true }], value = { type = "text", text = "dxvk.deviceFilter=\"\"" } },
+  { keys = ["PROTON_ENABLE_NVAPI"], value = { type = "flag", any = [{ path = "/dxvk/nvapi", is = true }, { path = "/dxvk/dlss", is = true }] } },
+  { keys = ["PROTON_DISABLE_NVAPI"], value = { type = "flag", invert = true, any = [{ path = "/dxvk/nvapi", is = true }, { path = "/dxvk/dlss", is = true }] } },
+  { keys = ["DXVK_ASYNC"], value = { type = "flag", any = [{ path = "/dxvk/async", is = true }] } },
+  { keys = ["DXVK_HDR"], value = { type = "flag", any = [{ path = "/dxvk/hdr", is = true }] } },
+  { keys = ["DXVK_SHADER_CACHE"], value = { type = "flag", any = [{ path = "/dxvk/shaderCache", is = true }] } },
+  { keys = ["DXVK_STATE_CACHE"], value = { type = "flag", any = [{ path = "/dxvk/stateCache", is = true }] } },
+]
+
+# VKD3D 图形特性和调试参数。
+[[groups]]
+component = "vkd3d"
+rules = [
+  { keys = ["VKD3D_CONFIG"], value = { type = "tokens", path = "/vkd3d/config", mode = "/vkd3d/dxr", remove = ["dxr", "dxr11", "nodxr"], values = { on = "dxr", off = "nodxr" } } },
+  { keys = ["VKD3D_DEBUG"], when = [{ path = "/vkd3d/debug", is = "off" }], ifAbsent = true, marker = "defaultVkd3dDebug", value = { type = "text", text = "none" } },
+  { keys = ["VKD3D_DEBUG"], value = { type = "map", path = "/vkd3d/debug", values = { warn = "warn", err = "err", fixme = "fixme", trace = "trace" } } },
+  { keys = ["VKD3D_FEATURE_LEVEL"], value = { type = "map", path = "/vkd3d/featureLevel", values = { 12_0 = "12_0", 12_1 = "12_1", 12_2 = "12_2" } } },
+  { keys = ["VKD3D_SHADER_CACHE_PATH"], when = [{ path = "/vkd3d/shaderCache", is = false }], value = { type = "text", text = "0" } },
+]
+
+# 停用容器时使用宿主库。
+[[groups]]
+when = [
+  { path = "/runtimeProtocol", is = "windows" },
+  { path = "/proton/pressureVessel", is = false },
+]
+rules = [
+  { keys = ["STEAM_COMPAT_DATA_PATH"], value = { type = "file", name = "prefix" } },
+  { keys = ["STEAM_COMPAT_CLIENT_INSTALL_PATH"], value = { type = "text", text = "" } },
+  { keys = ["STEAM_COMPAT_INSTALL_PATH"], value = { type = "file", name = "cwd" } },
+  { keys = ["UMU_ID"], value = { type = "id", label = "Steam App ID", path = "/steamAppId", prefix = "umu-", fallback = "default" } },
+  { keys = ["SteamAppId", "SteamGameId"], value = { type = "id", label = "Steam App ID", path = "/steamAppId", fallback = "default" } },
+]

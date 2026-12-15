@@ -1,0 +1,91 @@
+legacyProxy = "projectbunny"
+legacyImporter = "dx11"
+
+# 只展示适配状态的项目，不授予部署或启动能力。
+[statuses]
+wwmi-dx12-rt = { field = "dx12Status", label = "WWMI-DX12-RT · DX12", hint = "migoto.mode.wwmiDx12Registered", shownFor = ["importer", "proxy", "adapter"], legacy = true }
+efmi-vulkan = { field = "vulkan", label = "EFMI-Vulkan", hint = "migoto.mode.efmiUnavailable" }
+
+# 客户端路径层级、引擎配置和旧版图形参数。
+[layout]
+clientDepth = 2
+engineConfig = "Saved/Config/WindowsNoEditor/Engine.ini"
+legacyArgument = "-dx12"
+
+# 各协议不可用时的提示文案。
+[unavailable]
+adapter = "migoto.mode.zzmidx12Unavailable"
+proxy = "migoto.mode.dx12Unavailable"
+addon = "migoto.mode.wwmiDx12Unavailable"
+native = "migoto.overtone.unavailable"
+
+# 模式选择器展示后端能够验证的说明，受管宿主的来源已登记时使用相应提示。
+[modeHints]
+addon = { hint = "migoto.mode.wwmiDx12Hint", managedHint = "migoto.mode.wwmiDx12ManagedHint", role = "reshade" }
+native = { hint = "migoto.overtone.hint" }
+
+# Bridge TOML v4 已验证的执行契约。选择加载器时先核对该表，再解析游戏和部署。
+[bridge]
+importer = { strategy = "direct", wireBackend = "dx11", graphicsApi = "dx11", required = ["dxvk"] }
+proxy = { strategy = "mounted", wireBackend = "dx12", graphicsApi = "dx12", required = ["dxvk", "vkd3d"] }
+adapter = { strategy = "mounted", wireBackend = "dx12", graphicsApi = "dx12", required = ["dxvk", "vkd3d"] }
+addon = { strategy = "mounted", wireBackend = "dx12", graphicsApi = "dx12", required = ["dxvk", "vkd3d"] }
+native = { strategy = "mounted", wireBackend = "dx12", graphicsApi = "dx12", required = ["dxvk", "vkd3d"] }
+
+# 依赖角色的展示名称和可选择版本的运行库来源。
+[roles.library]
+label = "migoto.download.libraries"
+choice = "library"
+option = "libraryDirectory"
+
+# 可选择版本的核心资源入口。
+[roles.importer]
+label = "migoto.download.package"
+labelFrom = "importer"
+choice = "importer"
+option = "packageDirectory"
+
+# 可使用本地单文件的代理库及其验证详情。
+[roles.projectbunny]
+label = "migoto.mode.dx12Library"
+labelFrom = "source"
+manual = "file"
+option = "dx12Library"
+detail = "migoto.mode.dx12LibraryHint"
+pinned = true
+verification = { field = ["dx12"], label = "migoto.mode.dx12Release", digest = "migoto.mode.dx12LibraryDigest", managedHint = "migoto.mode.managedLibraryHint" }
+
+# 适配包的固定版本和配置摘要。
+[roles.adapter]
+label = "migoto.download.package"
+labelFrom = "loader"
+releaseHint = "migoto.download.pinnedAdapter"
+verification = { field = ["dx12", "adapter"], label = "migoto.mode.zzmidx12Release", digest = "migoto.mode.zzmidx12ConfigDigest", hint = "migoto.mode.zzmidx12PackageHint" }
+
+# 受保护插件包的下载、版本及关联宿主。
+[roles.original]
+label = "migoto.download.wwmiDx12Original"
+card = true
+companion = "reshade"
+supplementHint = "migoto.download.supplementReShadeHint"
+verification = { field = ["wwmiDx12"], label = "migoto.mode.wwmiDx12Release", hint = "migoto.mode.wwmiDx12PackageHint", companionHint = "migoto.mode.wwmiDx12ManagedPackageHint" }
+
+# 插件宿主的受管下载和手动安装入口。
+[roles.reshade]
+label = "migoto.download.reshadeAddon"
+card = true
+activity = true
+manual = "external"
+manualStatus = "migoto.deployment.manualReShade"
+
+# 原生运行库和可选编译器。
+[roles.overtone]
+labelFrom = "loader"
+card = true
+activity = true
+companion = "compiler"
+
+# 原生库附属编译器的展示名称。
+[roles.compiler]
+literal = "DirectX Shader Compiler (x64)"
+card = true

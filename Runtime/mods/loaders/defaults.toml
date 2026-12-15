@@ -1,0 +1,15 @@
+executable = ""
+packageDirectory = ""
+libraryDirectory = ""
+arguments = ""
+method = "direct"
+priority = "normal"
+delay = 500
+timeout = 60
+injection = "direct"
+forceRendering = false
+silentWarnings = true
+hunting = false
+exportShaders = false
+callLogging = false
+debugLogging = false

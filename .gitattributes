@@ -5,3 +5,5 @@ Game/*/manifests/*/*/*.json text eol=lf
 Game/*/manifests/index.json text eol=lf
 
 docs/
+# 签名覆盖清单原始字节。
+3DMigoto/sources.toml text eol=lf

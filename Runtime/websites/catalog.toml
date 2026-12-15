@@ -1,0 +1,49 @@
+# 项目源码、安装包和资源仓导航。
+[[groups]]
+title = "websites.catalog.projects"
+
+# 项目源码及用户指南。
+[[groups.sites]]
+name = "SSMT4-Linux"
+detail = "websites.catalog.sourceDetail"
+url = "https://github.com/xiaobai01111/SSMT4-Linux"
+icon = "home"
+
+# 启动器下载和发布记录。
+[[groups.sites]]
+name_key = "websites.catalog.releases"
+detail = "websites.catalog.releasesDetail"
+url = "https://github.com/xiaobai01111/SSMT4-Linux/releases"
+icon = "download"
+
+# 游戏与运行声明的资源仓。
+[[groups.sites]]
+name_key = "websites.catalog.resourceRepo"
+detail = "websites.catalog.resourceRepoDetail"
+url = "https://github.com/xiaobai01111/SSMT4-Linux-resource"
+icon = "folder"
+
+# Linux 游戏兼容性和兼容工具导航。
+[[groups]]
+title = "websites.catalog.linuxGaming"
+
+# 查阅玩家提交的兼容性报告。
+[[groups.sites]]
+name = "ProtonDB"
+detail = "websites.catalog.protonDbDetail"
+url = "https://www.protondb.com/"
+icon = "monitor"
+
+# 查阅兼容工具版本和变更记录。
+[[groups.sites]]
+name = "GE-Proton"
+detail = "websites.catalog.geProtonDetail"
+url = "https://github.com/GloriousEggroll/proton-ge-custom"
+icon = "layers"
+
+# 查阅图形兼容组件的文档。
+[[groups.sites]]
+name = "DXVK"
+detail = "websites.catalog.dxvkDetail"
+url = "https://github.com/doitsujin/dxvk"
+icon = "grid"

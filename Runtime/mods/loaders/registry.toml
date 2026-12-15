@@ -1,0 +1,183 @@
+# XXMI 导入器的 DX11 部署与运行要求。
+[dx11]
+dependencies = [{ role = "library", kind = "loader-library" }, { role = "importer", kind = "core" }]
+protocol = "importer"
+workspace = "dx11"
+graphicsApi = "dx11"
+required = ["dxvk"]
+library = "common"
+libraryRoot = ""
+manager = "xxmi"
+navigation = "settings.navigation.xxmi"
+sequence = 1
+order = 10
+label = "DX11"
+prefix = "XXMI"
+source = "xxmi-libs"
+tool = ""
+config = ""
+version = "deployment.importer"
+slots = []
+bodyCwd = false
+directOnly = false
+argumentField = "dx11"
+pinField = "dx11"
+
+# ProjectBunny 代理的 DX12 部署与运行要求。
+[dx12]
+dependencies = [{ role = "projectbunny", kind = "proxy-package" }]
+protocol = "proxy"
+workspace = "dx12"
+graphicsApi = "dx12"
+required = ["dxvk", "vkd3d"]
+library = "common"
+libraryRoot = ""
+manager = "projectbunny"
+navigation = "settings.navigation.projectBunny"
+sequence = 2
+order = 40
+label = "ProjectBunny · DX12"
+prefix = ""
+source = "projectbunny"
+tool = "ProjectBunny"
+config = "d3dx.ini"
+version = "dx12.version"
+slots = ["d3d12.dll", "d3dx.ini", "mods", "shaderfixes"]
+bodyCwd = false
+directOnly = false
+argumentField = "dx12"
+pinField = "dx12"
+
+# 代理挂载的运行库优先级和旧兼容层开关。
+[dx12.mount]
+overrides = [{ names = ["d3d12", "d3d12core", "dxgi"], mode = "native" }]
+legacy = "0"
+
+# 代理会话的目标库名和资源目录。
+[dx12.mount.proxy]
+library = "d3d12.dll"
+mods = "Mods"
+shaders = "ShaderFixes"
+
+# ZZMIDX12 适配器的部署与运行要求。
+[zzmidx12]
+dependencies = [{ role = "projectbunny", kind = "proxy-package" }, { role = "adapter", kind = "configuration" }]
+protocol = "adapter"
+workspace = "dx12"
+graphicsApi = "dx12"
+required = ["dxvk", "vkd3d"]
+library = "common"
+libraryRoot = ""
+manager = "projectbunny"
+navigation = "settings.navigation.projectBunny"
+sequence = 3
+order = 41
+label = "ZZMIDX12 · DX12"
+prefix = ""
+source = "zzmidx12"
+tool = "ZZMIDX12"
+config = "d3dx.ini"
+version = "dx12.adapter.version"
+slots = ["d3d12.dll", "d3dx.ini", "mods", "shaderfixes"]
+bodyCwd = true
+directOnly = true
+argumentField = "dx12"
+pinField = "dx12"
+
+# 适配器挂载的运行库优先级和旧兼容层开关。
+[zzmidx12.mount]
+overrides = [{ names = ["d3d12", "d3d12core", "dxgi"], mode = "native" }]
+legacy = "0"
+
+# 适配器会话的目标库名和资源目录。
+[zzmidx12.mount.proxy]
+library = "d3d12.dll"
+mods = "Mods"
+shaders = "ShaderFixes"
+
+
+# WWMI 附加组件的 DX12 部署与运行要求。
+[wwmi-dx12]
+dependencies = [{ role = "original", kind = "addon-package" }, { role = "reshade", kind = "addon-host" }, { role = "importer", kind = "core" }]
+protocol = "addon"
+workspace = "dx12"
+graphicsApi = "dx12"
+required = ["dxvk", "vkd3d"]
+library = "common"
+libraryRoot = ""
+manager = "reshade"
+navigation = "settings.navigation.reshade"
+sequence = 4
+order = 30
+label = "WWMI-DX12 · DX12"
+prefix = "ReShade"
+source = "wwmi-dx12"
+tool = "ReShade"
+config = "ReShade.ini"
+version = "wwmiDx12.version"
+slots = ["wwmi_dx12", "wwmi_dx12.ini", "wwmi_dx12.addon64", "wwmi_dx12_addon.log"]
+bodyCwd = false
+directOnly = true
+argumentField = "wwmiSession"
+pinField = "wwmiDx12"
+
+# 托管插件宿主所需的库优先级。
+[wwmi-dx12.mount]
+overrides = [{ names = ["dxgi"], mode = "native" }]
+
+# 插件宿主、隔离的会话目录和核心资源布局。
+[wwmi-dx12.mount.addon]
+hostLibrary = "dxgi.dll"
+hostConfig = "ReShade.ini"
+hostLog = "ReShade.log"
+minimumVersion = [6, 8]
+engineState = "Engine.ini"
+workspace = "WWMI"
+workspaceKey = "wwmi_dir"
+state = "reshade"
+cache = "cache"
+coreConfig = "d3dx.ini"
+core = "Core"
+coreMember = "WWMI"
+mods = "Mods"
+shaders = "ShaderFixes"
+
+# Overtone 原生加载器的部署与运行要求。
+[overtone]
+dependencies = [{ role = "overtone", kind = "native-libraries" }, { role = "compiler", kind = "compiler" }]
+protocol = "native"
+workspace = "dx12"
+graphicsApi = "dx12"
+required = ["dxvk", "vkd3d"]
+library = "native"
+libraryRoot = "Mod/DX12/Overtone/Library"
+manager = "overtone"
+navigation = "settings.navigation.overtone"
+sequence = 5
+order = 20
+label = "Overtone · DX12"
+prefix = ""
+source = "overtone"
+tool = "Overtone"
+config = "settings.ini"
+version = "overtone.version"
+slots = ["dxgi.dll", "d3d12.dll", "version.dll", "overtone-chain", "dxcompiler.dll"]
+bodyCwd = false
+directOnly = true
+argumentField = "overtone"
+pinField = "overtone"
+
+
+# 原生库挂载时的库优先级和回退选项。
+[overtone.mount]
+overrides = [
+  { names = ["d3d12", "d3d12core", "dxgi"], mode = "native" },
+  { names = ["version"], mode = "nativeThenBuiltin" },
+]
+legacy = "0"
+
+# 已核验的原生运行库槽位和独立会话配置。
+[overtone.mount.native]
+libraries = ["dxgi.dll", "d3d12.dll", "version.dll"]
+state = "overtone"
+configuration = "Roaming/Overtone/settings.ini"

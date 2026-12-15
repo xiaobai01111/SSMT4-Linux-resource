@@ -1,0 +1,157 @@
+version = 1
+build = '(?i)^(?:[0-9]{9,12} +)?(?:(?:GE|UMU|ULWGL|Wine)-Proton|dwproton|Proton(?:-CachyOS)?)[ -]*(?:experimental|hotfix|v?[0-9]{1,6}(?:[.-][0-9]{1,6}){0,4}(?:[-+]g[a-f0-9]{7,40})?)$'
+
+# Wine 兼容层结构化标头的通用目标、扩展函数前缀与排除频道。
+[windows]
+module = "runtime.wine"
+function = '(?i)^((?:vkd3d_|d3d12_)[a-z0-9_]+):'
+excluded = '^vkd3d'
+
+# Wine 自报频道与图形 API 公布到日志的模块目标。
+[windows.channels]
+loaddll = "runtime.wine.dll"
+module = "runtime.wine.dll"
+seh = "runtime.wine.seh"
+unwind = "runtime.wine.seh"
+thread = "runtime.wine.thread"
+process = "runtime.wine.process"
+reg = "runtime.wine.registry"
+sync = "runtime.wine.sync"
+heap = "runtime.wine.memory"
+mmdevapi = "runtime.wine.audio"
+dinput = "runtime.wine.input"
+winsock = "runtime.wine.network"
+mscoree = "runtime.wine.mono"
+mshtml = "runtime.wine.gecko"
+server = "runtime.wine.server"
+debugstr = "application.debugstr"
+wined3d = "graphics.wined3d"
+vkd3d-proton = "graphics.vkd3d"
+nvapi = "graphics.dxvk.nvapi"
+nvapi64 = "graphics.dxvk.nvapi"
+nvofapi64 = "graphics.dxvk.nvapi"
+
+# 没有兼容层标头的专用重定向文件如何读取级别。
+[windows.sourceLevels]
+"graphics.vkd3d" = '(?i)^(?:[a-f0-9]+:)?(err|info|trace|fixme|warn):'
+
+# D3D12 与 VKD3D 原生日志的频道标头。
+[[windows.api]]
+module = "graphics.vkd3d"
+pattern = '(?i)^(?:vkd3d-proton|vkd3d_[a-z0-9_]+|d3d12_[a-z0-9_]+)$'
+
+# NVAPI 与光流接口原生日志的频道标头。
+[[windows.api]]
+module = "graphics.dxvk.nvapi"
+pattern = '(?i)^(?:nvapi(?:64)?|nvofapi64)$'
+
+# GStreamer 自报时间、十进制进程号和原生等级。
+[[timed]]
+module = "runtime.gstreamer"
+pattern = '(?i)^[0-9]+:[0-9]{2}:[0-9]{2}\.[0-9]+\s+([0-9]{1,10})\s+0x[0-9a-f]+\s+(ERROR|WARN(?:ING)?|FIXME|INFO|DEBUG|LOG|TRACE|MEMDUMP)\s+[a-z0-9_-]+'
+
+# 普通文本的原生等级与细分跟踪别名。
+[plain]
+level = '(?i)^(?:\[Vulkan Loader\]\s*|Validation\s+)?(?:[a-f0-9.]+:)*(fatal|critical|err(?:or)?|warn(?:ing)?|fixme|debug|trace|info)[:|\s]'
+traceAliases = ["LOG", "MEMDUMP"]
+
+# 聚合采集通道中无法归属的正文显示为普通应用输出。
+[plain.fallback]
+"runtime.proton" = "application.native"
+
+# Proton 自报标头中需要独立解读的等级。
+[plain.levelOverrides]
+"runtime.proton" = '(?i)^Proton:\s*(Error|Warning):'
+
+# Proton 自报行的普通模块。
+[[plain.targets]]
+module = "runtime.proton"
+pattern = '(?i)^Proton:'
+
+# 容器启动器与包装器的可识别标头。
+[[plain.targets]]
+module = "runtime.container"
+pattern = '(?i)^(?:umu-launcher|umu-run|pressure-vessel)(?:\[|:|\s)'
+
+# NVAPI 标头在宽泛的 DXVK 判定之前匹配。
+[[plain.targets]]
+module = "graphics.dxvk.nvapi"
+pattern = '(?i)^(?:[a-z0-9_]+:\s*)?DXVK[- ]NVAPI\b'
+
+# DXVK 的通用原生标头。
+[[plain.targets]]
+module = "graphics.dxvk"
+pattern = '(?i)^(?:[a-z0-9_]+:\s*)?DXVK(?:\b|(?:Instance|Device):)'
+
+# 完整的 D3D11 设备特性行同时分类并记录初始化证据。
+[[plain.targets]]
+module = "graphics.dxvk"
+pattern = '(?i)^info:\s+D3D11InternalCreateDevice: Using feature level [0-9]{1,2}_[0-9]$'
+initialization = true
+
+# 带已知阶段和完整哈希的着色器日志。
+[[plain.targets]]
+module = "graphics.dxvk"
+pattern = '(?i)^debug:\s+Compiling shader (?:cs|fs|vs)\.[a-f0-9]{32}$'
+
+# 没有 API 函数标头的 VKD3D 输出。
+[[plain.targets]]
+module = "graphics.vkd3d"
+pattern = '(?i)^(?:(?:[0-9]+\.[0-9]+|[0-9a-f]+):)*(?:err|warn|fixme|info|trace):vkd3d(?:_|:)'
+
+# Vulkan 加载器自报标头。
+[[plain.targets]]
+module = "graphics.vulkan.loader"
+pattern = '^(?:\[Vulkan Loader\]|(?:ERROR|WARNING|INFO|DEBUG)\s*\|\s*(?:DRIVER|LAYER|LOADER))'
+
+# Vulkan 验证层自报标头。
+[[plain.targets]]
+module = "graphics.vulkan.validation"
+pattern = '^(?:Validation (?:Error|Warning)|(?:ERROR|WARNING).*\bVUID-)'
+
+# Gamescope 包装器输出。
+[[plain.targets]]
+module = "graphics.gamescope"
+pattern = '(?i)^\[gamescope\]|^gamescope:'
+
+# MangoHud 覆盖层输出。
+[[plain.targets]]
+module = "graphics.mangohud"
+pattern = '(?i)^\[MANGOHUD\]'
+
+# 独立的 WineDbg 堆栈标题与新栈起始证据。
+[stack]
+module = "runtime.wine.seh"
+title = "Backtrace:"
+frame = '(?i)^(?:=>[0-9]+|\s+[0-9]+)\s+0x[0-9a-f]+\b'
+restart = '^=>0 '
+
+# 组件版本、驱动与设备厂商的完整自报格式。
+[evidence]
+priority = '(?i)VK_ERROR_DEVICE_LOST|wine: Unhandled'
+version = '(?i)^(?:info:\s*)?(DXVK(?:[- ]NVAPI)?|Wine)[: -]+v?([0-9]{1,6}(?:\.[0-9]{1,6}){1,3}(?:[-+](?:[0-9]{1,6}(?:-g[a-f0-9]{7,40})?|g[a-f0-9]{7,40}|(?:rc|alpha|beta)[.-]?[0-9]{1,4}))?)$'
+driver = '(?i)^(?:info:\s*)?Driver\s*:\s*((?:NVIDIA|AMD|Intel|RADV|Mesa|anv)(?: v?[0-9]{1,6}(?:\.[0-9]{1,6}){1,3})?)$'
+adapter = '(?i)^info:\s*(NVIDIA|AMD|Intel)\b[a-z0-9_ .()-]{0,100}:$'
+
+# VKD3D 函数消息中可区分的版本、构建号和初始化证据。
+[evidence.api."graphics.vkd3d"]
+component = "VKD3D-Proton"
+version = '(?i)^vkd3d-proton - applicationVersion: ([0-9]{1,6}\.[0-9]{1,6}\.[0-9]{1,6})\.$'
+build = '(?i)^vkd3d-proton - build: ([0-9a-f]{15,16}\+?)\.$'
+initialization = '(?i)^(?:vkd3d_instance_init|d3d12_device_(?:init|caps_init_[a-z0-9_]+))$'
+
+# 设备丢失标记须取得级别、显式返回值或失败上下文证据。
+[evidence.device]
+fault = { pattern = '\bVK_ERROR_DEVICE_LOST\b', module = "graphics.gpu.device", code = "VK_ERROR_DEVICE_LOST" }
+proof = '(?i)(?:failed|returned|result|reason|error)\s*[:=(]?\s*VK_ERROR_DEVICE_LOST\b'
+
+# Wine 自报的未处理异常不能与设备丢失合并。
+[evidence.crash]
+pattern = '(?i)^wine: Unhandled (?:page fault|exception)\b'
+module = "application.crash"
+code = "WINE_UNHANDLED_EXCEPTION"
+
+# UMU 加载依赖失败须来自已归类的错误日志及明确状态码。
+[evidence.loaderFailure]
+module = "runtime.wine.dll"
+pattern = '(?i):module:loader_init Importing dlls for L"[a-z]:\\+windows\\+system32\\+umu\.exe" failed, status c0000135\s*$'

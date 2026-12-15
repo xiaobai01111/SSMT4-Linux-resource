@@ -18,6 +18,7 @@ on:
     paths:
       - 'Game/**'
       - 'Github/**'
+      - 'Runtime/**'
       - '.github/workflows/game-resources.yml'
 
 permissions:

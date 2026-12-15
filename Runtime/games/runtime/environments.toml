@@ -1,0 +1,16 @@
+version = 1
+default = "environment"
+defaultWindowsMode = "proton"
+modules = ["environment"]
+
+# 启动档案标识及其实际执行协议，可复用协议并选择不同的程序和组件。
+[modes.proton]
+protocol = "windows"
+label = "Proton"
+component = "proton"
+launcher = "umu-run"
+
+# 直接启动本机可执行文件，无需兼容组件。
+[modes.native]
+protocol = "native"
+label = "game.runtime.native"

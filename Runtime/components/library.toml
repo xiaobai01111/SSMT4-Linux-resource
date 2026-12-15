@@ -1,0 +1,40 @@
+version = 1
+
+# 组件安装、目录验证和版本管理声明。
+[[libraries]]
+id = "proton"
+storage = "proton"
+navigation = "settings.navigation.proton"
+setup = true
+actions = ["local", "remote", "install", "remove", "import", "forget"]
+label = "Proton"
+directory = "Proton"
+source = "Proton/sources.toml"
+marker = ".ssmt4-proton.toml"
+externalDiscovery = true
+archive = { type = "executable", entry = "proton", required = ["toolmanifest.vdf"], versionFile = "version" }
+legacyChoices = { ge = { label = "ge", family = "ge-proton" }, experimental = { label = "experimental", source = "Steam", suffix = "steamapps/common/Proton - Experimental" }, custom = { label = "自定义目录", directory = true } }
+
+# 组件安装、目录验证和版本管理声明。
+[[libraries]]
+id = "dxvk"
+storage = "dxvk"
+navigation = "settings.navigation.dxvk"
+actions = ["local", "remote", "install", "remove"]
+label = "DXVK"
+directory = "DXVK"
+source = "Dxvk/sources.toml"
+marker = ".ssmt4-dxvk.toml"
+archive = { type = "windowsLibraries", files = ["d3d8.dll", "d3d9.dll", "d3d10core.dll", "d3d11.dll", "dxgi.dll", "ddraw.dll"], architectures = ["x32", "x64", "x86", "arm64x", ".trex", ".trex_arm64"], build = "build", legacyHeaders = [] }
+
+# 组件安装、目录验证和版本管理声明。
+[[libraries]]
+id = "vkd3d"
+storage = "vkd3d"
+navigation = "settings.navigation.vkd3d"
+actions = ["local", "remote", "install", "remove"]
+label = "VKD3D"
+directory = "VKD3D"
+source = "Vkd3d/sources.toml"
+marker = ".ssmt4-vkd3d.toml"
+archive = { type = "windowsLibraries", files = ["d3d12.dll", "d3d12core.dll"], architectures = ["x32", "x64", "x86", "arm64x", ".trex", ".trex_arm64"], legacyHeaders = [["vkd3d.h"], ["include", "vkd3d.h"]] }

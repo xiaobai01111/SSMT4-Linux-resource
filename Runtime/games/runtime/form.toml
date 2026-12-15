@@ -1,0 +1,315 @@
+version = 1
+warnings = [
+  { when = { runtimeProtocol = "windows", "proton.pressureVessel" = false }, title = "game.runtime.protonAdvanced", text = "game.runtime.hostLibrariesWarning" },
+]
+footer = "game.runtime.nextLaunchHint"
+
+# 版本选择控件的数据源及可选项。
+[versions]
+
+# Proton 管理入口和版本来源。
+[versions.proton]
+manager = "game.runtime.protonManager"
+options = [
+  { value = "default", label = "game.runtime.protonAuto" },
+  { value = "ge", label = "game.runtime.geProton", scope = "browser" },
+  { value = "experimental", label = "game.runtime.protonExperimental", scope = "saved" },
+  { value = "custom", label = "game.runtime.customProton" },
+]
+
+# DXVK 管理入口和版本来源。
+[versions.dxvk]
+manager = "game.runtime.dxvkManager"
+options = [
+  { value = "auto", label = "game.runtime.auto" },
+  { value = "bundled", label = "game.runtime.bundled" },
+  { value = "disabled", label = "game.runtime.disabled" },
+]
+
+# VKD3D 管理入口和版本来源。
+[versions.vkd3d]
+manager = "game.runtime.vkd3dManager"
+options = [
+  { value = "auto", label = "game.runtime.auto" },
+  { value = "bundled", label = "game.runtime.bundled" },
+  { value = "disabled", label = "game.runtime.disabled" },
+]
+
+# 运行环境基础设置面板。
+[[panels]]
+
+# 运行模式和 Steam 游戏标识。
+[[panels.sections]]
+title = "game.settings.runtimeTab"
+fields = [
+  { path = "mode", control = "runtimeMode", label = "game.runtime.mode" },
+  { path = "steamAppId", control = "text", label = "game.runtime.steamAppId", numeric = true, placeholder = "game.runtime.unspecified" },
+]
+notes = [
+  { when = { runtimeProtocol = "native" }, text = "game.runtime.nativeHint" },
+]
+
+# 兼容组件的版本和安装选项。
+[[panels.sections]]
+title = "game.runtime.compatibilityVersions"
+when = { runtimeProtocol = "windows" }
+notes = [
+  { when = { "dxvk.version" = "disabled" }, text = "game.runtime.wineD3dHint" },
+]
+
+# Proton 版本选择。
+[[panels.sections.fields]]
+path = "proton.version"
+control = "version"
+runtimeComponent = true
+label = "game.runtime.selectProton"
+wide = { "proton.version" = { not = "custom" } }
+
+# 自定义 Proton 安装位置。
+[[panels.sections.fields]]
+path = "proton.directory"
+control = "directory"
+label = "game.runtime.protonDirectory"
+placeholder = "/path/to/proton-directory"
+when = { "proton.version" = "custom" }
+
+# DXVK 版本与自动安装。
+[[panels.sections.fields]]
+path = "dxvk.version"
+control = "version"
+source = "dxvk"
+label = "game.runtime.dxvkVersion"
+check = { path = "installDxvk", label = "game.runtime.autoDxvk", when = { "dxvk.version" = "auto" } }
+
+# VKD3D 版本与自动安装。
+[[panels.sections.fields]]
+path = "vkd3d.version"
+control = "version"
+source = "vkd3d"
+label = "game.runtime.vkd3dVersion"
+enableWhen = { "dxvk.version" = { not = "disabled" }, "proton.disableD3d12" = false }
+check = { path = "installVkd3d", label = "game.runtime.autoVkd3d", when = { "vkd3d.version" = "auto" } }
+
+# 兼容环境高级设置面板。
+[[panels]]
+group = "compatibility-advanced"
+enableWhen = { runtimeProtocol = "windows" }
+
+# Proton 运行参数。
+[[panels.sections]]
+title = "game.runtime.protonAdvanced"
+notes = [
+  { text = "game.runtime.gstreamerHint" },
+]
+
+# Windows 版本选择。
+[[panels.sections.fields]]
+path = "proton.windows"
+control = "select"
+label = "game.runtime.windowsVersion"
+options = [
+  { value = "7", label = "game.runtime.windowsOption", params = { version = "7" } },
+  { value = "10", label = "game.runtime.windowsOption", params = { version = "10" } },
+  { value = "11", label = "game.runtime.windowsOption", params = { version = "11" } },
+]
+
+# 应用语言选择。
+[[panels.sections.fields]]
+path = "proton.language"
+control = "select"
+label = "game.runtime.language"
+options = [
+  { value = "system", label = "game.runtime.followSystem" },
+  { value = "zh-CN", label = "game.runtime.langChineseSimplified" },
+  { value = "zh-TW", label = "game.runtime.langChineseTraditional" },
+  { value = "en", label = "game.runtime.langEnglish" },
+  { value = "ja", label = "game.runtime.langJapanese" },
+]
+
+# 动态库覆盖规则。
+[[panels.sections.fields]]
+path = "proton.dllOverrides"
+control = "text"
+label = "game.runtime.dllOverrides"
+placeholder = "d3dcompiler_47=n,b"
+
+# Wine 调试通道。
+[[panels.sections.fields]]
+path = "proton.wineDebug"
+control = "text"
+label = "WINEDEBUG"
+placeholder = "+seh,+loaddll"
+
+# 启动前导入的注册表文件。
+[[panels.sections.fields]]
+path = "proton.registryFile"
+control = "file"
+label = "game.runtime.registryFile"
+placeholder = "game.reg"
+wide = true
+
+# Gamescope 输出分辨率。
+[[panels.sections.fields]]
+path = "proton.gamescopeResolution"
+control = "text"
+label = "game.runtime.gamescopeResolution"
+placeholder = "1920x1080"
+
+# Gamescope 刷新率。
+[[panels.sections.fields]]
+path = "proton.gamescopeRefresh"
+control = "number"
+label = "game.runtime.gamescopeRefresh"
+min = 0
+step = "any"
+
+# 同步、叠加层与兼容功能开关。
+[[panels.sections.switches]]
+wide = true
+items = [
+  { path = "proton.log", label = "game.runtime.protonLog" },
+  { path = "proton.esync", label = "game.runtime.esync" },
+  { path = "proton.fsync", label = "game.runtime.fsync" },
+  { path = "proton.gameMode", label = "game.runtime.gameMode" },
+  { path = "proton.pressureVessel", label = "game.runtime.pressureVessel" },
+  { path = "proton.disableD3d12", label = "game.runtime.disableD3d12" },
+  { path = "proton.gstreamer", label = "game.runtime.gstreamer" },
+  { path = "proton.mangoHud", label = "game.runtime.mangoHud" },
+  { path = "proton.disableSteamOverlay", label = "game.runtime.disableSteamOverlay" },
+  { path = "proton.gamescopeFullscreen", label = "game.runtime.gamescopeFullscreen" },
+]
+
+# DXVK 渲染参数。
+[[panels.sections]]
+title = "game.runtime.dxvkAdvanced"
+when = { "dxvk.version" = { not = "disabled" } }
+notes = [
+  { text = "game.runtime.componentSupport" },
+  { text = "game.runtime.gpuFilterHint" },
+]
+
+# 性能叠加层显示选项。
+[[panels.sections.fields]]
+path = "dxvk.hud"
+control = "select"
+label = "DXVK_HUD"
+options = [
+  { value = "", label = "game.runtime.hudDefault" },
+  { value = "version", label = "game.runtime.hudVersion" },
+  { value = "fps", label = "game.runtime.hudFps" },
+  { value = "version,fps", label = "game.runtime.hudVersionFps" },
+  { value = "full", label = "game.runtime.hudFull" },
+]
+
+# 帧率上限。
+[[panels.sections.fields]]
+path = "dxvk.maxFps"
+control = "number"
+label = "game.runtime.maxFps"
+min = 0
+step = 1
+
+# 外部 DXVK 配置文件。
+[[panels.sections.fields]]
+path = "dxvk.configFile"
+control = "file"
+label = "game.runtime.dxvkConfigFile"
+placeholder = "dxvk.conf"
+wide = true
+
+# 垂直同步策略。
+[[panels.sections.fields]]
+path = "dxvk.vsync"
+control = "select"
+label = "game.runtime.vsync"
+options = [
+  { value = "game", label = "game.runtime.followGame" },
+  { value = "on", label = "game.runtime.forceOn" },
+  { value = "off", label = "game.runtime.forceOff" },
+]
+
+# 图形设备过滤条件。
+[[panels.sections.fields]]
+path = "dxvk.gpuFilter"
+control = "text"
+label = "DXVK_FILTER_DEVICE_NAME"
+enableWhen = { "dxvk.disableGpuFilter" = false }
+
+# 着色器编译和缓存开关。
+[[panels.sections.switches]]
+title = "game.runtime.compilationAndCache"
+items = [
+  { path = "dxvk.async", label = "game.runtime.asyncShaders" },
+  { path = "dxvk.gplAsyncCache", label = "game.runtime.gplAsyncCache" },
+  { path = "dxvk.shaderCache", label = "game.runtime.shaderCache" },
+  { path = "dxvk.stateCache", label = "game.runtime.stateCache" },
+]
+
+# 显示和驱动功能开关。
+[[panels.sections.switches]]
+title = "game.runtime.displayAndDriver"
+items = [
+  { path = "dxvk.disableGpuFilter", label = "game.runtime.disableGpuFilter" },
+  { path = "dxvk.nvapi", label = "game.runtime.nvapi" },
+  { path = "dxvk.dlss", label = "game.runtime.dlss" },
+  { path = "dxvk.hdr", label = "game.runtime.hdr" },
+]
+
+# VKD3D 渲染参数。
+[[panels.sections]]
+title = "game.runtime.vkd3dAdvanced"
+when = { "dxvk.version" = { not = "disabled" }, "proton.disableD3d12" = false, "vkd3d.version" = { not = "disabled" } }
+
+# 附加渲染选项。
+[[panels.sections.fields]]
+path = "vkd3d.config"
+control = "text"
+label = "VKD3D_CONFIG"
+
+# 调试输出级别。
+[[panels.sections.fields]]
+path = "vkd3d.debug"
+control = "select"
+label = "game.runtime.debugLevel"
+options = [
+  { value = "off", label = "game.runtime.debugOff" },
+  { value = "warn", label = "game.runtime.debugWarning" },
+  { value = "err", label = "game.runtime.debugError" },
+  { value = "fixme", label = "game.runtime.debugFixme" },
+  { value = "trace", label = "game.runtime.debugTrace" },
+]
+
+# 光线追踪模式。
+[[panels.sections.fields]]
+path = "vkd3d.dxr"
+control = "select"
+label = "DXR"
+options = [
+  { value = "auto", label = "game.runtime.auto" },
+  { value = "on", label = "game.runtime.forceOn" },
+  { value = "off", label = "game.runtime.forceOff" },
+]
+
+# 模拟的图形特性级别。
+[[panels.sections.fields]]
+path = "vkd3d.featureLevel"
+control = "select"
+label = "game.runtime.d3dFeatureLevel"
+options = [
+  { value = "auto", label = "game.runtime.auto" },
+  { value = "12_0", label = "12_0" },
+  { value = "12_1", label = "12_1" },
+  { value = "12_2", label = "12_2" },
+]
+
+# 着色器缓存位置。
+[[panels.sections.fields]]
+path = "vkd3d.shaderCache"
+control = "check"
+label = "game.runtime.shaderCache"
+
+# 强制使用 DX12 的开关。
+[[panels.sections.fields]]
+path = "vkd3d.forceDx12"
+control = "check"
+label = "game.runtime.forceDx12"

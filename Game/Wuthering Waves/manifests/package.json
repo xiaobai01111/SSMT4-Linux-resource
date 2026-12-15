@@ -2,8 +2,8 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "3a04d11239cbf4d1ed772c5515ac17100627ad11e9620a1549eedde5a4d24012",
-      "size": 4819
+      "sha256": "ae120a6ce59751ca34c51e194e40bf0820682c2f3a6f91e05b4da01a8cc7bdb5",
+      "size": 4283
     },
     {
       "path": "background.webp",

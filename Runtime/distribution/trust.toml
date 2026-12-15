@@ -1,0 +1,25 @@
+# 识别已登记清单的验证协议，普通的额外组件清单沿用通用协议。
+[manifest_types]
+"3DMigoto/sources.toml" = "signed-packages"
+"Dxvk/sources.toml" = "component-releases"
+"Mods/sources.toml" = "mod-sources"
+"Proton/sources.toml" = "component-releases"
+"Vkd3d/sources.toml" = "component-releases"
+
+# 签名包清单共用上表的路径，旧版验签参数与已发布清单保持一致。
+[signed_packages]
+public_key = "127980a7c9cda024b26d48d14c113f5300b1cc115417d12e636f74197fe69e67"
+signature_header = "# ssmt4-3dmigoto-ed25519-v1 "
+signature_domain = "SSMT4-Linux/3DMigoto/sources.toml/v1\u0000"
+first_signed_version = "1.0.6"
+native_release_tag_prefix = "runtime-v"
+
+# 随包 Windows 桥接器能够解析的 TOML 格式，以及直启格式必须独立验签的成员。
+[bridge_abi]
+version = 4
+importer_libraries = ["d3d11.dll", "d3dcompiler_47.dll", "3dmloader.dll"]
+
+# 格式名称与执行形状随桥接器发行固定，不采用可更新的运行策略。
+[bridge_abi.backends]
+dx11 = "direct"
+dx12 = "mounted"

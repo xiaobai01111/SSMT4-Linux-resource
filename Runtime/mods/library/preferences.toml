@@ -1,0 +1,18 @@
+# 默认值与保存字段的选项由浏览器、桌面和恢复校验共同读取。
+[defaults]
+defaultFilter = "all"
+localSort = "status"
+showModDetails = true
+autoEnableOnImport = true
+confirmBatchDisable = true
+defaultRemoteSource = "gamebanana"
+defaultRemoteSort = "latest"
+autoEnableRemoteInstall = false
+organizeByCategory = true
+
+# 为持久化枚举声明可保存的现有选项。
+[options]
+defaultFilter = ["all", "enabled", "disabled"]
+localSort = ["status", "name"]
+defaultRemoteSource = ["gamebanana", "github"]
+defaultRemoteSort = ["latest", "downloads", "likes"]

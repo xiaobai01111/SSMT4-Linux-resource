@@ -1,5 +1,6 @@
+# ssmt4-3dmigoto-ed25519-v1 b838adae7e74b8f2dae9f6ede7e71a0a3511375a805334cd0cc4791ebdb303402009605a7bdb38d157e4efedb0192341e1eaaabe82905d6c753f0a3f66351300
 # XXMI 公共运行库和各导入器独立发布；原版 WWMI-DX12 另行登记 ReShade。
-version = "1.0.0"
+version = "1.0.6"
 
 [github_releases]
 releases_url = "https://api.github.com/repos/{repo}/releases"
@@ -18,39 +19,65 @@ x86_64 = ["XXMI-PACKAGE-{tag}.zip"]
 id = "gimi"
 name = "GIMI"
 game_id = "genshin-impact"
+optimize_dx11_ini = true
 provider = "github_releases"
 repo = "SilentNightSound/GIMI-Package"
 [sources.assets]
 x86_64 = ["GIMI-PACKAGE-{tag}.zip"]
+[sources.dx11]
+argument = "-force-d3d11"
 
 [[sources]]
 id = "srmi"
 name = "SRMI"
 game_id = "honkai-star-rail"
+optimize_dx11_ini = true
 provider = "github_releases"
 repo = "SpectrumQT/SRMI-Package"
 # 仓库已更名，正式发行附件仍使用 SRMI-TEST 前缀。
 [sources.assets]
 x86_64 = ["SRMI-TEST-PACKAGE-{tag}.zip"]
+[sources.dx11]
+argument = "-force-d3d11"
 
 [[sources]]
 id = "wwmi"
 name = "WWMI"
 game_id = "wuthering-waves"
+optimize_dx11_ini = true
 provider = "github_releases"
 repo = "SpectrumQT/WWMI-Package"
 [sources.assets]
 x86_64 = ["WWMI-PACKAGE-{tag}.zip"]
-# 后端身份与 Bridge 的启动能力独立；此条登记不改变 WWMI 的 DX11 模式。
-[sources.dx12_status]
-importer = "wwmi-dx12-rt"
-version = "v1.0.8"
+[sources.dx11]
+argument = "-dx11"
+# 旧客户端仍读取以下兼容字段。新客户端按文末的签名发行记录选择运行库和编译器。
+[sources.overtone]
+version = "26.1211.0"
+release_url = "https://github.com/tonewright/overtone-releases/releases/tag/runtime-v26.1211.0"
+argument = "-dx12"
+game = "wuwa"
+library = "Wuthering Waves"
+dxgi_sha256 = "d2b5ad675513141a87745e869162a801368f2d1a8213ac16c9d43cb5fb4b9c44"
+d3d12_sha256 = "4da345de0f13b8b52f5e1bbd317c2f821236f4d22085b8aa5034c5b730383f11"
+start_sha256 = "15241dfec1bf4d22c8bef5f3d4f28fac2428d7a9aac6f61ac90eaea245b44be5"
 
-# 原版使用独立的 ReShade 完整版发行包，与上面的 RT 验证状态无关。
+# 独立缓存微软 x64 着色器编译器，支持 Overtone 隐藏 UID 和框选界面。
+[sources.overtone_compiler]
+version = "v1.10.2611"
+url = "https://github.com/microsoft/DirectXShaderCompiler/releases/download/v1.10.2611/dxc_2026_11_26.zip"
+sha256 = "518cca724267f5d89e1ab5610b70cdcb29311ed65bb9f20ce956f451e7245238"
+
+# 原版使用独立的 ReShade 完整版发行包，与 Overtone 分开部署。
 [sources.wwmi_dx12]
 package = "wwmi-dx12"
 runtime_sha256 = "54be2dacca76cc31813c313d3cf2456db746505c01d7b24cd9bb7467ae04215d"
 reshade = "reshade-addon"
+
+# 插件从本体目录向上两层读写配置；此处声明该目录相对登记游戏根的位置。
+[sources.wwmi_session]
+client_root = "Client"
+argument = "-dx12"
 
 [[sources]]
 id = "wwmi-dx12"
@@ -82,10 +109,14 @@ runtime_sha256 = "0cee63f9c9f13f3ac909c5b4903f4dbb4b719a7ab3b4f13b0deaf83c814b94
 id = "zzmi"
 name = "ZZMI"
 game_id = "zenless-zone-zero"
+dx12_package = "projectbunny"
+optimize_dx11_ini = true
 provider = "github_releases"
 repo = "leotorrez/ZZMI-Package"
 [sources.assets]
 x86_64 = ["ZZMI-PACKAGE-{tag}.zip"]
+[sources.dx11]
+argument = "-use-d3d11"
 # 绝区零 DX12 使用 -use-d3d12；ProjectBunny 不复用 ZZMI 的 DX11 Mod。
 # 摘要对应 ProjectBunny 同版本单独发布的 d3d12.dll。
 [sources.dx12]
@@ -125,20 +156,60 @@ x86_64 = ["ZZMIDX12-Package-{tag}.zip"]
 id = "himi"
 name = "HIMI"
 game_id = "honkai-impact-3rd"
+optimize_dx11_ini = true
 provider = "github_releases"
 repo = "leotorrez/HIMI-Package"
 [sources.assets]
 x86_64 = ["HIMI-PACKAGE-{tag}.zip"]
+[sources.dx11]
+argument = "-force-d3d11"
 
 [[sources]]
 id = "efmi"
 name = "EFMI"
 game_id = "arknights-endfield"
+optimize_dx11_ini = false
 provider = "github_releases"
 repo = "SpectrumQT/EFMI-Package"
 [sources.assets]
 x86_64 = ["EFMI-PACKAGE-{tag}.zip"]
+[sources.dx11]
+argument = "-force-d3d11"
 # 仅供显示验证状态，不登记 Vulkan 启动后端。
 [sources.vulkan]
 importer = "efmi-vulkan"
 version = "v0.2.1"
+
+# 发布时追加发行记录并更新选择，保留旧版收据和暂停任务所需的原始记录。
+# 保持上方兼容字段不变。签名命令见 3DMigoto/Publishing.md。
+[release_selection]
+overtone = "26.1211.0"
+compiler = "v1.10.2611"
+reshade = "6.8.0"
+
+[[overtone_releases]]
+version = "26.1211.0"
+published_at = "2026-12-11T21:34:44Z"
+release_url = "https://github.com/tonewright/overtone-releases/releases/tag/runtime-v26.1211.0"
+dxgi = { size = 55060480, sha256 = "d2b5ad675513141a87745e869162a801368f2d1a8213ac16c9d43cb5fb4b9c44" }
+d3d12 = { size = 39936, sha256 = "4da345de0f13b8b52f5e1bbd317c2f821236f4d22085b8aa5034c5b730383f11" }
+start = { size = 15872, sha256 = "15241dfec1bf4d22c8bef5f3d4f28fac2428d7a9aac6f61ac90eaea245b44be5" }
+
+# 微软发行包和其中的 x64 DLL 分别校验。保留旧版本以复核离线收据。
+[[overtone_compilers]]
+version = "v1.10.2611"
+published_at = "2026-12-02T18:01:22Z"
+size = 32522444
+sha256 = "c3a3a2ae487b80907671eb2b141749a875fe316f50de228d1bf20eb96374f113"
+[overtone_compilers.direct]
+url = "https://github.com/microsoft/DirectXShaderCompiler/releases/download/v1.10.2611/dxc_2026_11_26.zip"
+runtime_sha256 = "518cca724267f5d89e1ab5610b70cdcb29311ed65bb9f20ce956f451e7245238"
+
+[[reshade_releases]]
+version = "6.8.0"
+size = 4318424
+sha256 = "afe4c8f13048306307983b8b3d41d5bf00a86820440b0e57dea10950e1176445"
+published_at = "2026-08-02T14:27:02Z"
+[reshade_releases.direct]
+url = "https://reshade.me/downloads/ReShade_Setup_6.8.0_Addon.exe"
+runtime_sha256 = "0cee63f9c9f13f3ac909c5b4903f4dbb4b719a7ab3b4f13b0deaf83c814b94f7"

@@ -1,8 +1,14 @@
 # 两个站点的网络地址、下载边界与游戏映射随资源发布；不登记用户凭据。
-version = "1.0.0"
-nexus_account_url = "https://www.nexusmods.com/users/myaccount?tab=api%20access"
+version = "1.1.0"
 
-[gamebanana]
+# 受管 Mod 目录和公开附件的来源。
+[[providers]]
+id = "gamebanana"
+name = "GameBanana"
+
+# 来源使用的目录、站点和附件请求协议。
+[providers.api]
+protocol = "gamebanana-v11"
 feed_url = "https://gamebanana.com/apiv11/Game/{game}/Subfeed"
 search_url = "https://gamebanana.com/apiv11/Util/Search/Results"
 details_url = "https://gamebanana.com/apiv11/Mod/{item}"
@@ -10,7 +16,20 @@ website_url = "https://gamebanana.com/mods/{item}"
 file_url = "https://gamebanana.com/dl/{file}"
 download_hosts = ["gamebanana.com", "files.gamebanana.com", "filecache{number}.gamebanana.com"]
 
-[nexus]
+# 带账号与下载许可的受管 Mod 目录。
+[[providers]]
+id = "nexus"
+name = "Nexus Mods"
+grant_scheme = "nxm"
+
+# 账号页面与凭据的稳定存储键。
+[providers.account]
+url = "https://www.nexusmods.com/users/myaccount?tab=api%20access"
+credential_key = "nexus"
+
+# 来源使用的目录、站点和附件请求协议。
+[providers.api]
+protocol = "nexus-v3"
 search_url = "https://api.nexusmods.com/v3/mods/search"
 details_url = "https://api.nexusmods.com/v3/games/{game}/mods/{item}"
 files_url = "https://api.nexusmods.com/v3/mods/{item}/files"
@@ -19,30 +38,36 @@ download_url = "https://api.nexusmods.com/v3/games/{game}/mod-file-versions/{fil
 website_url = "https://www.nexusmods.com/games/{game}/mods/{item}"
 download_hosts = ["*.nexus-cdn.com"]
 
+# 此游戏在已登记来源中的外部映射与站点入口。
 [games.genshin-impact]
-gamebanana = 8552
-nexus = "genshinimpact"
+providers.gamebanana = 8552
+providers.nexus = "genshinimpact"
 websites."Nexus Mods" = "https://www.nexusmods.com/games/genshinimpact/mods"
 
+# 此游戏在已登记来源中的外部映射与站点入口。
 [games.honkai-star-rail]
-gamebanana = 18366
-nexus = "honkaistarrail"
+providers.gamebanana = 18366
+providers.nexus = "honkaistarrail"
 websites."Nexus Mods" = "https://www.nexusmods.com/games/honkaistarrail/mods"
 
+# 此游戏在已登记来源中的外部映射与站点入口。
 [games.wuthering-waves]
-gamebanana = 20357
-nexus = "wutheringwaves"
+providers.gamebanana = 20357
+providers.nexus = "wutheringwaves"
 websites."Nexus Mods" = "https://www.nexusmods.com/games/wutheringwaves/mods"
 
+# 此游戏在已登记来源中的外部映射与站点入口。
 [games.zenless-zone-zero]
-gamebanana = 19567
-nexus = "zenlesszonezero"
+providers.gamebanana = 19567
+providers.nexus = "zenlesszonezero"
 websites."Nexus Mods" = "https://www.nexusmods.com/games/zenlesszonezero/mods"
 
+# 此游戏在已登记来源中的外部映射与站点入口。
 [games.honkai-impact-3rd]
-gamebanana = 10349
+providers.gamebanana = 10349
 
+# 此游戏在已登记来源中的外部映射与站点入口。
 [games.arknights-endfield]
-gamebanana = 21842
-nexus = "arknightendfield"
+providers.gamebanana = 21842
+providers.nexus = "arknightendfield"
 websites."Nexus Mods" = "https://www.nexusmods.com/games/arknightendfield/mods"

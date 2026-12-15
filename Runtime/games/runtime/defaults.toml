@@ -1,0 +1,53 @@
+mode = "proton"
+steamAppId = ""
+installDxvk = false
+installVkd3d = false
+
+# Proton 环境及兼容选项的初始值。
+[proton]
+version = "default"
+directory = ""
+windows = "10"
+language = "system"
+dllOverrides = ""
+log = false
+wineDebug = ""
+registryFile = ""
+esync = true
+fsync = true
+gameMode = false
+mangoHud = false
+pressureVessel = true
+disableD3d12 = false
+gstreamer = true
+disableSteamOverlay = false
+gamescopeResolution = ""
+gamescopeRefresh = 0
+gamescopeFullscreen = false
+
+# DXVK 图形和性能选项的初始值。
+[dxvk]
+version = "auto"
+hud = ""
+maxFps = 0
+configFile = ""
+gpuFilter = ""
+disableGpuFilter = false
+vsync = "game"
+async = false
+gplAsyncCache = false
+shaderCache = true
+stateCache = true
+nvapi = false
+dlss = false
+hdr = false
+
+# VKD3D 渲染和缓存选项的初始值。
+[vkd3d]
+version = "auto"
+config = ""
+debug = "off"
+shaderCache = true
+dxr = "auto"
+featureLevel = "auto"
+forceDx12 = false

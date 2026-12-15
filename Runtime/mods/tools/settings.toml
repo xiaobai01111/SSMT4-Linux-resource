@@ -1,0 +1,60 @@
+# 原生加载器的设置控件与配置预览。
+[[tools]]
+protocols = ["native"]
+newline = "crlf"
+link = "migoto.tool.loadouts"
+fields = [
+  { key = "language", type = "select", label = "migoto.tool.language", default = "auto", options = [{ id = "auto", value = "auto", label = "migoto.tool.follow" }, { id = "zh-CN", value = "zh-CN", label = "简体中文" }, { id = "en", value = "en", label = "English" }] },
+  { key = "developer", type = "toggle", label = "migoto.tool.developer", default = false },
+]
+preview = [
+  { section = "Overtone", key = "Language", field = "language", inheritLanguage = "auto", values = { en = "en", zh-CN = "zh-CN" } },
+  { section = "Overtone", key = "Developer", field = "developer", values = { true = "1" } },
+]
+
+# 附加组件的设置控件与配置预览。
+[[tools]]
+protocols = ["addon"]
+newline = "lf"
+managedBy = "wwmiDx12.reshade"
+manualHint = "migoto.tool.manualHint"
+hint = "migoto.tool.paths"
+invalidHint = "migoto.tool.invalid"
+fields = [
+  { key = "logging", type = "toggle", label = "migoto.tool.logging", default = true },
+  { key = "performance", type = "toggle", label = "migoto.tool.performance", default = false },
+  { key = "format", type = "select", label = "migoto.tool.format", default = "png", options = [{ id = "png", value = "png", label = "PNG" }, { id = "jpg", value = "jpg", label = "JPEG" }, { id = "bmp", value = "bmp", label = "BMP" }] },
+  { key = "effects", type = "directory", label = "migoto.tool.effects", default = "", access = "read", subject = "着色器" },
+  { key = "textures", type = "directory", label = "migoto.tool.textures", default = "", access = "read", subject = "纹理" },
+  { key = "screenshots", type = "directory", label = "migoto.tool.screenshots", default = "", access = "write", subject = "截图" },
+  { key = "preset", type = "file", label = "migoto.tool.preset", default = "", suffix = ".ini" },
+]
+preview = [
+  { section = "INSTALL", key = "Logging", field = "logging", values = { true = "1", false = "0" }, fallback = "1" },
+  { section = "GENERAL", key = "IntermediateCachePath", fallback = "cache" },
+  { section = "GENERAL", key = "PerformanceMode", field = "performance", values = { true = "1", false = "0" } },
+  { section = "GENERAL", key = "EffectSearchPaths", field = "effects", windowsPath = true },
+  { section = "GENERAL", key = "TextureSearchPaths", field = "textures", windowsPath = true },
+  { section = "GENERAL", key = "PresetPath", field = "preset", copy = "SSMT4-Preset.ini" },
+  { section = "SCREENSHOT", key = "SavePath", field = "screenshots", windowsPath = true, fallback = "." },
+  { section = "SCREENSHOT", key = "FileFormat", field = "format", values = { bmp = "0", png = "1", jpg = "2" } },
+]
+
+# 代理与适配器共用的设置控件和配置预览。
+[[tools]]
+protocols = ["proxy", "adapter"]
+link = "migoto.tool.mods"
+fields = [
+  { key = "foreground", type = "select", label = "migoto.tool.foreground", options = [{ id = "on", value = true, label = "migoto.tool.on" }, { id = "off", value = false, label = "migoto.tool.off" }] },
+  { key = "input", type = "select", label = "migoto.tool.input", options = [{ id = "on", value = true, label = "migoto.tool.on" }, { id = "off", value = false, label = "migoto.tool.off" }] },
+  { key = "optimize", type = "select", label = "migoto.tool.optimize", options = [{ id = "on", value = true, label = "migoto.tool.on" }, { id = "off", value = false, label = "migoto.tool.off" }] },
+  { key = "shortCircuit", type = "select", label = "migoto.tool.shortCircuit", options = [{ id = "on", value = true, label = "migoto.tool.on" }, { id = "off", value = false, label = "migoto.tool.off" }] },
+  { key = "hunting", type = "select", label = "migoto.tool.hunting", options = [{ id = "0", value = 0, label = "migoto.tool.off" }, { id = "1", value = 1, label = "migoto.tool.on" }, { id = "2", value = 2, label = "migoto.tool.hotkey" }] },
+]
+preview = [
+  { section = "System", key = "check_foreground_window", field = "foreground", values = { true = "1", false = "0" } },
+  { section = "Input", key = "input", field = "input", values = { true = "on", false = "off" } },
+  { section = "Rendering", key = "mod_runtime_optimizations", field = "optimize", values = { true = "1", false = "0" } },
+  { section = "Rendering", key = "expression_short_circuit", field = "shortCircuit", values = { true = "1", false = "0" } },
+  { section = "Hunting", key = "hunting", field = "hunting", values = { 0 = "0", 1 = "1", 2 = "2" } },
+]

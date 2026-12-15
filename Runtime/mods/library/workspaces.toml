@@ -1,0 +1,17 @@
+# DX11 工作区相对目录、标题与显示顺序。
+[dx11]
+mods = "Mod/DX11/Mods"
+disabled = "Mod/DX11/Mods/.Mods"
+shaders = "Mod/DX11/ShaderFixes"
+title = "migoto.assets.dx11Folder"
+renderer = "migoto.renderer.dx11"
+order = 1
+
+# DX12 工作区相对目录、标题与显示顺序。
+[dx12]
+mods = "Mod/DX12/Mods"
+disabled = "Mod/DX12/Mods/.Mods"
+shaders = "Mod/DX12/ShaderFixes"
+title = "migoto.mode.dx12Mods"
+renderer = "migoto.renderer.dx12"
+order = 2
