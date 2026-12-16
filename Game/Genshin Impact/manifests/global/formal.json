@@ -5,14 +5,14 @@
       "categoryType": "CATEGORY_TYPE_RESOURCE",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/msj5r4DqSLOw"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN"
       },
       "manifest": {
-        "compressedBytes": 9268781,
+        "compressedBytes": 9749793,
         "compression": "zstd",
-        "unpackedBytes": 17314861,
-        "unpackedMd5": "2b4ef596e7440779759717433d1c86d9",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/msj5r4DqSLOw/manifest_92303edbe132c634_2b4ef596e7440779759717433d1c86d9"
+        "unpackedBytes": 18200846,
+        "unpackedMd5": "31bbfe8ed803d419e20c9b8b5ce93738",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_dfa2d93d0a011478_31bbfe8ed803d419e20c9b8b5ce93738"
       },
       "matchingField": "game",
       "name": "游戏资源-外网",
@@ -20,10 +20,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 116920,
-        "compressedBytes": 131897862528,
-        "fileCount": 2795,
-        "unpackedBytes": 135834094560
+        "chunkCount": 122946,
+        "compressedBytes": 138776249395,
+        "fileCount": 2871,
+        "unpackedBytes": 142786177719
       }
     },
     {
@@ -31,14 +31,14 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/msj5r4DqSLOw"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN"
       },
       "manifest": {
-        "compressedBytes": 984829,
+        "compressedBytes": 1017136,
         "compression": "zstd",
-        "unpackedBytes": 1827938,
-        "unpackedMd5": "8a683c064dda8879bf68faf6b647d94c",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/msj5r4DqSLOw/manifest_5cc932bf9e8dd150_8a683c064dda8879bf68faf6b647d94c"
+        "unpackedBytes": 1887682,
+        "unpackedMd5": "ca4ed193570f335a8438a6fb37e462c2",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_200f54854cbbe565_ca4ed193570f335a8438a6fb37e462c2"
       },
       "matchingField": "zh-cn",
       "name": "语音包-中文-外网",
@@ -46,10 +46,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 12439,
-        "compressedBytes": 14533703295,
-        "fileCount": 179,
-        "unpackedBytes": 14535288274
+        "chunkCount": 12848,
+        "compressedBytes": 15024120601,
+        "fileCount": 181,
+        "unpackedBytes": 15025752452
       }
     },
     {
@@ -57,14 +57,14 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/msj5r4DqSLOw"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN"
       },
       "manifest": {
-        "compressedBytes": 1267539,
+        "compressedBytes": 1306025,
         "compression": "zstd",
-        "unpackedBytes": 2351116,
-        "unpackedMd5": "860f28f0e5bfd9b243a35760a8243968",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/msj5r4DqSLOw/manifest_17a2098527183c10_860f28f0e5bfd9b243a35760a8243968"
+        "unpackedBytes": 2422328,
+        "unpackedMd5": "b9476828cc43d3cd53bbd54a0340b8dc",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_2aa41a14529f09e0_b9476828cc43d3cd53bbd54a0340b8dc"
       },
       "matchingField": "en-us",
       "name": "语音包-英文-外网",
@@ -72,10 +72,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 16028,
-        "compressedBytes": 18839248158,
-        "fileCount": 179,
-        "unpackedBytes": 18841159491
+        "chunkCount": 16516,
+        "compressedBytes": 19415829280,
+        "fileCount": 181,
+        "unpackedBytes": 19417784463
       }
     },
     {
@@ -83,14 +83,14 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/msj5r4DqSLOw"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN"
       },
       "manifest": {
-        "compressedBytes": 1031614,
+        "compressedBytes": 1065487,
         "compression": "zstd",
-        "unpackedBytes": 1914372,
-        "unpackedMd5": "2a7d3e7e7645ce276fff2bb9907f8a3d",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/msj5r4DqSLOw/manifest_62d880b0b70bc40d_2a7d3e7e7645ce276fff2bb9907f8a3d"
+        "unpackedBytes": 1976700,
+        "unpackedMd5": "61805d2edf886bb0982a7d61dad54ce8",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_7b0d2753a98aeb32_61805d2edf886bb0982a7d61dad54ce8"
       },
       "matchingField": "ko-kr",
       "name": "语音包-韩文-外网",
@@ -98,10 +98,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 13033,
-        "compressedBytes": 15298439393,
-        "fileCount": 179,
-        "unpackedBytes": 15301272770
+        "chunkCount": 13460,
+        "compressedBytes": 15819701978,
+        "fileCount": 181,
+        "unpackedBytes": 15822565840
       }
     },
     {
@@ -109,14 +109,14 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/msj5r4DqSLOw"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/chunks/cxhpq4g4rgg0/BtRWXiaLg4hN"
       },
       "manifest": {
-        "compressedBytes": 1159887,
+        "compressedBytes": 1201279,
         "compression": "zstd",
-        "unpackedBytes": 2152037,
-        "unpackedMd5": "e3383f07b02009af6d2b6cf0fc6f39f4",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/msj5r4DqSLOw/manifest_758374cf9841d6ad_e3383f07b02009af6d2b6cf0fc6f39f4"
+        "unpackedBytes": 2228636,
+        "unpackedMd5": "23a784ed1cfa57576b96c16b8a6a0ae5",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/BtRWXiaLg4hN/manifest_3a421cdca01b197b_23a784ed1cfa57576b96c16b8a6a0ae5"
       },
       "matchingField": "ja-jp",
       "name": "语音包-日文-外网",
@@ -124,10 +124,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 14664,
-        "compressedBytes": 17236299789,
-        "fileCount": 179,
-        "unpackedBytes": 17238542671
+        "chunkCount": 15189,
+        "compressedBytes": 17844749445,
+        "fileCount": 181,
+        "unpackedBytes": 17847039918
       }
     }
   ],
@@ -232,28 +232,28 @@
       "categoryType": "CATEGORY_TYPE_RESOURCE",
       "chunks": {
         "compression": "none",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/ZUfqimmnrF7f/10016"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10016"
       },
       "fromVersions": {
-        "7.0.0": {
-          "chunkCount": 140,
-          "compressedBytes": 14067868494,
-          "fileCount": 2795,
-          "unpackedBytes": 14067868494
-        },
         "7.1.0": {
-          "chunkCount": 95,
-          "compressedBytes": 7887653763,
-          "fileCount": 2795,
-          "unpackedBytes": 7887653763
+          "chunkCount": 151,
+          "compressedBytes": 15494760431,
+          "fileCount": 2871,
+          "unpackedBytes": 15494760431
+        },
+        "7.2.0": {
+          "chunkCount": 96,
+          "compressedBytes": 10508574100,
+          "fileCount": 2871,
+          "unpackedBytes": 10508574100
         }
       },
       "manifest": {
-        "compressedBytes": 199587,
+        "compressedBytes": 206514,
         "compression": "zstd",
-        "unpackedBytes": 901266,
-        "unpackedMd5": "4cd820f02ceb071ff8a666caaa7e2e45",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/ZUfqimmnrF7f/manifest_970ab33634a4ad35_4cd820f02ceb071ff8a666caaa7e2e45"
+        "unpackedBytes": 946062,
+        "unpackedMd5": "f3e0e0889c5f35385474465e6ef0bf27",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_28fc188ee0126e07_f3e0e0889c5f35385474465e6ef0bf27"
       },
       "matchingField": "game",
       "name": "游戏资源-外网",
@@ -266,28 +266,28 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "none",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/ZUfqimmnrF7f/10017"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10017"
       },
       "fromVersions": {
-        "7.0.0": {
-          "chunkCount": 14,
-          "compressedBytes": 948214530,
-          "fileCount": 179,
-          "unpackedBytes": 948214530
-        },
         "7.1.0": {
-          "chunkCount": 6,
-          "compressedBytes": 440898004,
-          "fileCount": 179,
-          "unpackedBytes": 440898004
+          "chunkCount": 14,
+          "compressedBytes": 930327332,
+          "fileCount": 181,
+          "unpackedBytes": 930327332
+        },
+        "7.2.0": {
+          "chunkCount": 8,
+          "compressedBytes": 490895192,
+          "fileCount": 181,
+          "unpackedBytes": 490895192
         }
       },
       "manifest": {
-        "compressedBytes": 9185,
+        "compressedBytes": 9314,
         "compression": "zstd",
-        "unpackedBytes": 36309,
-        "unpackedMd5": "413246ffacaece860eff20cc4137fa47",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/ZUfqimmnrF7f/manifest_5422a6cc8611a2b0_413246ffacaece860eff20cc4137fa47"
+        "unpackedBytes": 36509,
+        "unpackedMd5": "2314fd8a6a53b24fe5f567d96ed59a44",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a4394edd23b5733d_2314fd8a6a53b24fe5f567d96ed59a44"
       },
       "matchingField": "zh-cn",
       "name": "语音包-中文-外网",
@@ -300,28 +300,28 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "none",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/ZUfqimmnrF7f/10018"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10018"
       },
       "fromVersions": {
-        "7.0.0": {
-          "chunkCount": 15,
-          "compressedBytes": 1164314860,
-          "fileCount": 179,
-          "unpackedBytes": 1164314860
-        },
         "7.1.0": {
-          "chunkCount": 8,
-          "compressedBytes": 536833099,
-          "fileCount": 179,
-          "unpackedBytes": 536833099
+          "chunkCount": 15,
+          "compressedBytes": 1112887203,
+          "fileCount": 181,
+          "unpackedBytes": 1112887203
+        },
+        "7.2.0": {
+          "chunkCount": 9,
+          "compressedBytes": 582347295,
+          "fileCount": 181,
+          "unpackedBytes": 582347295
         }
       },
       "manifest": {
-        "compressedBytes": 9257,
+        "compressedBytes": 9430,
         "compression": "zstd",
-        "unpackedBytes": 37522,
-        "unpackedMd5": "80a05927e5543fd4cc3c509cf6f84b02",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/ZUfqimmnrF7f/manifest_b20addd0eecd234d_80a05927e5543fd4cc3c509cf6f84b02"
+        "unpackedBytes": 37981,
+        "unpackedMd5": "babe9cf4dc4bcb369a93392820d4d906",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8b5ae4db60109027_babe9cf4dc4bcb369a93392820d4d906"
       },
       "matchingField": "en-us",
       "name": "语音包-英文-外网",
@@ -334,28 +334,28 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "none",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/ZUfqimmnrF7f/10019"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10019"
       },
       "fromVersions": {
-        "7.0.0": {
-          "chunkCount": 14,
-          "compressedBytes": 1035723054,
-          "fileCount": 179,
-          "unpackedBytes": 1035723054
-        },
         "7.1.0": {
-          "chunkCount": 7,
-          "compressedBytes": 498589108,
-          "fileCount": 179,
-          "unpackedBytes": 498589108
+          "chunkCount": 14,
+          "compressedBytes": 1019144988,
+          "fileCount": 181,
+          "unpackedBytes": 1019144988
+        },
+        "7.2.0": {
+          "chunkCount": 9,
+          "compressedBytes": 522148743,
+          "fileCount": 181,
+          "unpackedBytes": 522148743
         }
       },
       "manifest": {
-        "compressedBytes": 9261,
+        "compressedBytes": 9446,
         "compression": "zstd",
-        "unpackedBytes": 36292,
-        "unpackedMd5": "fc8c754542fd59bf9b655e8189656423",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/ZUfqimmnrF7f/manifest_d884f85f67bf17f6_fc8c754542fd59bf9b655e8189656423"
+        "unpackedBytes": 36493,
+        "unpackedMd5": "f7210af0b202d3a47ddf86ad874e56ab",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_8542929a1dcc0013_f7210af0b202d3a47ddf86ad874e56ab"
       },
       "matchingField": "ko-kr",
       "name": "语音包-韩文-外网",
@@ -368,28 +368,28 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "none",
-        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/ZUfqimmnrF7f/10020"
+        "urlPrefix": "https://autopatchhk.yuanshen.com/client_app/sophon/diffs/cxhpq4g4rgg0/wnEd03ggr5W5/10020"
       },
       "fromVersions": {
-        "7.0.0": {
-          "chunkCount": 16,
-          "compressedBytes": 1204847372,
-          "fileCount": 179,
-          "unpackedBytes": 1204847372
-        },
         "7.1.0": {
+          "chunkCount": 16,
+          "compressedBytes": 1234493304,
+          "fileCount": 181,
+          "unpackedBytes": 1234493304
+        },
+        "7.2.0": {
           "chunkCount": 9,
-          "compressedBytes": 626297656,
-          "fileCount": 179,
-          "unpackedBytes": 626297656
+          "compressedBytes": 610894223,
+          "fileCount": 181,
+          "unpackedBytes": 610894223
         }
       },
       "manifest": {
-        "compressedBytes": 9994,
+        "compressedBytes": 9897,
         "compression": "zstd",
-        "unpackedBytes": 41284,
-        "unpackedMd5": "0b5d5689cba93473b6d15200099f7de9",
-        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/ZUfqimmnrF7f/manifest_cb93913f91bee372_0b5d5689cba93473b6d15200099f7de9"
+        "unpackedBytes": 39603,
+        "unpackedMd5": "ad817b985058b3409e9ec04a128a7e29",
+        "url": "https://autopatchhk.yuanshen.com/client_app/sophon/manifests/cxhpq4g4rgg0/wnEd03ggr5W5/manifest_a608ee7d800b3d98_ad817b985058b3409e9ec04a128a7e29"
       },
       "matchingField": "ja-jp",
       "name": "语音包-日文-外网",
@@ -399,5 +399,5 @@
     }
   ],
   "protocol": "sophon",
-  "version": "7.2.0"
+  "version": "7.3.0"
 }

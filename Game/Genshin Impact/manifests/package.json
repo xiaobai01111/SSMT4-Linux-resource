@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "bdf6f838628ec8957e2b510b061e100482db8b03d0c7d47536ab81753555e589",
+      "sha256": "07d2afbdd802d7838754204a00ddda842f2ac0eb392adbef186408e837012044",
       "size": 2869
     },
     {
@@ -17,38 +17,38 @@
     },
     {
       "path": "manifests/index.json",
-      "sha256": "f6fdb3967856eb81d82059c8ea484e600b568e385371cab93007594906aac447",
+      "sha256": "8426f02e0767bd181305a273263b88867a9ebf59b2e7ed745641db1f29db9e25",
       "size": 624
     },
     {
       "path": "manifests/releases/cn/default.quality.json",
-      "sha256": "878fe9c79f31b303a10bb9c2c201ad240911e8c0f25f5f3cd58fb67263ceead6",
+      "sha256": "e7f007798ab7464f54258ce9ba440ba6581e6d1c918f536d321e03e225e77178",
       "size": 869
     },
     {
       "path": "manifests/releases/global/default.quality.json",
-      "sha256": "7345e1816e95c11b597d764e6b9e17e14867cb6ccce9a2c0af886d4303b084b2",
+      "sha256": "9437ec0950579fa843e90c4cdd9a8890f6cae7130fdc0e714753a679d40c00e6",
       "size": 878
     },
     {
-      "path": "manifests/sophon/06e75961ce537e3ffb0c1118f8a22325.zst",
-      "sha256": "096a22fcd5aaba973a0daeee202c600c3a6e6fb11198d39df9f7d87e72b7ae32",
-      "size": 9270626
+      "path": "manifests/sophon/31bbfe8ed803d419e20c9b8b5ce93738.zst",
+      "sha256": "d8b25b526cba066f54fe6f2c89d44c4081473e7b8cf1ce787e36ded5be657bce",
+      "size": 9749793
     },
     {
-      "path": "manifests/sophon/2b4ef596e7440779759717433d1c86d9.zst",
-      "sha256": "c8944fd011c6f7160e8e8fb5b7c9b6ec0d7c31a9ae84156712967919605ef2e1",
-      "size": 9268781
+      "path": "manifests/sophon/81b1b7582e444fca4201a84508256751.zst",
+      "sha256": "5bc74946160bc7fcb10e6600cc758302154513a9fa759f0a38380d905e0cc7c1",
+      "size": 1017098
     },
     {
-      "path": "manifests/sophon/84f2b057bd198543eef85d7d5b45d4a3.zst",
-      "sha256": "d2a38ebaf6d165e1bc4090bb5957c67c5142a510c08274e10180d4a8222f3a6e",
-      "size": 984786
+      "path": "manifests/sophon/8218d8c6be651b9d6955b6748b07442f.zst",
+      "sha256": "eccfa25a0ca52ebb9e3f4ed4d237de3033460233b9cda95b8d6de1b33725ac9c",
+      "size": 9751557
     },
     {
-      "path": "manifests/sophon/860f28f0e5bfd9b243a35760a8243968.zst",
-      "sha256": "d6d2741671a80ae6060542c1a5c37412e04ce252764cbda5e3ca7cad2dc1fb5d",
-      "size": 1267539
+      "path": "manifests/sophon/b9476828cc43d3cd53bbd54a0340b8dc.zst",
+      "sha256": "9c5a8e6b34298338b9a30d9d5afdf9985f28e7034b4dc268a0a7671f17926179",
+      "size": 1306025
     }
   ],
   "id": "genshin-impact",

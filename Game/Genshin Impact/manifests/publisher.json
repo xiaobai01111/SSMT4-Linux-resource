@@ -4,17 +4,11 @@
       "entry": "YuanShen.exe",
       "formal": {
         "path": "cn/formal.json",
-        "sha256": "ab65058434ba49e53db6aa3fc6b0c45bc281fdc8fa744f1c449e2fdf797099a6",
-        "size": 14100,
-        "version": "7.2.0"
-      },
-      "installFolder": "Genshin Impact Game",
-      "predownload": {
-        "path": "cn/predownload.json",
-        "sha256": "f01b9751932f27eb897e49f75c9ce1832d3cd8641c8dfce0b9a03d7c8c7a0607",
-        "size": 10077,
+        "sha256": "1c19440f5ba9a5af2702f4bed4d253e1e9de1d5c65e6d40406af282fb2a8492c",
+        "size": 14103,
         "version": "7.3.0"
       },
+      "installFolder": "Genshin Impact Game",
       "publisherBiz": "hk4e_cn",
       "publisherGameId": "1Z8W5NHUQb"
     },
@@ -22,17 +16,11 @@
       "entry": "GenshinImpact.exe",
       "formal": {
         "path": "global/formal.json",
-        "sha256": "9a550b486cc291f196a8f0f887cb4d2475c2517a7af0da1e892f4765243c8f5f",
-        "size": 14180,
-        "version": "7.2.0"
-      },
-      "installFolder": "Genshin Impact game",
-      "predownload": {
-        "path": "global/predownload.json",
-        "sha256": "17f7fd732116613470bdc234b45c9ab88ff2733891a0386f88d912fb0721b9be",
-        "size": 10077,
+        "sha256": "0eb73ad92feb6d5b6a09346b70fb683f3cd29730ea7a678a974aacaca1ae3a65",
+        "size": 14183,
         "version": "7.3.0"
       },
+      "installFolder": "Genshin Impact game",
       "publisherBiz": "hk4e_global",
       "publisherGameId": "gopR6Cufr3"
     }
