@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "99a03b25005bfd03db2ceeee363b2b0266b80ed8754db190041613db5ac0c9d0",
+      "sha256": "d2acb09e360cdebe9ea4ab4b2f1682e7365df5083d66001dfb9aa0a1d415e4e2",
       "size": 3020
     },
     {
@@ -17,12 +17,12 @@
     },
     {
       "path": "manifests/index.json",
-      "sha256": "1a77d9b6a011cbec32805df9701a9667004e165853d09f32e1a25db865012bab",
+      "sha256": "dc2d5da93a6a408fb79c92cef1cf6c7e607dccc5ffe444153cc3db72127e6a2e",
       "size": 916
     },
     {
       "path": "manifests/releases/bilibili/default.quality.json",
-      "sha256": "19be89070a73ad105cb01b228d26bf4b090258aae26c12190ec873ea9e7af773",
+      "sha256": "3d9254c9f026977d4112a5486f72f59c4b98c36d6bf752b6ddd49d125242437e",
       "size": 867
     },
     {

@@ -3,9 +3,9 @@
     "bilibili": {
       "formal": {
         "path": "bilibili/formal.json",
-        "sha256": "0105e0cedbbf50e05564e1bde49722a1c51957c25ca4dedc19c82ce2a9985402",
+        "sha256": "b261e82e5bf659ae5bfda47e539a27421b6a47810b7cce686a10ff216edbdd10",
         "size": 610,
-        "version": "1.7.3.1705"
+        "version": "1.7.4.1705"
       }
     },
     "cn": {

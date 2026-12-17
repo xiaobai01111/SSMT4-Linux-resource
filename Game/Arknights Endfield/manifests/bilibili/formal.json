@@ -1,19 +1,19 @@
 {
   "asset": {
     "hash": {
-      "sha256": "7e68dbf90861c1718f1a105dfad571d26a4145a2040da7030e5e85c49a7bb64a"
+      "sha256": "0a03c76615cccff8952f810d57ad0a2f179a72afdb749e7ae8239f76989c395b"
     },
-    "path": "HypergryphLauncher_v1.7.3.1705_2_2_endfield.exe",
-    "size": 178087432,
+    "path": "HypergryphLauncher_v1.7.4.1705_2_2_endfield.exe",
+    "size": 178086512,
     "urls": [
       "https://launcher.hypergryph.com/launcher/get_latest_launcher?appcode=RhAij5MdwvTWpQ8N&ta=endfield&channel=2&sub_channel=2"
     ]
   },
   "entry": "Launcher.exe",
   "install": {
-    "entrySha256": "b8602047b24205ffac5904894511b756700bb0c9c48511cd5b06584fe329089b",
+    "entrySha256": "87145c09a82740cee7db183b0d256ecb1c229024de8d950ec50451e08215b5c3",
     "kind": "installer",
-    "setup": "HypergryphLauncher_v1.7.3.1705_2_2_endfield.exe"
+    "setup": "HypergryphLauncher_v1.7.4.1705_2_2_endfield.exe"
   },
-  "version": "1.7.3.1705"
+  "version": "1.7.4.1705"
 }

@@ -6,9 +6,9 @@
       "selection": {
         "channel": "bilibili",
         "quality": "",
-        "version": "1.7.3.1705"
+        "version": "1.7.4.1705"
       },
-      "sha256": "19be89070a73ad105cb01b228d26bf4b090258aae26c12190ec873ea9e7af773"
+      "sha256": "3d9254c9f026977d4112a5486f72f59c4b98c36d6bf752b6ddd49d125242437e"
     },
     {
       "path": "manifests/releases/cn/default.quality.json",
