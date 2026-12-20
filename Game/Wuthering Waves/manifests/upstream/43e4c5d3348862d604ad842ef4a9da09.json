@@ -1,0 +1,5915 @@
+{
+  "resource": [
+    {
+      "dest": "Client/Content/UHD/pakchunk101-UHD-WindowsNoEditor.pak",
+      "md5": "af65b0e2f6545c0562b0641df723f400",
+      "size": 546772607,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "ac0a9a91767c60f2406416f00250da20"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "8658eb21ef713f8063f9d6dfb078b154"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "c081cb90f60364f03ecd3964b4ee0c97"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "7a190cd2a13e71f5162c42eb9b40036e"
+        },
+        {
+          "start": 419430400,
+          "end": 524287999,
+          "md5": "01555def770deae19c7dc645a8996810"
+        },
+        {
+          "start": 524288000,
+          "end": 546772606,
+          "md5": "e544929ed63e08f7a5501ee2436e1eef"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Content/UHD/pakchunk8-UHD-WindowsNoEditor.pak",
+      "md5": "cc83ad5406aa954cbe0ccd36577021d3",
+      "size": 454294854,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "857178a6d939e61994f86a845878f1c5"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "efeb00c4c95f6eba2c6ac57b8cc72458"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "97bfacee25f7f80372783f704519cb29"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "27c44150df3482b456c3d780e39bbd3c"
+        },
+        {
+          "start": 419430400,
+          "end": 454294853,
+          "md5": "33d7f0ecf1772a9cb0a52424d05c8963"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/514_1/Video_514_1-UHD-WindowsNoEditor.pak",
+      "md5": "2591351a79c533386bb3d9ae7e100bed",
+      "size": 149015459,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "ad88086cbc9039541625aa45c36ab88e"
+        },
+        {
+          "start": 104857600,
+          "end": 149015458,
+          "md5": "7f8f7e3b7255374a664dcf901e40872d"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/515_0/Video_515_0-UHD-WindowsNoEditor.pak",
+      "md5": "b29530b5aae0e2fb83b002dbcf8ef032",
+      "size": 148980630,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "cfb186c5d7accc6c6a0d3f63ab933d29"
+        },
+        {
+          "start": 104857600,
+          "end": 148980629,
+          "md5": "e5ad79dd05ef44a91dd6590d39f4f51b"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/516_1/Video_516_1-UHD-WindowsNoEditor.pak",
+      "md5": "2b0d72478c2a27eed410ea2094a8f669",
+      "size": 194387236,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "5af91ec99d6492ad82570ca8f1ccb16a"
+        },
+        {
+          "start": 104857600,
+          "end": 194387235,
+          "md5": "7b60e542d21adac8d06a2ae213653b6a"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/517_0/Video_517_0-UHD-WindowsNoEditor.pak",
+      "md5": "ec41625683007da9c15acdd818a56f84",
+      "size": 196112161,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "f73c6e0158da7ca5be2510bfee249c60"
+        },
+        {
+          "start": 104857600,
+          "end": 196112160,
+          "md5": "7ddcc28e75dce28529561f0fa77c2734"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/518_1/Video_518_1-UHD-WindowsNoEditor.pak",
+      "md5": "b2d5363e0e303baea53494491ea2c790",
+      "size": 303784378,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "21de358b3d77d14586e9e2c91a5e09e7"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "c226a09b1b3f7948499ffcbb734d8fda"
+        },
+        {
+          "start": 209715200,
+          "end": 303784377,
+          "md5": "7250c6e27725eea692ab0a17cf55dd0e"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/519_0/Video_519_0-UHD-WindowsNoEditor.pak",
+      "md5": "05e4a25519b2d0e9a91dbebe4697156e",
+      "size": 303750848,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "51f9eca6c5b72e3142e76fbe4953424d"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "ffa98d29547b00cf0ee6d2309ff4f5e7"
+        },
+        {
+          "start": 209715200,
+          "end": 303750847,
+          "md5": "fb5f144d03a5cf370ad4d71e9af08310"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/520_1/Video_520_1-UHD-WindowsNoEditor.pak",
+      "md5": "d13f15ec1406fbb3e6b4ecaf7bf4e6e6",
+      "size": 196137182,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "6b00ed25721bdf4d154b8d644f9dec15"
+        },
+        {
+          "start": 104857600,
+          "end": 196137181,
+          "md5": "e29df6a19a07f5fee717b5aa44aa8d5b"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/521_0/Video_521_0-UHD-WindowsNoEditor.pak",
+      "md5": "fcf31affb783491bc7a624f9a985038a",
+      "size": 196236535,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "eeac0dac1ec65ed03015ab44a140fcff"
+        },
+        {
+          "start": 104857600,
+          "end": 196236534,
+          "md5": "31f7136d9b544c6f19cbdfde8cbb761b"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/560_1/Video_560_1-UHD-WindowsNoEditor.pak",
+      "md5": "3833b68cf19d4c8f02099cd63b2ad01a",
+      "size": 251923428,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "dd3d40d5a788846f9aef29e49692ea4c"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "293457d39508d3372958256ec033763f"
+        },
+        {
+          "start": 209715200,
+          "end": 251923427,
+          "md5": "96e1fe4f985db15b3424d6d77a7f8f56"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/Video/uhd/Paks/561_0/Video_561_0-UHD-WindowsNoEditor.pak",
+      "md5": "3dbb26fe9fa13bc62934113df6999721",
+      "size": 251892675,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "61420633f5068d79f096305d383c9f4b"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "1ee6139463a2e1a02d587ce2ed26e84c"
+        },
+        {
+          "start": 209715200,
+          "end": 251892674,
+          "md5": "822f0be7d167082c160fc8dbbab85c87"
+        }
+      ]
+    },
+    {
+      "dest": "Client/Saved/Resources/4.0.0/Option_Pack_XLB_UHD/Base/pakchunk58-UHD-WindowsNoEditor.sig",
+      "md5": "8f6db7520a9bf65b7fb5270cabddb3df",
+      "size": 272140,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/"
+    },
+    {
+      "dest": "Client/Saved/Resources/4.0.0/Option_Pack_XLB_UHD/Base/pakchunk58-UHD-WindowsNoEditor.pak",
+      "md5": "822f8ebf14eb6e8dc0ce151c40d4ab53",
+      "size": 4450088431,
+      "fromFolder": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip/",
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "bb0fb37b6bef6b70652077bad948c808"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "bb95656e3de76664cf0a07d2ff999441"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "3fe930dea5976ed5d52ef0a3b478ff15"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "e1a0bd7e8da5ce82aacb58cb5ffb20a7"
+        },
+        {
+          "start": 419430400,
+          "end": 524287999,
+          "md5": "aa8400344425cd180de5607724a78cff"
+        },
+        {
+          "start": 524288000,
+          "end": 629145599,
+          "md5": "17316297d0dcffb0b655cb8a3e16a61e"
+        },
+        {
+          "start": 629145600,
+          "end": 734003199,
+          "md5": "a04e6905fd8ad6d3b4f872a440e89985"
+        },
+        {
+          "start": 734003200,
+          "end": 838860799,
+          "md5": "f0197c8a0c207816fdff652e6e14fd6c"
+        },
+        {
+          "start": 838860800,
+          "end": 943718399,
+          "md5": "85c0329ca24ebdc6b9a2800dd2242f91"
+        },
+        {
+          "start": 943718400,
+          "end": 1048575999,
+          "md5": "1d413d60bda2e7aa74216fa49591d4ee"
+        },
+        {
+          "start": 1048576000,
+          "end": 1153433599,
+          "md5": "7091199169ea3d00188d78d8c46e0c35"
+        },
+        {
+          "start": 1153433600,
+          "end": 1258291199,
+          "md5": "5cbdeeed007c1f28a64d573b522458ba"
+        },
+        {
+          "start": 1258291200,
+          "end": 1363148799,
+          "md5": "746e7f6bf803ff65f37a15b1750d5dff"
+        },
+        {
+          "start": 1363148800,
+          "end": 1468006399,
+          "md5": "166cbe81a68683f90163b14f1b289880"
+        },
+        {
+          "start": 1468006400,
+          "end": 1572863999,
+          "md5": "35cda6fc9d353f9de75e2c738a76a76b"
+        },
+        {
+          "start": 1572864000,
+          "end": 1677721599,
+          "md5": "e516e6ea91936d5c909d814139e1dc4a"
+        },
+        {
+          "start": 1677721600,
+          "end": 1782579199,
+          "md5": "e0f6d395a20137132566433ac5ff03ca"
+        },
+        {
+          "start": 1782579200,
+          "end": 1887436799,
+          "md5": "a42174a6e98fbe9f11976ec25a498533"
+        },
+        {
+          "start": 1887436800,
+          "end": 1992294399,
+          "md5": "2f8355d9350875e64ab8bbb12bd6e4ce"
+        },
+        {
+          "start": 1992294400,
+          "end": 2097151999,
+          "md5": "01d177f59e6059c638983f20ff1bdf32"
+        },
+        {
+          "start": 2097152000,
+          "end": 2202009599,
+          "md5": "9b7af4cdffe3288a8a99a18b31761f99"
+        },
+        {
+          "start": 2202009600,
+          "end": 2306867199,
+          "md5": "73c17d1c0370f5aa7d575447f333aae0"
+        },
+        {
+          "start": 2306867200,
+          "end": 2411724799,
+          "md5": "176a528735b4e1c0dcb5c73cd264bea3"
+        },
+        {
+          "start": 2411724800,
+          "end": 2516582399,
+          "md5": "7a72e4f659ab1b194ffdb060b897c354"
+        },
+        {
+          "start": 2516582400,
+          "end": 2621439999,
+          "md5": "32237153ea2c211a82417bfee55ea88e"
+        },
+        {
+          "start": 2621440000,
+          "end": 2726297599,
+          "md5": "5260c82b328cb03e627e88a65194f557"
+        },
+        {
+          "start": 2726297600,
+          "end": 2831155199,
+          "md5": "97de43c7521ab72a011eebd608da0209"
+        },
+        {
+          "start": 2831155200,
+          "end": 2936012799,
+          "md5": "6141bb49d8c1ac7b6e3d4bbbcf2f7d9c"
+        },
+        {
+          "start": 2936012800,
+          "end": 3040870399,
+          "md5": "89ca089d5b02e8322420c360ea9d822e"
+        },
+        {
+          "start": 3040870400,
+          "end": 3145727999,
+          "md5": "45d45587a61df30c3fc2bc646847b8ef"
+        },
+        {
+          "start": 3145728000,
+          "end": 3250585599,
+          "md5": "326266fe5e95e6c62732edb684588d33"
+        },
+        {
+          "start": 3250585600,
+          "end": 3355443199,
+          "md5": "2942d93e3a93a05294da976d60d29258"
+        },
+        {
+          "start": 3355443200,
+          "end": 3460300799,
+          "md5": "817d42ef3ca3903d195aaa1834050aed"
+        },
+        {
+          "start": 3460300800,
+          "end": 3565158399,
+          "md5": "dcf6204a9bfebcd0c8ffa11e840bc434"
+        },
+        {
+          "start": 3565158400,
+          "end": 3670015999,
+          "md5": "42b07f0484c0d4c8b8612db1845d8bb8"
+        },
+        {
+          "start": 3670016000,
+          "end": 3774873599,
+          "md5": "c190c39ffe7acb1e306a8cc097221863"
+        },
+        {
+          "start": 3774873600,
+          "end": 3879731199,
+          "md5": "09700e2e4597701b50b6e20548916a83"
+        },
+        {
+          "start": 3879731200,
+          "end": 3984588799,
+          "md5": "aad6e771d5b31a4ded2fa79373a31e8e"
+        },
+        {
+          "start": 3984588800,
+          "end": 4089446399,
+          "md5": "faef7059b1a2b3714517fd8fea5d6643"
+        },
+        {
+          "start": 4089446400,
+          "end": 4194303999,
+          "md5": "457b8ea4059396fa23070c10518856c7"
+        },
+        {
+          "start": 4194304000,
+          "end": 4299161599,
+          "md5": "de9b854b550f3d4cf7fefc6f44f2cc68"
+        },
+        {
+          "start": 4299161600,
+          "end": 4404019199,
+          "md5": "b2c93f7c9fc0573204e9b49c91f93b79"
+        },
+        {
+          "start": 4404019200,
+          "end": 4450088430,
+          "md5": "07a0b1bc4798c5ccfefb0528c7527ba8"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_0_1797506806911.krpdiff",
+      "md5": "efe2c25f1fda8baed6c795abf4e85a79",
+      "size": 161187742,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "272780f1795990f407eb93998cd576ce"
+        },
+        {
+          "start": 104857600,
+          "end": 161187741,
+          "md5": "1330f558a8dc1d38f556a541698b7163"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_1_1797506807069.krpdiff",
+      "md5": "9a47e35c5a89fdb4df52471a711bef54",
+      "size": 84348424
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_2_1797506807153.krpdiff",
+      "md5": "67af0865d2d37d60743e755228d8e2d4",
+      "size": 81159324
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_3_1797506807233.krpdiff",
+      "md5": "01aea8bde3599d838c379f6777279996",
+      "size": 70745350
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_4_1797506807305.krpdiff",
+      "md5": "7afc9e108f3cda4b94c69715a285e32f",
+      "size": 1673817288,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "7b782df234b82aad266566b264f9a99e"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "3e512503050300064abf2a67c942c243"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "53ef8b93f9ff1e72d6449940cb21f0fb"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "517088ad337c186ec67b7d25cfa1a713"
+        },
+        {
+          "start": 419430400,
+          "end": 524287999,
+          "md5": "5fc9518aef90c3cae674291f34eb65e6"
+        },
+        {
+          "start": 524288000,
+          "end": 629145599,
+          "md5": "1271dbc1a4dffff5916ea582b68a63af"
+        },
+        {
+          "start": 629145600,
+          "end": 734003199,
+          "md5": "b9f84baa0e5d8ca4b5c23272abc0dde0"
+        },
+        {
+          "start": 734003200,
+          "end": 838860799,
+          "md5": "bdb248fcc1c228035a0265bdde52101a"
+        },
+        {
+          "start": 838860800,
+          "end": 943718399,
+          "md5": "6678e83056ddfe88961d780f206eba20"
+        },
+        {
+          "start": 943718400,
+          "end": 1048575999,
+          "md5": "20fd28161279821ef9a31bd132b8c8fa"
+        },
+        {
+          "start": 1048576000,
+          "end": 1153433599,
+          "md5": "57901e932f1d197ac75f47c94f970b6c"
+        },
+        {
+          "start": 1153433600,
+          "end": 1258291199,
+          "md5": "e31b7dd05233db0b57f81564ef6d3977"
+        },
+        {
+          "start": 1258291200,
+          "end": 1363148799,
+          "md5": "ece7a8f226dcec8ce2ebb7b261dd1d91"
+        },
+        {
+          "start": 1363148800,
+          "end": 1468006399,
+          "md5": "027095ad70c202d8abf94aae25a4eff6"
+        },
+        {
+          "start": 1468006400,
+          "end": 1572863999,
+          "md5": "d2d010d00099ec64f8bde5d8917a8d7d"
+        },
+        {
+          "start": 1572864000,
+          "end": 1673817287,
+          "md5": "63f66303f67921c60c286b3090cdb48a"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_5_1797506808717.krpdiff",
+      "md5": "ad924da31d7c9f59c9e34ea747ebf9b5",
+      "size": 517
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_6_1797506808721.krpdiff",
+      "md5": "30f2fcf0cc59cc2e3939a4af296eca00",
+      "size": 92483242
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_7_1797506808813.krpdiff",
+      "md5": "d0b577e2ba580f739bb69aeca6fee4cb",
+      "size": 1345524
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_8_1797506808819.krpdiff",
+      "md5": "50c179f2dff0b206ee87159e95a509fb",
+      "size": 6694805
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_9_1797506808829.krpdiff",
+      "md5": "a652281794efcf3876aafa8c9049d2bf",
+      "size": 90016900
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_10_1797506808915.krpdiff",
+      "md5": "0d5d9971c2798c618a972803b0afecec",
+      "size": 47545159
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_11_1797506808962.krpdiff",
+      "md5": "85b39b0e1b6361af49dd7cfde5a45a9a",
+      "size": 90813465
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_12_1797506809055.krpdiff",
+      "md5": "56af817bbd272b7b06483df59c80acf3",
+      "size": 3469239
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_13_1797506809062.krpdiff",
+      "md5": "092f68baac4848f20515b1d46a9169e1",
+      "size": 1159628869,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "dac3a9330f839833d354c8671426c836"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "05169a28ea4fb64080478edde1673b61"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "3567e8aef0392b42f86d4532754bfc37"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "68dbee63d0bfd57d2aa0dfe6d69c98eb"
+        },
+        {
+          "start": 419430400,
+          "end": 524287999,
+          "md5": "c67dcb83c6c4e8f24ab191978aa2fc7e"
+        },
+        {
+          "start": 524288000,
+          "end": 629145599,
+          "md5": "bce84200400d6d8d6e28fa456190d37e"
+        },
+        {
+          "start": 629145600,
+          "end": 734003199,
+          "md5": "c8d95c50f54ec6eaa8f149a08b0f173f"
+        },
+        {
+          "start": 734003200,
+          "end": 838860799,
+          "md5": "68ff1a896d9463b8757b44cebcbd25f7"
+        },
+        {
+          "start": 838860800,
+          "end": 943718399,
+          "md5": "d7f700658c8871c0e414202a4a50d102"
+        },
+        {
+          "start": 943718400,
+          "end": 1048575999,
+          "md5": "ff77264da820c12113f56673cf5a7f93"
+        },
+        {
+          "start": 1048576000,
+          "end": 1153433599,
+          "md5": "7d47fcfda4c69b6541c1c8586661504f"
+        },
+        {
+          "start": 1153433600,
+          "end": 1159628868,
+          "md5": "33c92d9b16d617b97e0300d52286463c"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_14_1797506810151.krpdiff",
+      "md5": "5d3180d8d6e00f131e02bdb057d87086",
+      "size": 3377354136,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "484b751c88f99734e85473b166e35943"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "c2e0af4a7930bcabb2d980bf55fab3a0"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "c1b3c236e639699203322b3da9530a67"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "4d01ad5bbaa88231f09a3f9d1407478b"
+        },
+        {
+          "start": 419430400,
+          "end": 524287999,
+          "md5": "3a6ef16e0f108d86d4ae497be1b6894d"
+        },
+        {
+          "start": 524288000,
+          "end": 629145599,
+          "md5": "4450c05708242ad1f52a7c4b5cab6f7e"
+        },
+        {
+          "start": 629145600,
+          "end": 734003199,
+          "md5": "1915ce4d9dd92c4becd2bc0fd96ebc4e"
+        },
+        {
+          "start": 734003200,
+          "end": 838860799,
+          "md5": "3b11c554dfa965fef38425c5409da295"
+        },
+        {
+          "start": 838860800,
+          "end": 943718399,
+          "md5": "7bccb0f3ff648e19c2487ea1b86f835a"
+        },
+        {
+          "start": 943718400,
+          "end": 1048575999,
+          "md5": "875a6e20158801977bde3cbfa09d9aea"
+        },
+        {
+          "start": 1048576000,
+          "end": 1153433599,
+          "md5": "0fc30d13889f609590104e18f4686436"
+        },
+        {
+          "start": 1153433600,
+          "end": 1258291199,
+          "md5": "f092df1d26b6a80007aeeb9c46c524c4"
+        },
+        {
+          "start": 1258291200,
+          "end": 1363148799,
+          "md5": "7141f078c60c9255eb79a57971017451"
+        },
+        {
+          "start": 1363148800,
+          "end": 1468006399,
+          "md5": "cbc717d4d0d9705175f4a98f849fd9d0"
+        },
+        {
+          "start": 1468006400,
+          "end": 1572863999,
+          "md5": "1318280360d17fc9f5db784aa499b6f7"
+        },
+        {
+          "start": 1572864000,
+          "end": 1677721599,
+          "md5": "cb935a537e1c4c85776b26400d5679bd"
+        },
+        {
+          "start": 1677721600,
+          "end": 1782579199,
+          "md5": "b646dbe4f96675cef31e0f651b5661fd"
+        },
+        {
+          "start": 1782579200,
+          "end": 1887436799,
+          "md5": "5d198cdb6760262f32636bdf54a23518"
+        },
+        {
+          "start": 1887436800,
+          "end": 1992294399,
+          "md5": "33531f97dc6a45a715fa5e0e2b9e718d"
+        },
+        {
+          "start": 1992294400,
+          "end": 2097151999,
+          "md5": "547f273996db38e4cdc2c8473546fe57"
+        },
+        {
+          "start": 2097152000,
+          "end": 2202009599,
+          "md5": "2ceac78ae46194425c8a39643b66557b"
+        },
+        {
+          "start": 2202009600,
+          "end": 2306867199,
+          "md5": "01cbd62ffb3470b9f9c4156f802e5544"
+        },
+        {
+          "start": 2306867200,
+          "end": 2411724799,
+          "md5": "f40a977f4198beed87896fe5eb76032a"
+        },
+        {
+          "start": 2411724800,
+          "end": 2516582399,
+          "md5": "487002005a1d74156b300e4de4b5e173"
+        },
+        {
+          "start": 2516582400,
+          "end": 2621439999,
+          "md5": "2ec15f230e59904ca4b856df24ce7756"
+        },
+        {
+          "start": 2621440000,
+          "end": 2726297599,
+          "md5": "d8cc86c86a553a04e6ed042b9ad87787"
+        },
+        {
+          "start": 2726297600,
+          "end": 2831155199,
+          "md5": "b8146c08f25ef34a80c83a51b22e6abe"
+        },
+        {
+          "start": 2831155200,
+          "end": 2936012799,
+          "md5": "d4d91077ce7d44949bc29bf5fbe13397"
+        },
+        {
+          "start": 2936012800,
+          "end": 3040870399,
+          "md5": "2b87a7ae190e6d747dfdfa13fd34e4b6"
+        },
+        {
+          "start": 3040870400,
+          "end": 3145727999,
+          "md5": "973d698c56a173d7243d8898425bb212"
+        },
+        {
+          "start": 3145728000,
+          "end": 3250585599,
+          "md5": "f22e65be9e52606cd5622122fb037ccf"
+        },
+        {
+          "start": 3250585600,
+          "end": 3355443199,
+          "md5": "8c668c9e2e2cc30a7561cb007bd30eed"
+        },
+        {
+          "start": 3355443200,
+          "end": 3377354135,
+          "md5": "47d628c28be8990049523ff6b02513fc"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_15_1797506812785.krpdiff",
+      "md5": "97cee4496fe0cab84ea26428332e10fe",
+      "size": 162451529,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "8c55cb5f999e8791ab0c936f12a7804f"
+        },
+        {
+          "start": 104857600,
+          "end": 162451528,
+          "md5": "c29261c6230799bc566b19838c07ff47"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_16_1797506812960.krpdiff",
+      "md5": "3556661ed63d1b3f884096eac242b35f",
+      "size": 18994476
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_17_1797506812984.krpdiff",
+      "md5": "d63666bbf851487899b1607fbeed2b58",
+      "size": 48933702
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_18_1797506813035.krpdiff",
+      "md5": "96a9da1370dfa267b9f1ff37995ef19c",
+      "size": 19549478
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_19_1797506813058.krpdiff",
+      "md5": "bbbe94e1b74281a57462ef92ab0a5573",
+      "size": 410130589,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "f063867127d61074ee26316b60f8abf5"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "c18625476ac32b9e4159844179e90463"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "3bf33006d9fe0acda0f59d770c4aeafc"
+        },
+        {
+          "start": 314572800,
+          "end": 410130588,
+          "md5": "30bffbf8ae1c05e2fa57447843d3a142"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_20_1797506813452.krpdiff",
+      "md5": "a98135d76e1edc4866d558ef4a4ff798",
+      "size": 936237
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_21_1797506813459.krpdiff",
+      "md5": "8856dddc1fc5f8c213fc2b621aa8e0df",
+      "size": 130708984,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "b7dbc0257897d6ab1cf00d673a0ad4c8"
+        },
+        {
+          "start": 104857600,
+          "end": 130708983,
+          "md5": "59d2c19b4141f6e73ada19dcfb9434d5"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_22_1797506813590.krpdiff",
+      "md5": "bd47a1d110710ae3348f4f7338e64b4b",
+      "size": 802632327,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "b7b94a238c208a1cca7a91007ef56037"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "f51a3d7f81d4cafd85b8babc1dd5abc8"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "107d3075f4dfe1419cd685f86d3518f0"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "7d28a1bb5bfc821ef8300e78c8ea1b55"
+        },
+        {
+          "start": 419430400,
+          "end": 524287999,
+          "md5": "87ff825a645628fc62c74fc5b9579260"
+        },
+        {
+          "start": 524288000,
+          "end": 629145599,
+          "md5": "803591ecd71cad339aa5b46ddd967d75"
+        },
+        {
+          "start": 629145600,
+          "end": 734003199,
+          "md5": "f867ca7fb3951fde18cbd4271fcd99ec"
+        },
+        {
+          "start": 734003200,
+          "end": 802632326,
+          "md5": "d9a7cf076b9d501550aeeb2ecf9f5318"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_23_1797506814368.krpdiff",
+      "md5": "690bdec866c6afc11d3bad8d2381bc0e",
+      "size": 364170978,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "528b044678a415bac78eef767d09b69f"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "cc4f869f07ce456b6d2a93a01a480615"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "1ae4cec49270639e072ca838444bc0f5"
+        },
+        {
+          "start": 314572800,
+          "end": 364170977,
+          "md5": "29cfbc9261f591f36fafe8bb335d4c52"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_24_1797506814721.krpdiff",
+      "md5": "efbd6ddbb60159b04985a299574221db",
+      "size": 858275990,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "c810ebfa04dd56916df969ac11acc657"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "cbad21a0d3a405ca9f7a0c28e6ae8be2"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "738518e630080dcc4cbef969d62ecc91"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "2f85722bdf8392816b44378fb6fbe142"
+        },
+        {
+          "start": 419430400,
+          "end": 524287999,
+          "md5": "48734bcdc83e7c9a9d131329891a2414"
+        },
+        {
+          "start": 524288000,
+          "end": 629145599,
+          "md5": "bf186a366257876cdff4b644bc63d7b6"
+        },
+        {
+          "start": 629145600,
+          "end": 734003199,
+          "md5": "c7e8e489d2efc5db4dade3a023fae9ae"
+        },
+        {
+          "start": 734003200,
+          "end": 838860799,
+          "md5": "fe638ba68b67e9cd89691e4aa0458dfd"
+        },
+        {
+          "start": 838860800,
+          "end": 858275989,
+          "md5": "aa7e590caf5e72abfb7610e219420a5e"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_25_1797506815559.krpdiff",
+      "md5": "eec90ddb02afadc8b48422b025041897",
+      "size": 144938904,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "0f82c92859a17ba73cb869da7da93961"
+        },
+        {
+          "start": 104857600,
+          "end": 144938903,
+          "md5": "64b87e36712cd98f9071c6dec7475f88"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_26_1797506815705.krpdiff",
+      "md5": "b509d4205f998d5e9e7b980f1114d6c1",
+      "size": 12106737
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_27_1797506815721.krpdiff",
+      "md5": "405ef07a3111057643d40f3ef2be81f4",
+      "size": 406397871,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "1450937ab45597a51b0a8129401a4aec"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "be90155f585a6b366f8ed454274c49a5"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "773736a476bf043da198c10c24bde5e0"
+        },
+        {
+          "start": 314572800,
+          "end": 406397870,
+          "md5": "c6083f9501f90a35b610b95e8888255d"
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_28_1797506816112.krpdiff",
+      "md5": "b85f524a27022c3418f11603a9106c3a",
+      "size": 1320473970,
+      "chunkInfos": [
+        {
+          "start": 0,
+          "end": 104857599,
+          "md5": "aea6d43344a704918bf8a52e9d6fee6c"
+        },
+        {
+          "start": 104857600,
+          "end": 209715199,
+          "md5": "00dc9a845ec630eb7208fc4b6ef9e8d0"
+        },
+        {
+          "start": 209715200,
+          "end": 314572799,
+          "md5": "588208afcf7a3ce944d14f6bbbd96c65"
+        },
+        {
+          "start": 314572800,
+          "end": 419430399,
+          "md5": "5d2126800af9fb3774deb36154c038f5"
+        },
+        {
+          "start": 419430400,
+          "end": 524287999,
+          "md5": "d5e70209733d6116d0f29203ee86964e"
+        },
+        {
+          "start": 524288000,
+          "end": 629145599,
+          "md5": "7f8a12119d3c3f4868ed1faa40d5186e"
+        },
+        {
+          "start": 629145600,
+          "end": 734003199,
+          "md5": "bafd310303dcfb8caca6c587e94a8ff6"
+        },
+        {
+          "start": 734003200,
+          "end": 838860799,
+          "md5": "a5685389d50b23bf00cadd64e560e782"
+        },
+        {
+          "start": 838860800,
+          "end": 943718399,
+          "md5": "97f207c7e4bb32f2ecb036e756e428aa"
+        },
+        {
+          "start": 943718400,
+          "end": 1048575999,
+          "md5": "ce4da1d25a9fdcc0735cb62e51e95ead"
+        },
+        {
+          "start": 1048576000,
+          "end": 1153433599,
+          "md5": "a66f3d069c7526dfcb2aa015f33466e3"
+        },
+        {
+          "start": 1153433600,
+          "end": 1258291199,
+          "md5": "d7487c6d6bf597ec5a7be070df90397e"
+        },
+        {
+          "start": 1258291200,
+          "end": 1320473969,
+          "md5": "c14adcf818266b78233676889f089a0b"
+        }
+      ]
+    }
+  ],
+  "deleteFiles": [
+    "Client/Saved/Resources/3.8.0/Option_Pack_WXSG_UHD/Base/pakchunk57-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_LY_UHD/Base/pakchunk54-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_SuiBo_UHD/Base/pakchunk52-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_DianDaoTa_UHD/Base/pakchunk50-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk112-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk107-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk58-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_HHA_Underground_UHD/Base/pakchunk45-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_Xueyuan_UHD/Base/pakchunk53-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk107-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk113-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_HHA_Underground_UHD/Base/pakchunk45-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_LGN_UHD/Base/pakchunk48-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_MZ_UHD/Base/pakchunk56-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk114-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk105-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_Xueyuan_UHD/Base/pakchunk53-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_QQ_UHD/Base/pakchunk49-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_SuiBo_UHD/Base/pakchunk52-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk108-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_DianDaoTa_UHD/Base/pakchunk50-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk112-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk108-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk103-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk113-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_MZ_UHD/Base/pakchunk56-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_RLG_UHD/Base/pakchunk55-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk104-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_LGN_UHD/Base/pakchunk48-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk114-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_HL_UHD/Base/pakchunk47-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk109-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk111-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk105-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_QQ_UHD/Base/pakchunk49-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_HaiDiShiYanChang_UHD/Base/pakchunk51-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk103-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_HL_UHD/Base/pakchunk47-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_JK_Underground_UHD/Base/pakchunk46-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_RLG_UHD/Base/pakchunk55-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk104-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk109-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk110-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_HaiDiShiYanChang_UHD/Base/pakchunk51-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk106-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk111-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_LY_UHD/Base/pakchunk54-UHD-WindowsNoEditor.sig",
+    "Client/Content/UHD/pakchunk58-UHD-WindowsNoEditor.pak",
+    "Client/Saved/Resources/3.8.0/Option_Pack_JK_Underground_UHD/Base/pakchunk46-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk106-UHD-WindowsNoEditor.pak",
+    "Client/Content/UHD/pakchunk110-UHD-WindowsNoEditor.sig",
+    "Client/Saved/Resources/3.8.0/Option_Pack_WXSG_UHD/Base/pakchunk57-UHD-WindowsNoEditor.pak"
+  ],
+  "groupInfos": [
+    {
+      "dest": "3.8.0_4.0.0_group_0_1797506806911.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk20-UHD-WindowsNoEditor.pak",
+          "md5": "9ef9be0e1d2e9f9b0a18203252cf6d8c",
+          "size": 1404349327
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk20-UHD-WindowsNoEditor.pak",
+          "md5": "2993dc8f8d54b744bb543af3aef79646",
+          "size": 1550344991,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "e4f41b3884eecae6cc6510260649f857"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "64202c78c998ff5708dff61dc32198cf"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "85c6f8b64bb05082cade80a0d510e78e"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "fed9ed71daa4fd2f300cf8dff492be94"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "c73a87ca1f4f5e9139b83d6c02c8d0ed"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "32279f54f4c1672d4ee5be4ecc34e84e"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "494c3cdd2af7b41a666c4e0d8fbb82cd"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "141e10cef39c9280a29b74d3a813fdd7"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "9a2604db5102fd9a7629c6d64a705eb6"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "1c45052c54d1c2b4ed0b9ab25e5d8f39"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "d1c64788b8ecd7e2ddb77e2ab52bc6aa"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "b2e12615e1222954edf08fbfdee960d9"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "9cabb364b871c90dc8bff3f2765ac339"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "282b3a7225041a2023133bda3c5133ca"
+            },
+            {
+              "start": 1468006400,
+              "end": 1550344990,
+              "md5": "c6eff9dc9709fb5cfcafeb67c5c72a2b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_1_1797506807069.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk21-UHD-WindowsNoEditor.pak",
+          "md5": "868be124e6252bbee6d38361c805a2e6",
+          "size": 533846118
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk21-UHD-WindowsNoEditor.pak",
+          "md5": "3a55107cb074ab7e6672fc7bd4dcb88c",
+          "size": 600242678,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "06b9bc16fb23742a787dead1dfdad654"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "aa77cdcee3e8f78e0433c3c8a5db26cf"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "3e7e12852d20bd15d9c526b663c247aa"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "cb584c116f0edbc3395e3a290acf5de1"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "36da0a944ee6786508c2c836c53ad5c8"
+            },
+            {
+              "start": 524288000,
+              "end": 600242677,
+              "md5": "495ad25736c7bf59b590b0a2b8963784"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_2_1797506807153.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk22-UHD-WindowsNoEditor.pak",
+          "md5": "e72d2532e8c4cbd209ff26fdc6760dcc",
+          "size": 557260726
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk22-UHD-WindowsNoEditor.pak",
+          "md5": "6fa46f5d62efd55ed15c18a740b86a0c",
+          "size": 636929606,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "6f6be1669f361967da59e964cd481bfe"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "a46a3c417742937b43b0d87f9f33c2d1"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "def6d68d6b4ae8ef000738560a02d380"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "47ae1b708b77b5ed76ece0083e44e484"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "353bb87028973aa2aebe2b81a40c2e9b"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "f5edc15b2f6b5ff39dfa568f6fdcc3d3"
+            },
+            {
+              "start": 629145600,
+              "end": 636929605,
+              "md5": "82a245e7018053d09d9a31c738c5ecfb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_3_1797506807233.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk23-UHD-WindowsNoEditor.pak",
+          "md5": "9a8b5ac6bb6ad9381b88876bd5581476",
+          "size": 607736230
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk23-UHD-WindowsNoEditor.pak",
+          "md5": "c4b252e48f8fa46bc709f401c3e96515",
+          "size": 666906934,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "588dc13d70f8ea7858a036bb3edbad50"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "b3c25ca9b37448bb20e7db6f9a28ac3b"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "687c963954156a540d1efec160e1dfc6"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "475f31f0a43c9eba49552656ef3ce359"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "01b076ce7ce7dca3a81e92598a48c81e"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "348c177e089ebf3e1b5be35839e35c75"
+            },
+            {
+              "start": 629145600,
+              "end": 666906933,
+              "md5": "abd9359aef1c7a1b19f81622d5c818bd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_4_1797506807305.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk107-UHD-WindowsNoEditor.pak",
+          "md5": "32da632583dc80fbbe14d8b4231f32a9",
+          "size": 1845191183
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk109-UHD-WindowsNoEditor.pak",
+          "md5": "aa326b940f791fc20518beb1bc6f785b",
+          "size": 818259935
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk26-UHD-WindowsNoEditor.pak",
+          "md5": "162a972f7296e10ccd216cb3e7c56e76",
+          "size": 1651014912
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk26-UHD-WindowsNoEditor.pak",
+          "md5": "81b29fd17b0b9a9925d22fb856a16dc8",
+          "size": 5762632800,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "fb1e3a39359a47d4c4a70a39784cec8f"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "6d713d967d543e65e38d711736d0e4f9"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "a418337a867861be12d5b5f879cdd971"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "b46be3650ff0f9759db39ca7b8945b3a"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "69e40ea789b76d44aacadd83f3666661"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "7c9cd9d61aec173226f2c5ee1a1bc374"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "0800dc8f66257b96ba1a7d1d2c18a879"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "65c7bbb3ed5575ec04962f5258a9b16d"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "aa52a0d39bc2b0293c9e44d3696508c3"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "3c3ab4b4f57c044a64c4bb145918b2c6"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "b7f388c504c49bcab3eb6fae1f94c68b"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "58cca5194367ea4f8b535e52d71bf8e4"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "3888591bc5a152bd6549dc5c85bf6c27"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "fc48f306de1d7d8d8788c60cb3e66e06"
+            },
+            {
+              "start": 1468006400,
+              "end": 1572863999,
+              "md5": "3e39fe9784d8d0043e10dad1009206a1"
+            },
+            {
+              "start": 1572864000,
+              "end": 1677721599,
+              "md5": "f75b0978e17f8436c2e881cc40e5ee85"
+            },
+            {
+              "start": 1677721600,
+              "end": 1782579199,
+              "md5": "f835f6a767bddaeeddeeeae5296335ac"
+            },
+            {
+              "start": 1782579200,
+              "end": 1887436799,
+              "md5": "a6873420c393a024a723ff5eb7196943"
+            },
+            {
+              "start": 1887436800,
+              "end": 1992294399,
+              "md5": "3723a25309f19ce825f9aa7d64a263be"
+            },
+            {
+              "start": 1992294400,
+              "end": 2097151999,
+              "md5": "4bad427cce18b557dc64eaa27da0fe8d"
+            },
+            {
+              "start": 2097152000,
+              "end": 2202009599,
+              "md5": "954e09b364914fbe0e7c9f1fa6fbf22b"
+            },
+            {
+              "start": 2202009600,
+              "end": 2306867199,
+              "md5": "d565f5d7b13c740abbc23fdcf68cb0e6"
+            },
+            {
+              "start": 2306867200,
+              "end": 2411724799,
+              "md5": "a06c2441f4b94cacb55724d5f6aa23cd"
+            },
+            {
+              "start": 2411724800,
+              "end": 2516582399,
+              "md5": "9c96119678ef38d787dbbe6e20064510"
+            },
+            {
+              "start": 2516582400,
+              "end": 2621439999,
+              "md5": "4e931e6831b9d1271c1221532ff08183"
+            },
+            {
+              "start": 2621440000,
+              "end": 2726297599,
+              "md5": "a716b02b0e5f36fc698d8a4b6f5e8510"
+            },
+            {
+              "start": 2726297600,
+              "end": 2831155199,
+              "md5": "679aa9d8cb3d1a47fa93fd9ccac077f1"
+            },
+            {
+              "start": 2831155200,
+              "end": 2936012799,
+              "md5": "4f0996cf13b606f1a4777f3c91f82f78"
+            },
+            {
+              "start": 2936012800,
+              "end": 3040870399,
+              "md5": "639f7be8c43e7d3620d366b5e686eaa3"
+            },
+            {
+              "start": 3040870400,
+              "end": 3145727999,
+              "md5": "f19493eb9a6977372eb089b296ec5afe"
+            },
+            {
+              "start": 3145728000,
+              "end": 3250585599,
+              "md5": "eeb287ba159067f408b46eb379085b72"
+            },
+            {
+              "start": 3250585600,
+              "end": 3355443199,
+              "md5": "28e4955b467385dfe2e91befe27b10ea"
+            },
+            {
+              "start": 3355443200,
+              "end": 3460300799,
+              "md5": "abc1a33db4a70e2b1ab9938479f06d9b"
+            },
+            {
+              "start": 3460300800,
+              "end": 3565158399,
+              "md5": "0266986a18a0f2ac239ef705f81f6755"
+            },
+            {
+              "start": 3565158400,
+              "end": 3670015999,
+              "md5": "3fff9b2cb100700d05f32f9e4e79966e"
+            },
+            {
+              "start": 3670016000,
+              "end": 3774873599,
+              "md5": "31856743cf1aa1628731b68bc9cb724f"
+            },
+            {
+              "start": 3774873600,
+              "end": 3879731199,
+              "md5": "861a535e1cc3f4947bb3cd4d9aa29f5a"
+            },
+            {
+              "start": 3879731200,
+              "end": 3984588799,
+              "md5": "a940097f8ef5f8ee4541422f89aa91c1"
+            },
+            {
+              "start": 3984588800,
+              "end": 4089446399,
+              "md5": "95bf3eb9772b7e84dafeed6c118d2c4f"
+            },
+            {
+              "start": 4089446400,
+              "end": 4194303999,
+              "md5": "9437fd5c18930d140d3f70965d0f4abd"
+            },
+            {
+              "start": 4194304000,
+              "end": 4299161599,
+              "md5": "9fa0b9d0136c0b1da36129e296444abf"
+            },
+            {
+              "start": 4299161600,
+              "end": 4404019199,
+              "md5": "ba9a0979e6aaa9f92d068e6528bb4f3f"
+            },
+            {
+              "start": 4404019200,
+              "end": 4508876799,
+              "md5": "7d392416109f2b5087f0c4bac4a90640"
+            },
+            {
+              "start": 4508876800,
+              "end": 4613734399,
+              "md5": "59477f352cd24589a18b0256ebfed957"
+            },
+            {
+              "start": 4613734400,
+              "end": 4718591999,
+              "md5": "cf1180c68ec7d30f642aeb7dea940457"
+            },
+            {
+              "start": 4718592000,
+              "end": 4823449599,
+              "md5": "945d48c1de5daea141b671dc70ba883a"
+            },
+            {
+              "start": 4823449600,
+              "end": 4928307199,
+              "md5": "babbd435c708844d70f9322a607e836c"
+            },
+            {
+              "start": 4928307200,
+              "end": 5033164799,
+              "md5": "bac72b433dd4de95491fdcf19116fccd"
+            },
+            {
+              "start": 5033164800,
+              "end": 5138022399,
+              "md5": "ad6c8703c134134ef057792427ae3fe6"
+            },
+            {
+              "start": 5138022400,
+              "end": 5242879999,
+              "md5": "14d28e272992d35dd1c33562f8ae6d30"
+            },
+            {
+              "start": 5242880000,
+              "end": 5347737599,
+              "md5": "2ed26ded14a33710df98fbfa8c1637dc"
+            },
+            {
+              "start": 5347737600,
+              "end": 5452595199,
+              "md5": "523bcbb7a4fed129314b1e330f4fa533"
+            },
+            {
+              "start": 5452595200,
+              "end": 5557452799,
+              "md5": "cc2293969018da2d525a8166b0ef2e2f"
+            },
+            {
+              "start": 5557452800,
+              "end": 5662310399,
+              "md5": "2d7f583650b0a96d440c528b0f2efd0f"
+            },
+            {
+              "start": 5662310400,
+              "end": 5762632799,
+              "md5": "3675c8dce3376a8fba84bdefddfbdc22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_5_1797506808717.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk28-UHD-WindowsNoEditor.pak",
+          "md5": "716751e94fb8fbc095eb0ba39877ad3f",
+          "size": 158514680
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk28-UHD-WindowsNoEditor.pak",
+          "md5": "9a6fb04c3eb556ca7ee6125247b0ce20",
+          "size": 158514680,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "79cc23c359f3548af8e222f80b18b155"
+            },
+            {
+              "start": 104857600,
+              "end": 158514679,
+              "md5": "f9e274818a27929e6babc617d927b517"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_6_1797506808721.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk31-UHD-WindowsNoEditor.pak",
+          "md5": "297a2a29e44be9c2091909176d1c124a",
+          "size": 352805039
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk31-UHD-WindowsNoEditor.pak",
+          "md5": "1faa35d06928ba6c3c9deb265f9a44e8",
+          "size": 423584543,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "90396d03cbf085117afe55a950778dd6"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "62953b93dc3c8d92995b91bfa865fbb4"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "dbb13e55ba30d9f373ce95f85dd31506"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "91e5acc42b1848a11da395eded7262df"
+            },
+            {
+              "start": 419430400,
+              "end": 423584542,
+              "md5": "efd4e26ec7dcb913d47a6a345630558c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_7_1797506808813.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk34-UHD-WindowsNoEditor.pak",
+          "md5": "c59f0edc6cc377fb321991a1325a4524",
+          "size": 242914390
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk34-UHD-WindowsNoEditor.pak",
+          "md5": "48dea228041f8871b49d2caae5194c33",
+          "size": 237549318,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "47e1618b71b844996ea503b47396d717"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "4d61e468edce799783ece11358419baa"
+            },
+            {
+              "start": 209715200,
+              "end": 237549317,
+              "md5": "c70bef771a65c9b587769946d6bce8cc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_8_1797506808819.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk39-UHD-WindowsNoEditor.pak",
+          "md5": "98cacd5d43db3ceaf86a6319891762a5",
+          "size": 155728118
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk39-UHD-WindowsNoEditor.pak",
+          "md5": "5fc503823f976ec11f34bcab2eb9d939",
+          "size": 162438806,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "abce6f6dfce168cd2eece19fdf23e5c3"
+            },
+            {
+              "start": 104857600,
+              "end": 162438805,
+              "md5": "00d65880f696943c5e52fbe5b15fea35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_9_1797506808829.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk4-UHD-WindowsNoEditor.pak",
+          "md5": "f64bbd5531edda79629e328244d47c5c",
+          "size": 686883823
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk4-UHD-WindowsNoEditor.pak",
+          "md5": "e301c5050ebadd331103a4726d030b1f",
+          "size": 750738463,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "031d478b013200f04aea78f6f52d7f58"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "4dd7ef480e56db7fdd782311954ff58c"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "ea9bac74c792f174b0b13f200e5dbcad"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "356ce38e184423cf0944d710ae8d8856"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "69df5c069f55b17ab67d2c0833322a55"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "10ad03bfab4ac85851318e07eea54e31"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "0be8e9a7115c5adf7bc1268f708a1686"
+            },
+            {
+              "start": 734003200,
+              "end": 750738462,
+              "md5": "11f89b308f2eaaea42a585581a7daacf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_10_1797506808915.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk40-UHD-WindowsNoEditor.pak",
+          "md5": "5c19d3da4a6e55c58b3d8232bda5b508",
+          "size": 163618847
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk40-UHD-WindowsNoEditor.pak",
+          "md5": "4869d50a911c058a46e6f47b1678b98e",
+          "size": 176512495,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "dd9f988a4f0945e486bbd5f86253900c"
+            },
+            {
+              "start": 104857600,
+              "end": 176512494,
+              "md5": "bdbcc07095f04e36946878bd8f37e3b1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_11_1797506808962.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk41-UHD-WindowsNoEditor.pak",
+          "md5": "16e4f7111e7becd732cb1bd1d5d7a677",
+          "size": 953600687
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk41-UHD-WindowsNoEditor.pak",
+          "md5": "469edaee295c6eacd78f53c7cece1df3",
+          "size": 1014791727,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "1e6c2eebba489eb20e747cb1d4b224ff"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "ecaa61575f944ef722f7cc823030cc4b"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "f142d90e02cfd113f2071d222a1deee7"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "2a801c126b09cd35a1c14b284e6a9c31"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "53cc5fdf63b709cc4f88e0210f04b77b"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "057276ac328ca6aec4d329a69e1ea073"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "fc9e554f5233ad52b52bbbc63fe326fd"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "82cf742477bfb7883c562a784e7d3291"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "9171911d397e3a2a8619dd413b28eb3e"
+            },
+            {
+              "start": 943718400,
+              "end": 1014791726,
+              "md5": "c7ff1645c377951dda2d27782e39bb20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_12_1797506809055.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk42-UHD-WindowsNoEditor.pak",
+          "md5": "d7ef99c2076f31129cce16d946a6236d",
+          "size": 353452399
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk42-UHD-WindowsNoEditor.pak",
+          "md5": "06669c54b4a978c13534fbccdfc5db7f",
+          "size": 353815423,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "85ff4cb29098e954b67a6c8efbee8119"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "445c1bfc79c7e45475d5d1c9bbd2b54b"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "0ffbaf80f318b334ebaf83dd5d0f5a07"
+            },
+            {
+              "start": 314572800,
+              "end": 353815422,
+              "md5": "cffc9378ffdb197cc5e18a09cf96cfe6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_13_1797506809062.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk7-UHD-WindowsNoEditor.pak",
+          "md5": "77c2095bbbe4e05d69c6363c8796b185",
+          "size": 6458502143
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk7-UHD-WindowsNoEditor.pak",
+          "md5": "a4ba8c94edf079275ef2b6321da6c1b0",
+          "size": 7488229871,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "5b679e0c1734b402deb809c743e92da7"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "99daccf7d8a79cb705f999df4a2606b1"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "a9a8249f07700bc07fd82dfe7d30e2d0"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "dbae4b33a877d8b067eb02c813f975e9"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "9ddfb3b11a2f11c06b58d60cba4e6ba4"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "bdcbd8af2cc3567b2f8f14414d5c86ad"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "146ffccd2834bc362356cc136c81304e"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "2dd32f561690f90d3f57ac113bbcf2b4"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "d1319803cc7ce89862cb46f608e3dfed"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "74cbbb065f44b440945a3aa1c24c8f84"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "e70283747670fc31837cef7aa6372e11"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "8de53f439ee38930d0dacbc40206083f"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "271aeafa045cffdb78e2ddccde94f054"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "2b54a10cfd92c8d36465ef670d1602c4"
+            },
+            {
+              "start": 1468006400,
+              "end": 1572863999,
+              "md5": "d7cdf9a57a784a32ac780a5546e6424b"
+            },
+            {
+              "start": 1572864000,
+              "end": 1677721599,
+              "md5": "17bf0dc57fa734d59e8a1e99dfbfb364"
+            },
+            {
+              "start": 1677721600,
+              "end": 1782579199,
+              "md5": "d8572d958cea4357951b3521c3bc8d0a"
+            },
+            {
+              "start": 1782579200,
+              "end": 1887436799,
+              "md5": "85bd263b29bb041499a048bdd568a8c8"
+            },
+            {
+              "start": 1887436800,
+              "end": 1992294399,
+              "md5": "5318035fb3dfe52d91d1f3d69b4657ab"
+            },
+            {
+              "start": 1992294400,
+              "end": 2097151999,
+              "md5": "72584a54324a916925643bfbb2657ab2"
+            },
+            {
+              "start": 2097152000,
+              "end": 2202009599,
+              "md5": "b78b8ab1ea040a50ab5c5af31fbe9c84"
+            },
+            {
+              "start": 2202009600,
+              "end": 2306867199,
+              "md5": "f84c16636fc128f152e81cfa8f82ce2c"
+            },
+            {
+              "start": 2306867200,
+              "end": 2411724799,
+              "md5": "f803b40d2ea798e32e3e6b507a3a9458"
+            },
+            {
+              "start": 2411724800,
+              "end": 2516582399,
+              "md5": "caeb9d03d189ef162aaf07831e21040e"
+            },
+            {
+              "start": 2516582400,
+              "end": 2621439999,
+              "md5": "57bf241fa2106cef87cc9c56e7809f3b"
+            },
+            {
+              "start": 2621440000,
+              "end": 2726297599,
+              "md5": "d4489ca788c727be02968bb66e09d62f"
+            },
+            {
+              "start": 2726297600,
+              "end": 2831155199,
+              "md5": "7e03a650c9d57d61159d940b2c54eb90"
+            },
+            {
+              "start": 2831155200,
+              "end": 2936012799,
+              "md5": "e91592ef6cc8c64450720dfbc9aefdfd"
+            },
+            {
+              "start": 2936012800,
+              "end": 3040870399,
+              "md5": "eb45b56b25c88210a2c1b6c276fe9be9"
+            },
+            {
+              "start": 3040870400,
+              "end": 3145727999,
+              "md5": "ef8793ea13fc04ca5dbc27b9fd378c30"
+            },
+            {
+              "start": 3145728000,
+              "end": 3250585599,
+              "md5": "3d5c494509b0c04345e047484c0c3ed2"
+            },
+            {
+              "start": 3250585600,
+              "end": 3355443199,
+              "md5": "a6c2395e4ca794964e9de22fc732923d"
+            },
+            {
+              "start": 3355443200,
+              "end": 3460300799,
+              "md5": "1dd428323bb8b2ef088cf3c7d3f1a751"
+            },
+            {
+              "start": 3460300800,
+              "end": 3565158399,
+              "md5": "4990edfe1e4e7b84bc6d5019894ad6f5"
+            },
+            {
+              "start": 3565158400,
+              "end": 3670015999,
+              "md5": "0971cbe7243f65d0b3b30361bee3b6f9"
+            },
+            {
+              "start": 3670016000,
+              "end": 3774873599,
+              "md5": "56499adf5230b34bb6f5aafd3d750bc0"
+            },
+            {
+              "start": 3774873600,
+              "end": 3879731199,
+              "md5": "03f78fb83735da673124c10f3e2cfc6c"
+            },
+            {
+              "start": 3879731200,
+              "end": 3984588799,
+              "md5": "4852ff50e5eef9715e4eb260799a7de0"
+            },
+            {
+              "start": 3984588800,
+              "end": 4089446399,
+              "md5": "5695d60c25a1ffdf7cef33c865832277"
+            },
+            {
+              "start": 4089446400,
+              "end": 4194303999,
+              "md5": "ab9e686a5f2cd303f09f3bf350fd028e"
+            },
+            {
+              "start": 4194304000,
+              "end": 4299161599,
+              "md5": "0c17b605cf5b24a5760c5d26b82129ae"
+            },
+            {
+              "start": 4299161600,
+              "end": 4404019199,
+              "md5": "b45da6860afad4c4ce0c3882a786c300"
+            },
+            {
+              "start": 4404019200,
+              "end": 4508876799,
+              "md5": "a11203bf3f368b4efa3f5c848ebdc667"
+            },
+            {
+              "start": 4508876800,
+              "end": 4613734399,
+              "md5": "ba4f8726c724458e34e9285e38529b3a"
+            },
+            {
+              "start": 4613734400,
+              "end": 4718591999,
+              "md5": "466deae37c7d373d4fd04293e2d4dd46"
+            },
+            {
+              "start": 4718592000,
+              "end": 4823449599,
+              "md5": "901176dbfeacdb84d5bd4dd08a4f6b1a"
+            },
+            {
+              "start": 4823449600,
+              "end": 4928307199,
+              "md5": "8f6d4eaefa7f2f4d7bd989b1038adaab"
+            },
+            {
+              "start": 4928307200,
+              "end": 5033164799,
+              "md5": "d70385d7b6ee258bb520e78bea778e93"
+            },
+            {
+              "start": 5033164800,
+              "end": 5138022399,
+              "md5": "6bddca2778dc860c4cafb495fb2d609a"
+            },
+            {
+              "start": 5138022400,
+              "end": 5242879999,
+              "md5": "02d98f29bfae3586c5f3329e5d6f6076"
+            },
+            {
+              "start": 5242880000,
+              "end": 5347737599,
+              "md5": "1cca55760f15291475fa70aeb9497942"
+            },
+            {
+              "start": 5347737600,
+              "end": 5452595199,
+              "md5": "1f72cdfcdf9dfd7043557f6d5648dcba"
+            },
+            {
+              "start": 5452595200,
+              "end": 5557452799,
+              "md5": "4161a7588ba3f1bea5288680b07b7d02"
+            },
+            {
+              "start": 5557452800,
+              "end": 5662310399,
+              "md5": "bceced4f5728e0d70d59cc81eed3fa20"
+            },
+            {
+              "start": 5662310400,
+              "end": 5767167999,
+              "md5": "efd426a8baf88c71bd18903f784b0873"
+            },
+            {
+              "start": 5767168000,
+              "end": 5872025599,
+              "md5": "487db01f878c586cf2010fbe5b329581"
+            },
+            {
+              "start": 5872025600,
+              "end": 5976883199,
+              "md5": "ada175856a48b66ef2dec2920134c442"
+            },
+            {
+              "start": 5976883200,
+              "end": 6081740799,
+              "md5": "5755c42e608a46f11e64276870c7066e"
+            },
+            {
+              "start": 6081740800,
+              "end": 6186598399,
+              "md5": "fd2a245f3419d57d4ac6b064b7b2a612"
+            },
+            {
+              "start": 6186598400,
+              "end": 6291455999,
+              "md5": "af7a69d53bb13007dc20db50825bc5fd"
+            },
+            {
+              "start": 6291456000,
+              "end": 6396313599,
+              "md5": "4e862a96c3da257eac744f2096cd2669"
+            },
+            {
+              "start": 6396313600,
+              "end": 6501171199,
+              "md5": "d32948b02479bc8556550f81a5f62133"
+            },
+            {
+              "start": 6501171200,
+              "end": 6606028799,
+              "md5": "dbc3aab5e2bd3ee3f02647ed635f723f"
+            },
+            {
+              "start": 6606028800,
+              "end": 6710886399,
+              "md5": "c234f27a340b0ff589a3fe2471de6179"
+            },
+            {
+              "start": 6710886400,
+              "end": 6815743999,
+              "md5": "87c66f1cdac76daad492ab647d9d1786"
+            },
+            {
+              "start": 6815744000,
+              "end": 6920601599,
+              "md5": "f7dfe44da56cd66623436f4d54b25810"
+            },
+            {
+              "start": 6920601600,
+              "end": 7025459199,
+              "md5": "3e89d51cb7a2f49588ed78900846b6c1"
+            },
+            {
+              "start": 7025459200,
+              "end": 7130316799,
+              "md5": "bda633bd2a8f993c9c9772eb03cf590f"
+            },
+            {
+              "start": 7130316800,
+              "end": 7235174399,
+              "md5": "2299e2806f17f4d4fe3c8e271e5df841"
+            },
+            {
+              "start": 7235174400,
+              "end": 7340031999,
+              "md5": "fcefa0d119714385b33242f80ba6533e"
+            },
+            {
+              "start": 7340032000,
+              "end": 7444889599,
+              "md5": "3ed05573c46c8529fe6ec6c19abf9270"
+            },
+            {
+              "start": 7444889600,
+              "end": 7488229870,
+              "md5": "801221f9961af936b8dffb06c74e72af"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_14_1797506810151.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk70-UHD-WindowsNoEditor.pak",
+          "md5": "bac881a301643197eccd630aec2df4c3",
+          "size": 30165167935
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk70-UHD-WindowsNoEditor.pak",
+          "md5": "a27828ac80157993c940fdce39805c77",
+          "size": 31101362143,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "59d9c46743673ebef4b1c3f5530937f8"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "f27a0616c781691d245cf505e13151d6"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "4798d15be86d8435fdc20fda8c677b3c"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "7e2161791761b813ae7889893d41d6a3"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "ba36ce03d4b7e393a71e79883e9cb795"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "e6b054dabe78d28fac1c143065853df6"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "80f26f593820b3737b05b6f5b103a6b0"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "2300f4fa241eb5b2e2d30cbde95a842f"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "3c700a0d2e00f39083cec395f0fae972"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "0f53ec7af0946c66cf3eb49e918518dc"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "a0fb5616f75c50b6e91745812452b270"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "3dc6fdc2c4452bf415fde4a08527e328"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "20ccf225e269f61d490a14d27b5ba6a2"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "6e1c920729764e17345e0db880a0fd31"
+            },
+            {
+              "start": 1468006400,
+              "end": 1572863999,
+              "md5": "2915e97fe978f983d1adbcc39b3f4e12"
+            },
+            {
+              "start": 1572864000,
+              "end": 1677721599,
+              "md5": "28426859078a82a49f9c66aa9ac4b8e2"
+            },
+            {
+              "start": 1677721600,
+              "end": 1782579199,
+              "md5": "c2efc4df20ba52763d73bba322805011"
+            },
+            {
+              "start": 1782579200,
+              "end": 1887436799,
+              "md5": "8c0d50c7f83b91e5d61d181c6fcbb024"
+            },
+            {
+              "start": 1887436800,
+              "end": 1992294399,
+              "md5": "41ac599df4eb76d0aa1ba0e940b91a73"
+            },
+            {
+              "start": 1992294400,
+              "end": 2097151999,
+              "md5": "bb6a4696f942608333b5282305fa78b7"
+            },
+            {
+              "start": 2097152000,
+              "end": 2202009599,
+              "md5": "b1b4e5d630418c2edd63b3c179b2bb7b"
+            },
+            {
+              "start": 2202009600,
+              "end": 2306867199,
+              "md5": "107dbba5295161605e368ca629e161ca"
+            },
+            {
+              "start": 2306867200,
+              "end": 2411724799,
+              "md5": "6854f0d50fd8ba3bb5eead0fd6661e12"
+            },
+            {
+              "start": 2411724800,
+              "end": 2516582399,
+              "md5": "4b346402a334862f814b621add8b769d"
+            },
+            {
+              "start": 2516582400,
+              "end": 2621439999,
+              "md5": "f35ae4254e309140fa1259ec31302b62"
+            },
+            {
+              "start": 2621440000,
+              "end": 2726297599,
+              "md5": "84771db2a19ddbdb1ad3118f00e0ca0d"
+            },
+            {
+              "start": 2726297600,
+              "end": 2831155199,
+              "md5": "7a9faed1a4f88dd76f34f251c9bde3e7"
+            },
+            {
+              "start": 2831155200,
+              "end": 2936012799,
+              "md5": "57a87c830293dfea14ad862615476a49"
+            },
+            {
+              "start": 2936012800,
+              "end": 3040870399,
+              "md5": "be4d085658bc3511d3d89e30b9c13770"
+            },
+            {
+              "start": 3040870400,
+              "end": 3145727999,
+              "md5": "611c97b4538329f53d0ce240502f0783"
+            },
+            {
+              "start": 3145728000,
+              "end": 3250585599,
+              "md5": "7c2594d69efc8c91b14339e9d371bbd0"
+            },
+            {
+              "start": 3250585600,
+              "end": 3355443199,
+              "md5": "ea378a376af844a25e17365593c171ee"
+            },
+            {
+              "start": 3355443200,
+              "end": 3460300799,
+              "md5": "6f4017bdee1f9bb33302d8b7aabaab95"
+            },
+            {
+              "start": 3460300800,
+              "end": 3565158399,
+              "md5": "a929e048b1eebceeb017270e4ebc8d4b"
+            },
+            {
+              "start": 3565158400,
+              "end": 3670015999,
+              "md5": "66e64fc20a9b50e662e6b6c37fe528ea"
+            },
+            {
+              "start": 3670016000,
+              "end": 3774873599,
+              "md5": "2fb1d333049487fc713fe9db610bbcc2"
+            },
+            {
+              "start": 3774873600,
+              "end": 3879731199,
+              "md5": "e934e4c61c10f750a08b8d83bee14825"
+            },
+            {
+              "start": 3879731200,
+              "end": 3984588799,
+              "md5": "70a855abe29b4384beaa54f63a0b3fd9"
+            },
+            {
+              "start": 3984588800,
+              "end": 4089446399,
+              "md5": "4f93ab3c312bc9e15bb683227f417b6f"
+            },
+            {
+              "start": 4089446400,
+              "end": 4194303999,
+              "md5": "bb3e79426c641d05056ed8ea5bd2560e"
+            },
+            {
+              "start": 4194304000,
+              "end": 4299161599,
+              "md5": "c3eb06470cfa1b194f9265e07d4f8800"
+            },
+            {
+              "start": 4299161600,
+              "end": 4404019199,
+              "md5": "68c569fd9bca4d53e5a3f4ae005e08df"
+            },
+            {
+              "start": 4404019200,
+              "end": 4508876799,
+              "md5": "267c5312c0866dd6461f4930da518130"
+            },
+            {
+              "start": 4508876800,
+              "end": 4613734399,
+              "md5": "7d8d4c0c6301590866d1f6dbdf16391b"
+            },
+            {
+              "start": 4613734400,
+              "end": 4718591999,
+              "md5": "c13909c998feb5f811f36c26889832da"
+            },
+            {
+              "start": 4718592000,
+              "end": 4823449599,
+              "md5": "a9195a42b16c39aabfee63d950f0cb0c"
+            },
+            {
+              "start": 4823449600,
+              "end": 4928307199,
+              "md5": "594275235bca143e38e8dc771b776c5c"
+            },
+            {
+              "start": 4928307200,
+              "end": 5033164799,
+              "md5": "43afc010812888df9f073c3c8d1b67aa"
+            },
+            {
+              "start": 5033164800,
+              "end": 5138022399,
+              "md5": "be9f643195fbcae320c5240552796fc5"
+            },
+            {
+              "start": 5138022400,
+              "end": 5242879999,
+              "md5": "522160efe654ec356c977cf53bcccd5f"
+            },
+            {
+              "start": 5242880000,
+              "end": 5347737599,
+              "md5": "ff52b76ed940c70669e9609e7ce50f08"
+            },
+            {
+              "start": 5347737600,
+              "end": 5452595199,
+              "md5": "2347ab74154ce57327622d03211c1a85"
+            },
+            {
+              "start": 5452595200,
+              "end": 5557452799,
+              "md5": "97914af69102a097010bf650a389b64d"
+            },
+            {
+              "start": 5557452800,
+              "end": 5662310399,
+              "md5": "c80e67481aa63e84dc46809104c385ff"
+            },
+            {
+              "start": 5662310400,
+              "end": 5767167999,
+              "md5": "271bc0cee8e6d443207a797284fdc49f"
+            },
+            {
+              "start": 5767168000,
+              "end": 5872025599,
+              "md5": "442bf3fd3f667121bdb6a9c98526dad9"
+            },
+            {
+              "start": 5872025600,
+              "end": 5976883199,
+              "md5": "d82efdfe2dfd5632b8a30b2aad535975"
+            },
+            {
+              "start": 5976883200,
+              "end": 6081740799,
+              "md5": "65f995696da4cf6a7f47a946bd3e2c54"
+            },
+            {
+              "start": 6081740800,
+              "end": 6186598399,
+              "md5": "2a77bce70f62262b844d7fbfce7d236d"
+            },
+            {
+              "start": 6186598400,
+              "end": 6291455999,
+              "md5": "1a43ba0f7350c6e6cbf78cba966a5638"
+            },
+            {
+              "start": 6291456000,
+              "end": 6396313599,
+              "md5": "9dccd60b9ff0bd4b9a8b940ef509ec41"
+            },
+            {
+              "start": 6396313600,
+              "end": 6501171199,
+              "md5": "f698009bd4a2f2bd6381c0c7f967469c"
+            },
+            {
+              "start": 6501171200,
+              "end": 6606028799,
+              "md5": "69f596b7c41d0736141660784e1577cf"
+            },
+            {
+              "start": 6606028800,
+              "end": 6710886399,
+              "md5": "59ba4f113dfdc0f1e06f64f6284afb3f"
+            },
+            {
+              "start": 6710886400,
+              "end": 6815743999,
+              "md5": "e325e0682671be6d1bc4d454ef1ecde2"
+            },
+            {
+              "start": 6815744000,
+              "end": 6920601599,
+              "md5": "1291aacb1e42efeb4579a5632554246c"
+            },
+            {
+              "start": 6920601600,
+              "end": 7025459199,
+              "md5": "c0cd484ca2dda92eddb9c8ce3ab2a5e1"
+            },
+            {
+              "start": 7025459200,
+              "end": 7130316799,
+              "md5": "dfdf4da75302546f4247426b68c6c53c"
+            },
+            {
+              "start": 7130316800,
+              "end": 7235174399,
+              "md5": "44944cd767f26038bd3f00e737bbfd79"
+            },
+            {
+              "start": 7235174400,
+              "end": 7340031999,
+              "md5": "29ba81a79a9d92eb01b0f97ded08f258"
+            },
+            {
+              "start": 7340032000,
+              "end": 7444889599,
+              "md5": "1a6f740524ff61f71e075a27f7c4538c"
+            },
+            {
+              "start": 7444889600,
+              "end": 7549747199,
+              "md5": "f48ce9096bea2a8e3ccade75fd7a788d"
+            },
+            {
+              "start": 7549747200,
+              "end": 7654604799,
+              "md5": "fdcc530c86e88d3eade8a2dc16cf50b1"
+            },
+            {
+              "start": 7654604800,
+              "end": 7759462399,
+              "md5": "0801a97c5919bc1814b4420e8d67a3dc"
+            },
+            {
+              "start": 7759462400,
+              "end": 7864319999,
+              "md5": "110c2c08c403ea083ead6a63fe4a2918"
+            },
+            {
+              "start": 7864320000,
+              "end": 7969177599,
+              "md5": "590b25293fb9ea9fc8f660690724307d"
+            },
+            {
+              "start": 7969177600,
+              "end": 8074035199,
+              "md5": "9e07f1660ba31b635526fbd815e6c6f7"
+            },
+            {
+              "start": 8074035200,
+              "end": 8178892799,
+              "md5": "bdbe36c7f065c917e96cd6bd2b1e0699"
+            },
+            {
+              "start": 8178892800,
+              "end": 8283750399,
+              "md5": "e17e345a255c3382d773d8255f4911f9"
+            },
+            {
+              "start": 8283750400,
+              "end": 8388607999,
+              "md5": "f3f2f80b1242857f0d61721e6012823f"
+            },
+            {
+              "start": 8388608000,
+              "end": 8493465599,
+              "md5": "e67526a2a4742f8936b8bb1d66a39da4"
+            },
+            {
+              "start": 8493465600,
+              "end": 8598323199,
+              "md5": "090b3eb7017d6271a98615a62f3f2831"
+            },
+            {
+              "start": 8598323200,
+              "end": 8703180799,
+              "md5": "3f2e3f3f4e7105b5ed22d9f1843bc3e6"
+            },
+            {
+              "start": 8703180800,
+              "end": 8808038399,
+              "md5": "2d6762de0d5f1a9d946d0960612f7c3b"
+            },
+            {
+              "start": 8808038400,
+              "end": 8912895999,
+              "md5": "c7b97620ff4e224898cf47e0738ff9d6"
+            },
+            {
+              "start": 8912896000,
+              "end": 9017753599,
+              "md5": "8ca30cd5c45c4d5a45bf77060881e139"
+            },
+            {
+              "start": 9017753600,
+              "end": 9122611199,
+              "md5": "6a96318a5429fe2f6aea0c7dc0f3d5e9"
+            },
+            {
+              "start": 9122611200,
+              "end": 9227468799,
+              "md5": "e75e5da0bf3a911f462b07582801abbe"
+            },
+            {
+              "start": 9227468800,
+              "end": 9332326399,
+              "md5": "66ca15ef4cc93df83788b33a0f48e8e3"
+            },
+            {
+              "start": 9332326400,
+              "end": 9437183999,
+              "md5": "5d8aeb195205ab3e8fd11fd366edf1b7"
+            },
+            {
+              "start": 9437184000,
+              "end": 9542041599,
+              "md5": "a9802f3622c7c14532ef5d96a6c7faf0"
+            },
+            {
+              "start": 9542041600,
+              "end": 9646899199,
+              "md5": "923865e6ff37d8d4dcc6c5ce030678ec"
+            },
+            {
+              "start": 9646899200,
+              "end": 9751756799,
+              "md5": "463c55cc7a2779ef32c9b2bd2e94e2e3"
+            },
+            {
+              "start": 9751756800,
+              "end": 9856614399,
+              "md5": "69e84784db0502e0fe3d4187ff61092f"
+            },
+            {
+              "start": 9856614400,
+              "end": 9961471999,
+              "md5": "bf85a40f3575948643ec3e4a6cabfef2"
+            },
+            {
+              "start": 9961472000,
+              "end": 10066329599,
+              "md5": "b0342fbe722e93b1761a4c37ac30c70c"
+            },
+            {
+              "start": 10066329600,
+              "end": 10171187199,
+              "md5": "d625cdd8f031c9e5bc88dead3799aa41"
+            },
+            {
+              "start": 10171187200,
+              "end": 10276044799,
+              "md5": "8f185d813104ed69ec550ae3bdd4feaf"
+            },
+            {
+              "start": 10276044800,
+              "end": 10380902399,
+              "md5": "28180326ecc621061398464487c278dc"
+            },
+            {
+              "start": 10380902400,
+              "end": 10485759999,
+              "md5": "93c1379700d9c3e192a0bb5a035c55af"
+            },
+            {
+              "start": 10485760000,
+              "end": 10590617599,
+              "md5": "71626966f50497c8d262922e1b2f9382"
+            },
+            {
+              "start": 10590617600,
+              "end": 10695475199,
+              "md5": "ff894120316164363cc821c79d8312bf"
+            },
+            {
+              "start": 10695475200,
+              "end": 10800332799,
+              "md5": "69316eeabe08f3d32822223864748276"
+            },
+            {
+              "start": 10800332800,
+              "end": 10905190399,
+              "md5": "ee32078441942bd356346601af64f62d"
+            },
+            {
+              "start": 10905190400,
+              "end": 11010047999,
+              "md5": "e4396eadd85ce91d7dd7a2141ab16d91"
+            },
+            {
+              "start": 11010048000,
+              "end": 11114905599,
+              "md5": "e0db4c8c800d93831df179d37d866f98"
+            },
+            {
+              "start": 11114905600,
+              "end": 11219763199,
+              "md5": "fa85e2661f098c676f62ab5e83227298"
+            },
+            {
+              "start": 11219763200,
+              "end": 11324620799,
+              "md5": "221993d0001771bbb9879cabffa56af1"
+            },
+            {
+              "start": 11324620800,
+              "end": 11429478399,
+              "md5": "b0d17293dbc66edc375f043c62255594"
+            },
+            {
+              "start": 11429478400,
+              "end": 11534335999,
+              "md5": "35cbd03ad752fb167dd39e59bc402777"
+            },
+            {
+              "start": 11534336000,
+              "end": 11639193599,
+              "md5": "a5d78a8345436928a6b0ca60b306d4c0"
+            },
+            {
+              "start": 11639193600,
+              "end": 11744051199,
+              "md5": "6969370be49ab79e442d4d857f517c06"
+            },
+            {
+              "start": 11744051200,
+              "end": 11848908799,
+              "md5": "0a3b7486eee7ef64d483d042d30dd939"
+            },
+            {
+              "start": 11848908800,
+              "end": 11953766399,
+              "md5": "07221667d444ee1690ecfe0bbdae0554"
+            },
+            {
+              "start": 11953766400,
+              "end": 12058623999,
+              "md5": "7b3e6b22a7290c9d99d884b6043cb256"
+            },
+            {
+              "start": 12058624000,
+              "end": 12163481599,
+              "md5": "f929293c2aa6070d56cbd21c039b6ff3"
+            },
+            {
+              "start": 12163481600,
+              "end": 12268339199,
+              "md5": "ee5bb8aace2a5130594d79b8b3cf2f5b"
+            },
+            {
+              "start": 12268339200,
+              "end": 12373196799,
+              "md5": "d68ddb00ca7c551cfc76fefefe9906fa"
+            },
+            {
+              "start": 12373196800,
+              "end": 12478054399,
+              "md5": "f92ec16a0865c864fa37182a410e26ec"
+            },
+            {
+              "start": 12478054400,
+              "end": 12582911999,
+              "md5": "d305208d98c2852b5b3f91e9d7a97006"
+            },
+            {
+              "start": 12582912000,
+              "end": 12687769599,
+              "md5": "7b8b27ef126cf5a3a5f2f0df1b527cc3"
+            },
+            {
+              "start": 12687769600,
+              "end": 12792627199,
+              "md5": "7b401313fa267f0a7d61bf947c63660a"
+            },
+            {
+              "start": 12792627200,
+              "end": 12897484799,
+              "md5": "02d8ac79fd3ed86103f98e1c36c1e153"
+            },
+            {
+              "start": 12897484800,
+              "end": 13002342399,
+              "md5": "b043c5b9527eb122cce12e538df3ad7d"
+            },
+            {
+              "start": 13002342400,
+              "end": 13107199999,
+              "md5": "2a3e0de9aff15c4eae7b8b82f9498dc7"
+            },
+            {
+              "start": 13107200000,
+              "end": 13212057599,
+              "md5": "5458893872c3bb702a8bc49cd8f0d372"
+            },
+            {
+              "start": 13212057600,
+              "end": 13316915199,
+              "md5": "a3bf550dccb0ab87a7e34732856b6d08"
+            },
+            {
+              "start": 13316915200,
+              "end": 13421772799,
+              "md5": "b21e3fe92defceff07dee9ba26ef9acf"
+            },
+            {
+              "start": 13421772800,
+              "end": 13526630399,
+              "md5": "ab95276d2efcf4d5070b6bc211009821"
+            },
+            {
+              "start": 13526630400,
+              "end": 13631487999,
+              "md5": "36ab3fbcd2e17a681023ae5fdaad3de3"
+            },
+            {
+              "start": 13631488000,
+              "end": 13736345599,
+              "md5": "ca50f5ca94c0e82e7c72256faf248acf"
+            },
+            {
+              "start": 13736345600,
+              "end": 13841203199,
+              "md5": "abb50e01e59d54d541a2c4f2df7452c0"
+            },
+            {
+              "start": 13841203200,
+              "end": 13946060799,
+              "md5": "e01392563889763c631f01ab20dfc652"
+            },
+            {
+              "start": 13946060800,
+              "end": 14050918399,
+              "md5": "2b68531f1d95fbfb1203798eda47f83e"
+            },
+            {
+              "start": 14050918400,
+              "end": 14155775999,
+              "md5": "af7678352b02d8363a68582ee4f328d8"
+            },
+            {
+              "start": 14155776000,
+              "end": 14260633599,
+              "md5": "d9cc60cb43cd5bbae21a236e0d4467f2"
+            },
+            {
+              "start": 14260633600,
+              "end": 14365491199,
+              "md5": "2f7bd994dd85f7def5141a2f52094de4"
+            },
+            {
+              "start": 14365491200,
+              "end": 14470348799,
+              "md5": "9cd73a68fbf8fdb0b93087c5652742d4"
+            },
+            {
+              "start": 14470348800,
+              "end": 14575206399,
+              "md5": "7fc971c8b4502b86e8fffab8bca1a82c"
+            },
+            {
+              "start": 14575206400,
+              "end": 14680063999,
+              "md5": "5b535c07bf01781d94130904e5c7d54c"
+            },
+            {
+              "start": 14680064000,
+              "end": 14784921599,
+              "md5": "fce290cf4987a677e4c8aadf690a41e7"
+            },
+            {
+              "start": 14784921600,
+              "end": 14889779199,
+              "md5": "c7be197ee4ab742474a3f617020c88f9"
+            },
+            {
+              "start": 14889779200,
+              "end": 14994636799,
+              "md5": "c95805745339f9974a78d9ebfc5619c2"
+            },
+            {
+              "start": 14994636800,
+              "end": 15099494399,
+              "md5": "1c505ac604d9b0f375084c6c2184ef22"
+            },
+            {
+              "start": 15099494400,
+              "end": 15204351999,
+              "md5": "297669cc181c38110ee59f9bb7f18ff5"
+            },
+            {
+              "start": 15204352000,
+              "end": 15309209599,
+              "md5": "58a8e59d2a2362b19ca513c71a8174eb"
+            },
+            {
+              "start": 15309209600,
+              "end": 15414067199,
+              "md5": "b498396a1b65f82c7fc4b71dec7ee2de"
+            },
+            {
+              "start": 15414067200,
+              "end": 15518924799,
+              "md5": "d846f16833f55748fb82a6d19031195f"
+            },
+            {
+              "start": 15518924800,
+              "end": 15623782399,
+              "md5": "b2fc081e300d46ae8ad1f10170cacd00"
+            },
+            {
+              "start": 15623782400,
+              "end": 15728639999,
+              "md5": "45651a8c0eb2e584b419904dcf78354d"
+            },
+            {
+              "start": 15728640000,
+              "end": 15833497599,
+              "md5": "941528c1fa716797540bc62975310f86"
+            },
+            {
+              "start": 15833497600,
+              "end": 15938355199,
+              "md5": "bc5a4e5e9a585bc6b6184210c4c3e4b9"
+            },
+            {
+              "start": 15938355200,
+              "end": 16043212799,
+              "md5": "ff77c4b062828008158f7db506f5aebf"
+            },
+            {
+              "start": 16043212800,
+              "end": 16148070399,
+              "md5": "3d77ae45c4e7b147d27144a63b8b7281"
+            },
+            {
+              "start": 16148070400,
+              "end": 16252927999,
+              "md5": "2ac3d48ec11ff712e39bf84ebac13929"
+            },
+            {
+              "start": 16252928000,
+              "end": 16357785599,
+              "md5": "538ec48ff320c604a98cd7387bf0b194"
+            },
+            {
+              "start": 16357785600,
+              "end": 16462643199,
+              "md5": "6455d033d7cf3c8d91ad144ea830be9d"
+            },
+            {
+              "start": 16462643200,
+              "end": 16567500799,
+              "md5": "3dcd10825a605e6c0e03393635fc4cf9"
+            },
+            {
+              "start": 16567500800,
+              "end": 16672358399,
+              "md5": "0f219e5dc38e12b432981d0f8c9f681d"
+            },
+            {
+              "start": 16672358400,
+              "end": 16777215999,
+              "md5": "b2bf70e3e48309054ed7ef3321ce23be"
+            },
+            {
+              "start": 16777216000,
+              "end": 16882073599,
+              "md5": "377c75069157bd16e4caec75b99abdf1"
+            },
+            {
+              "start": 16882073600,
+              "end": 16986931199,
+              "md5": "548542b1f2ee250045d6d2ff5a4573e9"
+            },
+            {
+              "start": 16986931200,
+              "end": 17091788799,
+              "md5": "d88f5ccbb9e333e023169f9058ba905f"
+            },
+            {
+              "start": 17091788800,
+              "end": 17196646399,
+              "md5": "d28797c67ebc054bf225547ccfe3a132"
+            },
+            {
+              "start": 17196646400,
+              "end": 17301503999,
+              "md5": "01417ba3aadf1d4d1107a91484b64db1"
+            },
+            {
+              "start": 17301504000,
+              "end": 17406361599,
+              "md5": "7b43a3c6ba99b9c26a57dbd66d8d8660"
+            },
+            {
+              "start": 17406361600,
+              "end": 17511219199,
+              "md5": "d9b38a7041887cbc1239e323d28000ba"
+            },
+            {
+              "start": 17511219200,
+              "end": 17616076799,
+              "md5": "813ad02eae0497bb10805cea296b67e1"
+            },
+            {
+              "start": 17616076800,
+              "end": 17720934399,
+              "md5": "c13bbd267d10c25265c768c572ce2828"
+            },
+            {
+              "start": 17720934400,
+              "end": 17825791999,
+              "md5": "877855b07d95e3a91ca19b2de6dc3575"
+            },
+            {
+              "start": 17825792000,
+              "end": 17930649599,
+              "md5": "3e3cc3d88d464c25ba3b49e66a89e6f4"
+            },
+            {
+              "start": 17930649600,
+              "end": 18035507199,
+              "md5": "47794738bc3393aea2126f1537ffd4b7"
+            },
+            {
+              "start": 18035507200,
+              "end": 18140364799,
+              "md5": "5fe5ed98d0e00fa3a67f15fe086aa77d"
+            },
+            {
+              "start": 18140364800,
+              "end": 18245222399,
+              "md5": "2b80995ac59c6c814d1e694a64213225"
+            },
+            {
+              "start": 18245222400,
+              "end": 18350079999,
+              "md5": "ec4bf4ff9c55e0cc1f21786e35cbc7c4"
+            },
+            {
+              "start": 18350080000,
+              "end": 18454937599,
+              "md5": "45503e2c300a448cc3a1a3a41f50a3fc"
+            },
+            {
+              "start": 18454937600,
+              "end": 18559795199,
+              "md5": "3cd05851dcbdb1d476d72156fd766c0c"
+            },
+            {
+              "start": 18559795200,
+              "end": 18664652799,
+              "md5": "6de5ac12f1a3842f52a6083f3d81615c"
+            },
+            {
+              "start": 18664652800,
+              "end": 18769510399,
+              "md5": "ecd4156524e289b18ae34e6c79bd8b49"
+            },
+            {
+              "start": 18769510400,
+              "end": 18874367999,
+              "md5": "5c750787e8e539974fea859164cd99ef"
+            },
+            {
+              "start": 18874368000,
+              "end": 18979225599,
+              "md5": "e274bb8d83fda7e95f4c146ba83b52d3"
+            },
+            {
+              "start": 18979225600,
+              "end": 19084083199,
+              "md5": "33ccfbd558160cce8e9d2375fa7fb08c"
+            },
+            {
+              "start": 19084083200,
+              "end": 19188940799,
+              "md5": "725be9722b08429d8ddfc0a4354fc434"
+            },
+            {
+              "start": 19188940800,
+              "end": 19293798399,
+              "md5": "370df3ae75ee7393839c78883141c68b"
+            },
+            {
+              "start": 19293798400,
+              "end": 19398655999,
+              "md5": "409b30c42464eaa4baeec1e1c22813fa"
+            },
+            {
+              "start": 19398656000,
+              "end": 19503513599,
+              "md5": "9732a946c56eb8a95e0eb62757edc27d"
+            },
+            {
+              "start": 19503513600,
+              "end": 19608371199,
+              "md5": "f6c21878bd76cd89a2878ced4bfa05bd"
+            },
+            {
+              "start": 19608371200,
+              "end": 19713228799,
+              "md5": "b69781d61babf981aad36f48dbdf8bbd"
+            },
+            {
+              "start": 19713228800,
+              "end": 19818086399,
+              "md5": "7b88ec27f09ca1044f8575308a03fdbd"
+            },
+            {
+              "start": 19818086400,
+              "end": 19922943999,
+              "md5": "a7f0760c415edeb9407fca910eca98d8"
+            },
+            {
+              "start": 19922944000,
+              "end": 20027801599,
+              "md5": "a7401938d83f817a73b1d5aa59508aad"
+            },
+            {
+              "start": 20027801600,
+              "end": 20132659199,
+              "md5": "141dd8f9b4522b992d1b5e6cd3acefa4"
+            },
+            {
+              "start": 20132659200,
+              "end": 20237516799,
+              "md5": "ed99ddd180c31ec6355fe427fb5a5e94"
+            },
+            {
+              "start": 20237516800,
+              "end": 20342374399,
+              "md5": "61732d7cd0796575c9f4c064758af798"
+            },
+            {
+              "start": 20342374400,
+              "end": 20447231999,
+              "md5": "b9a6347297f875952390bf117b7d6833"
+            },
+            {
+              "start": 20447232000,
+              "end": 20552089599,
+              "md5": "1df590e62b14738212b056cbe94499ea"
+            },
+            {
+              "start": 20552089600,
+              "end": 20656947199,
+              "md5": "719dc2193c8f8837b347657123ba1795"
+            },
+            {
+              "start": 20656947200,
+              "end": 20761804799,
+              "md5": "98325af36c117321175e029a47959953"
+            },
+            {
+              "start": 20761804800,
+              "end": 20866662399,
+              "md5": "0f924af303ec7355701b1af422de86ce"
+            },
+            {
+              "start": 20866662400,
+              "end": 20971519999,
+              "md5": "58ca3c3890ad5db1a40cfc4dc79ef83c"
+            },
+            {
+              "start": 20971520000,
+              "end": 21076377599,
+              "md5": "eacd8d9518e49215cbe22d8a585fae0a"
+            },
+            {
+              "start": 21076377600,
+              "end": 21181235199,
+              "md5": "7cd7fdd569da4a0ee6d75b63f940260d"
+            },
+            {
+              "start": 21181235200,
+              "end": 21286092799,
+              "md5": "199a780adba5403e4b959da8d5a99b4e"
+            },
+            {
+              "start": 21286092800,
+              "end": 21390950399,
+              "md5": "87c1b89259e054fc632a13139d0ad0ec"
+            },
+            {
+              "start": 21390950400,
+              "end": 21495807999,
+              "md5": "d6dd4722f875861e8d2093bd768aaaed"
+            },
+            {
+              "start": 21495808000,
+              "end": 21600665599,
+              "md5": "3e5c4cfe8d8bfa158c18b8ea9bb56ba4"
+            },
+            {
+              "start": 21600665600,
+              "end": 21705523199,
+              "md5": "816bb6b1adbbd701b33c2a4309e926e3"
+            },
+            {
+              "start": 21705523200,
+              "end": 21810380799,
+              "md5": "4579d8c400c91bad96b728b496273ed3"
+            },
+            {
+              "start": 21810380800,
+              "end": 21915238399,
+              "md5": "e70717ffd27b1660be1ff554f10af58e"
+            },
+            {
+              "start": 21915238400,
+              "end": 22020095999,
+              "md5": "bfcac6dbc229bb1ebacde1bd8efdc58d"
+            },
+            {
+              "start": 22020096000,
+              "end": 22124953599,
+              "md5": "c276ad63e84468d05bd971a2f94da152"
+            },
+            {
+              "start": 22124953600,
+              "end": 22229811199,
+              "md5": "f4e535671465e167624fbc5f75eaa71b"
+            },
+            {
+              "start": 22229811200,
+              "end": 22334668799,
+              "md5": "dfe3379c2333b32c800f668b6fd67d9d"
+            },
+            {
+              "start": 22334668800,
+              "end": 22439526399,
+              "md5": "a795d28722d48e725c63b7bad25ac4f5"
+            },
+            {
+              "start": 22439526400,
+              "end": 22544383999,
+              "md5": "bf511c408053471008bd355c10d3725d"
+            },
+            {
+              "start": 22544384000,
+              "end": 22649241599,
+              "md5": "86aaaae3e63e8a68b27862e364e04605"
+            },
+            {
+              "start": 22649241600,
+              "end": 22754099199,
+              "md5": "db1cc10523021b1d26d0764f20c7dda1"
+            },
+            {
+              "start": 22754099200,
+              "end": 22858956799,
+              "md5": "1e6dec5b403d2b1abfdb1cfa1474f223"
+            },
+            {
+              "start": 22858956800,
+              "end": 22963814399,
+              "md5": "e777400baf0cc42057feff8551cec149"
+            },
+            {
+              "start": 22963814400,
+              "end": 23068671999,
+              "md5": "941aa63845f3c411b982020557c9407b"
+            },
+            {
+              "start": 23068672000,
+              "end": 23173529599,
+              "md5": "615d248eb76568948244426fbf5b73fb"
+            },
+            {
+              "start": 23173529600,
+              "end": 23278387199,
+              "md5": "19ed8659edad2de62a428e3c0feac821"
+            },
+            {
+              "start": 23278387200,
+              "end": 23383244799,
+              "md5": "eafe0906bb4017701ea35ad3ae535f5a"
+            },
+            {
+              "start": 23383244800,
+              "end": 23488102399,
+              "md5": "10bd506d40349959d408ec4749466624"
+            },
+            {
+              "start": 23488102400,
+              "end": 23592959999,
+              "md5": "6be6e5641614dff1469f90489dc182d0"
+            },
+            {
+              "start": 23592960000,
+              "end": 23697817599,
+              "md5": "6d235262f7ac871a3f63c974de1c6d6d"
+            },
+            {
+              "start": 23697817600,
+              "end": 23802675199,
+              "md5": "2f4c5025bde5df7037c32bb261960fb3"
+            },
+            {
+              "start": 23802675200,
+              "end": 23907532799,
+              "md5": "efea290292ff4cfada4eff41b2eba473"
+            },
+            {
+              "start": 23907532800,
+              "end": 24012390399,
+              "md5": "e36fd8d82926b5deb23e9082b7d27ab3"
+            },
+            {
+              "start": 24012390400,
+              "end": 24117247999,
+              "md5": "ee2386c3e186158ff7440b712c1f86f8"
+            },
+            {
+              "start": 24117248000,
+              "end": 24222105599,
+              "md5": "c43dbcb2ef07df6fb07e51a2bc969314"
+            },
+            {
+              "start": 24222105600,
+              "end": 24326963199,
+              "md5": "2aa60c9690256a27d56adc1549e34bb9"
+            },
+            {
+              "start": 24326963200,
+              "end": 24431820799,
+              "md5": "2d9e0ae781f43da5bbfe453fcbfa8769"
+            },
+            {
+              "start": 24431820800,
+              "end": 24536678399,
+              "md5": "085a91c364fa6cf3a019ae189173d3c1"
+            },
+            {
+              "start": 24536678400,
+              "end": 24641535999,
+              "md5": "8249ac9942f7a0f964d6a53500e7fb2f"
+            },
+            {
+              "start": 24641536000,
+              "end": 24746393599,
+              "md5": "0510598009358d7c768c156a0958e182"
+            },
+            {
+              "start": 24746393600,
+              "end": 24851251199,
+              "md5": "05a334ad0c50638b695759e2631fc839"
+            },
+            {
+              "start": 24851251200,
+              "end": 24956108799,
+              "md5": "affa5210aa6001f4ed6985c407dcd1b8"
+            },
+            {
+              "start": 24956108800,
+              "end": 25060966399,
+              "md5": "8cd4ceb046b552ea446a9ba26441c243"
+            },
+            {
+              "start": 25060966400,
+              "end": 25165823999,
+              "md5": "4fd62dc01868c453ea7fe0504f554aa7"
+            },
+            {
+              "start": 25165824000,
+              "end": 25270681599,
+              "md5": "7bf2fa83680f11647e035d5e6adadd00"
+            },
+            {
+              "start": 25270681600,
+              "end": 25375539199,
+              "md5": "76be4ad9d8a9cae4619d466bb3b0e7ae"
+            },
+            {
+              "start": 25375539200,
+              "end": 25480396799,
+              "md5": "3cbf072ce91ca135bbcc4e7dad3a3026"
+            },
+            {
+              "start": 25480396800,
+              "end": 25585254399,
+              "md5": "d8abbc2ac5ac4555569757776661e44d"
+            },
+            {
+              "start": 25585254400,
+              "end": 25690111999,
+              "md5": "6e5fc78f65324bf229edb468a2e4e4cf"
+            },
+            {
+              "start": 25690112000,
+              "end": 25794969599,
+              "md5": "90517d26d5107d90a6a3944fcdbd477d"
+            },
+            {
+              "start": 25794969600,
+              "end": 25899827199,
+              "md5": "50242f34de4adeb8cffe76b2ec299bfe"
+            },
+            {
+              "start": 25899827200,
+              "end": 26004684799,
+              "md5": "0622a7257344f4d860c7aaa25b68f625"
+            },
+            {
+              "start": 26004684800,
+              "end": 26109542399,
+              "md5": "36b907d1af32305ef1bb6f90b756bf39"
+            },
+            {
+              "start": 26109542400,
+              "end": 26214399999,
+              "md5": "10bf0f6de0d4660f063865230117c5c2"
+            },
+            {
+              "start": 26214400000,
+              "end": 26319257599,
+              "md5": "faad2e2de351a4768c6d977cf8d972af"
+            },
+            {
+              "start": 26319257600,
+              "end": 26424115199,
+              "md5": "12fb4b8dd52cc16690640f6229b9f532"
+            },
+            {
+              "start": 26424115200,
+              "end": 26528972799,
+              "md5": "5e008573aa62ecc30b4cb6a6afb8f422"
+            },
+            {
+              "start": 26528972800,
+              "end": 26633830399,
+              "md5": "68865c730a55f32c2ab0d3170183fb82"
+            },
+            {
+              "start": 26633830400,
+              "end": 26738687999,
+              "md5": "08ae8a62cdc64c42bcf85b8a59197698"
+            },
+            {
+              "start": 26738688000,
+              "end": 26843545599,
+              "md5": "7b0647d265a4fd59ee9b6e7d7db30f11"
+            },
+            {
+              "start": 26843545600,
+              "end": 26948403199,
+              "md5": "7deb7812bf72983127cfc6774dcc8e14"
+            },
+            {
+              "start": 26948403200,
+              "end": 27053260799,
+              "md5": "16380462fb0953e5d8b868c25e03090f"
+            },
+            {
+              "start": 27053260800,
+              "end": 27158118399,
+              "md5": "e69754f685683922315c32385fc745a6"
+            },
+            {
+              "start": 27158118400,
+              "end": 27262975999,
+              "md5": "de99b7865f3587aa79e12f249d7c6035"
+            },
+            {
+              "start": 27262976000,
+              "end": 27367833599,
+              "md5": "95bee4f9f2c56593d7e5ed7b7542ff39"
+            },
+            {
+              "start": 27367833600,
+              "end": 27472691199,
+              "md5": "2990809a3ed2da458aacd6df6583a035"
+            },
+            {
+              "start": 27472691200,
+              "end": 27577548799,
+              "md5": "508d553a28e67d43905e5e945f9b7673"
+            },
+            {
+              "start": 27577548800,
+              "end": 27682406399,
+              "md5": "96babf0009163207d93f75e6999f8a85"
+            },
+            {
+              "start": 27682406400,
+              "end": 27787263999,
+              "md5": "a4f6cb5a7cb37bc538b94fe655fadd3f"
+            },
+            {
+              "start": 27787264000,
+              "end": 27892121599,
+              "md5": "f3e59374e9b8f7bf331b48b884c28316"
+            },
+            {
+              "start": 27892121600,
+              "end": 27996979199,
+              "md5": "61f122d750ded03b87a975fa7f298090"
+            },
+            {
+              "start": 27996979200,
+              "end": 28101836799,
+              "md5": "aa3d4113b617bb361c029aa97d77402f"
+            },
+            {
+              "start": 28101836800,
+              "end": 28206694399,
+              "md5": "028e6520ba06aeade9963ca0ab700d85"
+            },
+            {
+              "start": 28206694400,
+              "end": 28311551999,
+              "md5": "b1e3ee59bb55d1bc506ab8c9b77b6cbb"
+            },
+            {
+              "start": 28311552000,
+              "end": 28416409599,
+              "md5": "53ef8d61db4f50e1f5034f53e080d10b"
+            },
+            {
+              "start": 28416409600,
+              "end": 28521267199,
+              "md5": "b4c99dfc83e8ffaabece454d82a93a5c"
+            },
+            {
+              "start": 28521267200,
+              "end": 28626124799,
+              "md5": "bcb4f4cec1f64f084a4c727fc7f6f2d0"
+            },
+            {
+              "start": 28626124800,
+              "end": 28730982399,
+              "md5": "2ee743eb7dba3121cd39f876f6688796"
+            },
+            {
+              "start": 28730982400,
+              "end": 28835839999,
+              "md5": "d89017b2bebfc8109ac0827e03ec287e"
+            },
+            {
+              "start": 28835840000,
+              "end": 28940697599,
+              "md5": "1d8bc90ec4950e43108d2d54f7e9cdde"
+            },
+            {
+              "start": 28940697600,
+              "end": 29045555199,
+              "md5": "e0e68f839814b53549f504049e986b06"
+            },
+            {
+              "start": 29045555200,
+              "end": 29150412799,
+              "md5": "1542b2199ebce48ddc2d40f85b8dec9d"
+            },
+            {
+              "start": 29150412800,
+              "end": 29255270399,
+              "md5": "149b5ca731451f00c93bed12b88a11b1"
+            },
+            {
+              "start": 29255270400,
+              "end": 29360127999,
+              "md5": "757687acc0195004c26c917410ea40f8"
+            },
+            {
+              "start": 29360128000,
+              "end": 29464985599,
+              "md5": "73c6d3f4ddb04e6932a22e146fdd3e71"
+            },
+            {
+              "start": 29464985600,
+              "end": 29569843199,
+              "md5": "f5475443df1d9d5e432831b0ff2e4e8b"
+            },
+            {
+              "start": 29569843200,
+              "end": 29674700799,
+              "md5": "8a686908c3f4a19f8c0c7b7f4f809339"
+            },
+            {
+              "start": 29674700800,
+              "end": 29779558399,
+              "md5": "794fcf8b8cba07b6d2afd62b6caf83d2"
+            },
+            {
+              "start": 29779558400,
+              "end": 29884415999,
+              "md5": "5efc5ae73135cfe6000f3b7a8bd1c277"
+            },
+            {
+              "start": 29884416000,
+              "end": 29989273599,
+              "md5": "1d6c76ffd8c664590e4b509c3151e9b5"
+            },
+            {
+              "start": 29989273600,
+              "end": 30094131199,
+              "md5": "974122ff9460acaf909198eebddbab9a"
+            },
+            {
+              "start": 30094131200,
+              "end": 30198988799,
+              "md5": "f07afd0e92ce75a0588a3454e345cdd8"
+            },
+            {
+              "start": 30198988800,
+              "end": 30303846399,
+              "md5": "cf64c211857810b6e8f1a58b09fd3d39"
+            },
+            {
+              "start": 30303846400,
+              "end": 30408703999,
+              "md5": "7f2da8246a3e5f8e30311d925241e312"
+            },
+            {
+              "start": 30408704000,
+              "end": 30513561599,
+              "md5": "835aefbf37bde324e2663cacea8bc3fc"
+            },
+            {
+              "start": 30513561600,
+              "end": 30618419199,
+              "md5": "de949fdc76428deff7c951d84742e7c7"
+            },
+            {
+              "start": 30618419200,
+              "end": 30723276799,
+              "md5": "85323fe55900949d5d798eb4a3cb3a48"
+            },
+            {
+              "start": 30723276800,
+              "end": 30828134399,
+              "md5": "5188e05b1c4bc10cc9a39b8b0cc67c88"
+            },
+            {
+              "start": 30828134400,
+              "end": 30932991999,
+              "md5": "8209ca78694f392375d22c67cde26e7c"
+            },
+            {
+              "start": 30932992000,
+              "end": 31037849599,
+              "md5": "9b23e6ab65bfb3548cc8065664b42823"
+            },
+            {
+              "start": 31037849600,
+              "end": 31101362142,
+              "md5": "5a6287fb5357277f7468b439aa0f7e0c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_15_1797506812785.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk101-UHD-WindowsNoEditor.sig",
+          "md5": "6f2c25ec3a771ee27518758d3f7771fb",
+          "size": 30508
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk102-UHD-WindowsNoEditor.pak",
+          "md5": "cbcda4d85750d9cfc68ccefce9b82cf4",
+          "size": 39641839
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk102-UHD-WindowsNoEditor.sig",
+          "md5": "24304527d7d848f97876cb5c8cecdf8c",
+          "size": 2948
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk103-UHD-WindowsNoEditor.sig",
+          "md5": "ef2112215d9ccad84ef7128d5b858c71",
+          "size": 23780
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk104-UHD-WindowsNoEditor.pak",
+          "md5": "03f027a4e9e5b5ccedfc7486ab9ef8f2",
+          "size": 29179775
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk104-UHD-WindowsNoEditor.sig",
+          "md5": "c8db20b7b09e69e2e09b78e06f62a2b8",
+          "size": 2312
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk105-UHD-WindowsNoEditor.pak",
+          "md5": "23d3c4a36a76c5053834a71e494892ff",
+          "size": 61565183
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk105-UHD-WindowsNoEditor.sig",
+          "md5": "4e3900a6d6bc744e6411002ee45ccccb",
+          "size": 4288
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk106-UHD-WindowsNoEditor.pak",
+          "md5": "b6fad4a8fa3e7eb74dcc487e9109a298",
+          "size": 7426719
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk106-UHD-WindowsNoEditor.sig",
+          "md5": "e4f4fe00452d4daa5ab2b51fd8bd6db7",
+          "size": 984
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk107-UHD-WindowsNoEditor.sig",
+          "md5": "eeff5e396d37d74d0d7dd672e7990bc2",
+          "size": 113152
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk108-UHD-WindowsNoEditor.pak",
+          "md5": "9d36efee8772eab2009b43d67e2df776",
+          "size": 17500751
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk108-UHD-WindowsNoEditor.sig",
+          "md5": "e98f6a796c95e789b15682699174308e",
+          "size": 1600
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk109-UHD-WindowsNoEditor.sig",
+          "md5": "c3dcf82bda11e9bb43b04596014f87d3",
+          "size": 50472
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk110-UHD-WindowsNoEditor.pak",
+          "md5": "d2841d76fc2cf189c9e5884bf002cb38",
+          "size": 67665439
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk110-UHD-WindowsNoEditor.sig",
+          "md5": "b11a83eab01a10b83a90c9eb414585d9",
+          "size": 4660
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk111-UHD-WindowsNoEditor.sig",
+          "md5": "207fb0d8e7fe779540a91fad53a674f9",
+          "size": 53652
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk112-UHD-WindowsNoEditor.sig",
+          "md5": "6cfaee496cf7735df059a87cc120c9df",
+          "size": 22212
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk113-UHD-WindowsNoEditor.pak",
+          "md5": "c05b2e5b437230314c30a2c5fad31f05",
+          "size": 79654607
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk113-UHD-WindowsNoEditor.sig",
+          "md5": "b6238a04193638afffda4ee429d1ca89",
+          "size": 5392
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk114-UHD-WindowsNoEditor.sig",
+          "md5": "7b2f4022a85216608f763b24f1e83630",
+          "size": 8672
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk20-UHD-WindowsNoEditor.sig",
+          "md5": "5f8172a48aa0b21ed9c567355e5b1783",
+          "size": 86244
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk21-UHD-WindowsNoEditor.sig",
+          "md5": "7dbd329224c0d34004b89325a9b3a8a9",
+          "size": 33112
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk22-UHD-WindowsNoEditor.sig",
+          "md5": "46d76e58aab87d4b79767b8c17352623",
+          "size": 34544
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk23-UHD-WindowsNoEditor.sig",
+          "md5": "d94d4b06adae19fdf2c4c6ff04e8932f",
+          "size": 37624
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk26-UHD-WindowsNoEditor.sig",
+          "md5": "5297c038eabc707da065f1bdfcb5bdca",
+          "size": 101300
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk27-UHD-WindowsNoEditor.pak",
+          "md5": "9ef35684dd95848f67cee3bc01ccd216",
+          "size": 9616855
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk27-UHD-WindowsNoEditor.sig",
+          "md5": "986697516e3fd923d5295455ff80e3e3",
+          "size": 1116
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk28-UHD-WindowsNoEditor.sig",
+          "md5": "235097673af4e8a9a6e669fb1008c141",
+          "size": 10204
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk31-UHD-WindowsNoEditor.sig",
+          "md5": "09586f5011758db9e0b21f45998c7e67",
+          "size": 22064
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk32-UHD-WindowsNoEditor.pak",
+          "md5": "fb4a1240e8164f9ff2e3ae44704f4e85",
+          "size": 16330863
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk32-UHD-WindowsNoEditor.sig",
+          "md5": "643c3eaf2cffdd03119491b884f716e1",
+          "size": 1528
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk33-UHD-WindowsNoEditor.pak",
+          "md5": "ca33defd0e50930354eab4610f1bf81f",
+          "size": 50958502
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk33-UHD-WindowsNoEditor.sig",
+          "md5": "b297c98e3a1c85710100072fbe6d28b4",
+          "size": 3640
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk34-UHD-WindowsNoEditor.sig",
+          "md5": "f97664defc305b20cb2991dec3c238d9",
+          "size": 15356
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk35-UHD-WindowsNoEditor.pak",
+          "md5": "fd7c6b359b0c82944e29477eec029f96",
+          "size": 36695030
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk35-UHD-WindowsNoEditor.sig",
+          "md5": "5aae166f612ffd129d663c44f14052b7",
+          "size": 2768
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk36-UHD-WindowsNoEditor.pak",
+          "md5": "dfab4f9741d22fef2ea18f86f141fcdd",
+          "size": 81814742
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk36-UHD-WindowsNoEditor.sig",
+          "md5": "c0a2b1e5d89fe3c637d53d3712ae13f1",
+          "size": 5524
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk37-UHD-WindowsNoEditor.pak",
+          "md5": "0905d70cf2db575c42cf945505204c98",
+          "size": 248758
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk37-UHD-WindowsNoEditor.sig",
+          "md5": "f8bdf5a1fee2d243515069f7e03eb712",
+          "size": 544
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk39-UHD-WindowsNoEditor.sig",
+          "md5": "3312efac0519c65077a819adadae7271",
+          "size": 10036
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk4-UHD-WindowsNoEditor.sig",
+          "md5": "f36ed9563792e8de1d1415c92e61ebd4",
+          "size": 42456
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk40-UHD-WindowsNoEditor.sig",
+          "md5": "ea961af1b6189f97b4559c52a84e0582",
+          "size": 10516
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk41-UHD-WindowsNoEditor.sig",
+          "md5": "058cbe9d5bf730b37309be98eb8e24ab",
+          "size": 58732
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk42-UHD-WindowsNoEditor.sig",
+          "md5": "eb5d0e96e8e7c381327dfff52c4b95ba",
+          "size": 22104
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk5-UHD-WindowsNoEditor.pak",
+          "md5": "b0c8468d448ddd4ec4e6d4ef5ec44540",
+          "size": 82605007
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk5-UHD-WindowsNoEditor.sig",
+          "md5": "785acc164a7a4a7702c9b6a5581e5a6e",
+          "size": 5572
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk58-UHD-WindowsNoEditor.pak",
+          "md5": "27b56f2415626fb1906fc8e2add7b062",
+          "size": 97675574
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk58-UHD-WindowsNoEditor.sig",
+          "md5": "6ee82734cc6113b48bcdc06e43d07ffe",
+          "size": 6492
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk7-UHD-WindowsNoEditor.sig",
+          "md5": "adf8a77043b2f182e20cb90bf75869ef",
+          "size": 394724
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk70-UHD-WindowsNoEditor.sig",
+          "md5": "27ea8ba218062d7421f436000e4e6bd5",
+          "size": 1841664
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk8-UHD-WindowsNoEditor.sig",
+          "md5": "285e5bea803e60bd67114b662dec6890",
+          "size": 28160
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk9-UHD-WindowsNoEditor.pak",
+          "md5": "aec8b242d1bb941015def51510954afd",
+          "size": 71686511
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk9-UHD-WindowsNoEditor.sig",
+          "md5": "045b841b01b898d87f7249b4d48d98ae",
+          "size": 4904
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Content/UHD/pakchunk101-UHD-WindowsNoEditor.sig",
+          "md5": "933093a70ad36019f220f0256bee3972",
+          "size": 33904
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk102-UHD-WindowsNoEditor.pak",
+          "md5": "3b0eb5134e4781e57deb862a871973c4",
+          "size": 2716463
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk102-UHD-WindowsNoEditor.sig",
+          "md5": "2c12682483326f703d9db79ffd31fe15",
+          "size": 696
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk20-UHD-WindowsNoEditor.sig",
+          "md5": "8dfd8c7f28f1675abd3e960922acc37e",
+          "size": 95156
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk21-UHD-WindowsNoEditor.sig",
+          "md5": "09b8688fb07fbe5c950af4a550e297d7",
+          "size": 37164
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk22-UHD-WindowsNoEditor.sig",
+          "md5": "f863db0b4fe10a67646a5d4682c0eaa1",
+          "size": 39404
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk23-UHD-WindowsNoEditor.sig",
+          "md5": "3f1d3d8cec0ed150a77ea13d0e6fb823",
+          "size": 41236
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk26-UHD-WindowsNoEditor.sig",
+          "md5": "5b7ab8f2faa5da75fded884f5de856c6",
+          "size": 352252
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk27-UHD-WindowsNoEditor.pak",
+          "md5": "88be68fa8b78ec772cfbb8e27a5a3416",
+          "size": 9616855
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk27-UHD-WindowsNoEditor.sig",
+          "md5": "1dfe8f55cfec59f93c3f3f42e28c85bf",
+          "size": 1116
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk28-UHD-WindowsNoEditor.sig",
+          "md5": "6aabfa6bf0f98eb9c5fe53a4ab7ee20e",
+          "size": 10204
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk31-UHD-WindowsNoEditor.sig",
+          "md5": "d7f08078f6aaf99728ce884ea20720ff",
+          "size": 26384
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk32-UHD-WindowsNoEditor.pak",
+          "md5": "ae748ef39e293da701f51958ca378899",
+          "size": 16330847
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk32-UHD-WindowsNoEditor.sig",
+          "md5": "6bc6b3aac26f8a0a61371e277a8f9ff6",
+          "size": 1528
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk33-UHD-WindowsNoEditor.pak",
+          "md5": "41e670997320fbd794283ad1c1fabc9c",
+          "size": 50958502
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk33-UHD-WindowsNoEditor.sig",
+          "md5": "f7b2daa52e267886f5c0876eb8180881",
+          "size": 3640
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk34-UHD-WindowsNoEditor.sig",
+          "md5": "393eabe4deb6eec859cd76bb955e721b",
+          "size": 15028
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk35-UHD-WindowsNoEditor.pak",
+          "md5": "b429f79a14124b0525d12eae968fb07a",
+          "size": 36695030
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk35-UHD-WindowsNoEditor.sig",
+          "md5": "8a125d40b61ba91636d5038cfbfc10d1",
+          "size": 2768
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk36-UHD-WindowsNoEditor.pak",
+          "md5": "08e4a551e1083c880b5dd81e6f835386",
+          "size": 80732742
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk36-UHD-WindowsNoEditor.sig",
+          "md5": "4d558aefd9e5fee9f63996849a50cdab",
+          "size": 5456
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk37-UHD-WindowsNoEditor.pak",
+          "md5": "eb7d1837f55346b5c3307bf43ee28211",
+          "size": 104744
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk37-UHD-WindowsNoEditor.sig",
+          "md5": "c63f00153d471531302d020d087351e7",
+          "size": 536
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk39-UHD-WindowsNoEditor.sig",
+          "md5": "e295ec79d55fb3f90e0e4004205b274c",
+          "size": 10444
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk4-UHD-WindowsNoEditor.sig",
+          "md5": "e44c6b4b616f745cc1557a4fb293e7e0",
+          "size": 46352
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk40-UHD-WindowsNoEditor.sig",
+          "md5": "bb1864a0a1ce1d1c3937d7c1ce469a7d",
+          "size": 11304
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk41-UHD-WindowsNoEditor.sig",
+          "md5": "47c886a79f7a21ee09d914f41f0fadac",
+          "size": 62468
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk42-UHD-WindowsNoEditor.sig",
+          "md5": "77ea9d944cc05222a57c5b01468f0766",
+          "size": 22124
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk5-UHD-WindowsNoEditor.pak",
+          "md5": "9afa0cbf46e953d01bd653ea9af024e6",
+          "size": 88163039
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk5-UHD-WindowsNoEditor.sig",
+          "md5": "047cb7172ea88ecf14011c8857d7e06e",
+          "size": 5912
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk7-UHD-WindowsNoEditor.sig",
+          "md5": "5a3a94b1466ac5a087c4db18b260281b",
+          "size": 457576
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk70-UHD-WindowsNoEditor.sig",
+          "md5": "55a26b8e1f8b32280a9dee3e1d7a2e92",
+          "size": 1898808
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk8-UHD-WindowsNoEditor.sig",
+          "md5": "e1113201239ded84a79a20edf9a3170e",
+          "size": 28256
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk9-UHD-WindowsNoEditor.pak",
+          "md5": "01d51ae565b1b51f9412e237083e4f43",
+          "size": 72145407
+        },
+        {
+          "dest": "Client/Content/UHD/pakchunk9-UHD-WindowsNoEditor.sig",
+          "md5": "9046ed1321efa5f41b168d7415fda447",
+          "size": 4932
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/512_1/Video_512_1-UHD-WindowsNoEditor.pak",
+          "md5": "60c21b4896de0cf349714f45ad918e87",
+          "size": 62308621
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/512_1/Video_512_1-UHD-WindowsNoEditor.sig",
+          "md5": "82d27f6d3dc5d046874021ff2d6a83cc",
+          "size": 4332
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/513_0/Video_513_0-UHD-WindowsNoEditor.pak",
+          "md5": "6d187a3b68949091a0abb7ccfd1fcf76",
+          "size": 62560654
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/513_0/Video_513_0-UHD-WindowsNoEditor.sig",
+          "md5": "0cefc7bdf3aa1af62cb9146efd49170b",
+          "size": 4348
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/514_1/Video_514_1-UHD-WindowsNoEditor.sig",
+          "md5": "28e1ac5d9feafe13daeddf1abeb6e91a",
+          "size": 9624
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/515_0/Video_515_0-UHD-WindowsNoEditor.sig",
+          "md5": "21a1d028d3c07bd975569095b03fba59",
+          "size": 9624
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/516_1/Video_516_1-UHD-WindowsNoEditor.sig",
+          "md5": "42e82916e9cabcce82df8d0b20141eca",
+          "size": 12396
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/517_0/Video_517_0-UHD-WindowsNoEditor.sig",
+          "md5": "a6ac0e17883558d87df0a4810c5f68b8",
+          "size": 12500
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/518_1/Video_518_1-UHD-WindowsNoEditor.sig",
+          "md5": "0cd8752f0795211378145c1373c58d65",
+          "size": 19072
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/519_0/Video_519_0-UHD-WindowsNoEditor.sig",
+          "md5": "33ae6d3f07bdf5c107e38ff2ba09201a",
+          "size": 19068
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/520_1/Video_520_1-UHD-WindowsNoEditor.sig",
+          "md5": "a0d9d7bd8bf574cbbc8c342f5a174b90",
+          "size": 12500
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/521_0/Video_521_0-UHD-WindowsNoEditor.sig",
+          "md5": "87f31069f9c90aa45b8b5301527d40da",
+          "size": 12508
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/560_1/Video_560_1-UHD-WindowsNoEditor.sig",
+          "md5": "cd67212e7a366987703cfff3fc190084",
+          "size": 15908
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/561_0/Video_561_0-UHD-WindowsNoEditor.sig",
+          "md5": "8ac695791b12b8f56463993a5881d705",
+          "size": 15904
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/564_2/Video_564_2-UHD-WindowsNoEditor.pak",
+          "md5": "397725ef28a45e8009ba211142a6e9a9",
+          "size": 2821200
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/564_2/Video_564_2-UHD-WindowsNoEditor.sig",
+          "md5": "1e2c93bd4b94ea88d5a4e8f519af008c",
+          "size": 704
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/566_2/Video_566_2-UHD-WindowsNoEditor.pak",
+          "md5": "03e95192373853af7f1a3c8e45194ea4",
+          "size": 1637980
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/566_2/Video_566_2-UHD-WindowsNoEditor.sig",
+          "md5": "c862284d4ac883d745adc5713de5a212",
+          "size": 628
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/568_2/Video_568_2-UHD-WindowsNoEditor.pak",
+          "md5": "75ac1eccc2961454cbf5702409c63f33",
+          "size": 8416074
+        },
+        {
+          "dest": "Client/Saved/Resources/Video/uhd/Paks/568_2/Video_568_2-UHD-WindowsNoEditor.sig",
+          "md5": "54667a1726e3b2a21efa3f7c0c1d308f",
+          "size": 1044
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_16_1797506812960.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_DianDaoTa_UHD/Base/pakchunk50-UHD-WindowsNoEditor.pak",
+          "md5": "b8e610c042aa4fbd70f25f241503b763",
+          "size": 170920614
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_DianDaoTa_UHD/Base/pakchunk50-UHD-WindowsNoEditor.sig",
+          "md5": "625ef1f1f17d6513ec02a861c421ebcd",
+          "size": 10964
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_DianDaoTa_UHD/Base/pakchunk50-UHD-WindowsNoEditor.sig",
+          "md5": "761ae43c75bd082368285f4fc70bd551",
+          "size": 12116
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_DianDaoTa_UHD/Base/pakchunk50-UHD-WindowsNoEditor.pak",
+          "md5": "cadaa045852afda6334f18c852d96508",
+          "size": 189824470,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "b491ef73ae80ea23c71a3214e2216ace"
+            },
+            {
+              "start": 104857600,
+              "end": 189824469,
+              "md5": "717c0827182d3534f5e434f911558ab3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_17_1797506812984.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_HaiDiShiYanChang_UHD/Base/pakchunk51-UHD-WindowsNoEditor.pak",
+          "md5": "9b4a0cb19549387be442f0071ff634d1",
+          "size": 179284255
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_HaiDiShiYanChang_UHD/Base/pakchunk51-UHD-WindowsNoEditor.sig",
+          "md5": "cea9106ed373ff23e6b5662cde286d27",
+          "size": 11472
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_HaiDiShiYanChang_UHD/Base/pakchunk51-UHD-WindowsNoEditor.sig",
+          "md5": "0a8c40533a840aa4ac49152cbdedcacb",
+          "size": 13392
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_HaiDiShiYanChang_UHD/Base/pakchunk51-UHD-WindowsNoEditor.pak",
+          "md5": "7ff71fcb722638769c67408335a98d17",
+          "size": 210760543,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "174c2441371a6845b01ff6e829d4b758"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "217f28be461748504ada4f20258e2fe6"
+            },
+            {
+              "start": 209715200,
+              "end": 210760542,
+              "md5": "9fbc4f81191dac13146d7fea3f146fda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_18_1797506813035.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_HHA_Underground_UHD/Base/pakchunk45-UHD-WindowsNoEditor.pak",
+          "md5": "1b3215a72058cbb72284c30ec8c360ec",
+          "size": 115766367
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_HHA_Underground_UHD/Base/pakchunk45-UHD-WindowsNoEditor.sig",
+          "md5": "3dcb319a6f23520c329e341142a97fc3",
+          "size": 7596
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_HHA_Underground_UHD/Base/pakchunk45-UHD-WindowsNoEditor.sig",
+          "md5": "ffe1ce46d77f1d404ccac9588ff04ba9",
+          "size": 8236
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_HHA_Underground_UHD/Base/pakchunk45-UHD-WindowsNoEditor.pak",
+          "md5": "195b32d5bb2367c43da8e3e45a5d76f3",
+          "size": 126279062,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "10c0267febf9e42014cb27ef804a75d8"
+            },
+            {
+              "start": 104857600,
+              "end": 126279061,
+              "md5": "5d4305626e323dba4badeeb57723572a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_19_1797506813058.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_HL_UHD/Base/pakchunk47-UHD-WindowsNoEditor.pak",
+          "md5": "76ddb50a1b51cba1dc720fb6eaa2cc08",
+          "size": 1608251798
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_HL_UHD/Base/pakchunk47-UHD-WindowsNoEditor.sig",
+          "md5": "a7b368e2f5a3ad5e830e54927f00e8a0",
+          "size": 98688
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_HL_UHD/Base/pakchunk47-UHD-WindowsNoEditor.pak",
+          "md5": "a71bbbb1bd5a893059f26feb4abbc4d0",
+          "size": 1985415046,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "e2f098b6b1a5e8438c4c253fe1d8816d"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "b076d7112e6c8d3a4ffd92c271cc241c"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "48802e7e9b7cc094c18ef92d6f9477e3"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "c4c16486f0e063af0b66108d5c377ce1"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "1a2acbe40737e4d422503e299d56a594"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "858ea73d0104ebaee633427a282327c3"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "72ca0c14b88a5f8d9b652e45480974a1"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "14de38dc72d31dead38564453e1c7c36"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "82602df0317a235d810df2d98b27b095"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "a6a225123c16c676f6bc0b9912e2f168"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "be60e0a9fbcf60dd0a7407dcee22ba9c"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "a024cbfa3a8cab4b469fa37c53077f52"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "aa7fa0dad4480d4a359db769c04cf8ec"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "d33929193918a4020664400ecbf6b3cf"
+            },
+            {
+              "start": 1468006400,
+              "end": 1572863999,
+              "md5": "63b28a54acaacdab4c5ca7c33b3c0512"
+            },
+            {
+              "start": 1572864000,
+              "end": 1677721599,
+              "md5": "39fc03cc3403eb696aa18dd7f8bc557e"
+            },
+            {
+              "start": 1677721600,
+              "end": 1782579199,
+              "md5": "a2e89d9173e1f6317b72ee204d37a1c0"
+            },
+            {
+              "start": 1782579200,
+              "end": 1887436799,
+              "md5": "d02967ef57a626103bc6af5de49c996e"
+            },
+            {
+              "start": 1887436800,
+              "end": 1985415045,
+              "md5": "26a6fd07c829e21555322e3dba7bf040"
+            }
+          ]
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_HL_UHD/Base/pakchunk47-UHD-WindowsNoEditor.sig",
+          "md5": "8f6a94103792058d34c9b0a4275a5893",
+          "size": 121712
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_20_1797506813452.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_JK_Underground_UHD/Base/pakchunk46-UHD-WindowsNoEditor.sig",
+          "md5": "2c23995a4dd79476a68224bbb696d924",
+          "size": 6948
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_JK_Underground_UHD/Base/pakchunk46-UHD-WindowsNoEditor.pak",
+          "md5": "41c71ec121adb7286521af05ebec7555",
+          "size": 105148934
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_JK_Underground_UHD/Base/pakchunk46-UHD-WindowsNoEditor.sig",
+          "md5": "b5a4625eddc14da3bae767d2777070c5",
+          "size": 6980
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_JK_Underground_UHD/Base/pakchunk46-UHD-WindowsNoEditor.pak",
+          "md5": "9447384b8a3aff00172eca9111dd8887",
+          "size": 105679302,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "e29486a01637da3f904da870cc768fdb"
+            },
+            {
+              "start": 104857600,
+              "end": 105679301,
+              "md5": "d1b579c7b9735338c3bd51939fd58a0d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_21_1797506813459.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_LGN_UHD/Base/pakchunk48-UHD-WindowsNoEditor.pak",
+          "md5": "86030c89aae5e6fe236198c1ba22df47",
+          "size": 1473242502
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_LGN_UHD/Base/pakchunk48-UHD-WindowsNoEditor.sig",
+          "md5": "fd5268a80bba79a502c1433a4f8eca14",
+          "size": 90448
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_LGN_UHD/Base/pakchunk48-UHD-WindowsNoEditor.sig",
+          "md5": "a4794ef057dc2f5c2b7351c1c5cb8f33",
+          "size": 95440
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_LGN_UHD/Base/pakchunk48-UHD-WindowsNoEditor.pak",
+          "md5": "eea42f6373666b04dae1b40565991768",
+          "size": 1555022015,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "b53d1d7559ca3fa95ff054bcc7ff19e8"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "d2135b1bb515f974d3752caebe11bd93"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "221cf9dffcbec754e8dcea81879878c6"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "c6148fa717df0f448e74b6cc8d82d3ba"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "631888df13ea61f39ba9b1f6aeb84915"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "fcea9d13e9f5fdb4180a455d182421cb"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "c8bad523cb87036c17e71a471db7abc1"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "2887d605daa05f938139df047ffe677a"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "2cc9c717c5ab993019a52f5cfa02cd70"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "d2b31ade82b50122f101e1ee3f88d800"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "7fa2655d852d23a07ba64b6038bbefb5"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "e02857d0b78b3d84699ad71406b4fb7d"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "5a857b5a0549a71f77e1fed472df9c30"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "0f0c584b138bc91f8962842ec26992b8"
+            },
+            {
+              "start": 1468006400,
+              "end": 1555022014,
+              "md5": "f54dd61557d5cc9adf015f3b8875c145"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_22_1797506813590.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_LY_UHD/Base/pakchunk54-UHD-WindowsNoEditor.pak",
+          "md5": "b51cf47c439d72050da6855d427d4486",
+          "size": 1776515231
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_LY_UHD/Base/pakchunk54-UHD-WindowsNoEditor.sig",
+          "md5": "5679a638e63013178a8d2d017ce1958c",
+          "size": 108960
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_LY_UHD/Base/pakchunk54-UHD-WindowsNoEditor.sig",
+          "md5": "43b2da2f0acf0bacb1b4018a97cdae2c",
+          "size": 143008
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_LY_UHD/Base/pakchunk54-UHD-WindowsNoEditor.pak",
+          "md5": "a96c1b12940241ffdfdef63730b33330",
+          "size": 2334371702,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "89feabf6d01135fe73e165eda8c4e68f"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "0df2e708546b89d158ba7333e98848c2"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "24ab39a99740925eafa4d2f7c3ba2936"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "5ca80163d856ca1f5aa812c649eedd3e"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "30124f2c5cb597953c25c5b515870c5a"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "18793a5dfacd890e5ebc3618d1a32a88"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "39fee5881e66c61a1489aab28d6577b5"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "13b2d841d5d97e018f9e53890c5278c0"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "071699055825ce64068714f909eb403e"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "d199f44b3db9d8caac9b13561cc3d1fa"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "14bd221432f0547fd8b973274f86f715"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "651e642b30911befd491237cf79d3aa2"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "8480f25b3eaaaa5ff32efd1428283cf5"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "95e8443fd1e778ad6e4bed4d2389b694"
+            },
+            {
+              "start": 1468006400,
+              "end": 1572863999,
+              "md5": "52c5107fbfd42b4ecd09a14d53dab83b"
+            },
+            {
+              "start": 1572864000,
+              "end": 1677721599,
+              "md5": "5419017a5e9204a7094cc87dfce07139"
+            },
+            {
+              "start": 1677721600,
+              "end": 1782579199,
+              "md5": "a67a16676ef00e31bd6b6d86c346dd1e"
+            },
+            {
+              "start": 1782579200,
+              "end": 1887436799,
+              "md5": "c79eda4f5d7637a0b9a5d9326ab40230"
+            },
+            {
+              "start": 1887436800,
+              "end": 1992294399,
+              "md5": "fd6c2341b7d26360907835afddc2b3de"
+            },
+            {
+              "start": 1992294400,
+              "end": 2097151999,
+              "md5": "b0144e7432bb16ca2037b611a52b98cc"
+            },
+            {
+              "start": 2097152000,
+              "end": 2202009599,
+              "md5": "cb21fd22d62ac1b3873295dd96ba9b64"
+            },
+            {
+              "start": 2202009600,
+              "end": 2306867199,
+              "md5": "381ed4585dedd10c4c61cf6aec76eb09"
+            },
+            {
+              "start": 2306867200,
+              "end": 2334371701,
+              "md5": "b2d7b962eaeae26e86c2661b573d490a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_23_1797506814368.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_MZ_UHD/Base/pakchunk56-UHD-WindowsNoEditor.sig",
+          "md5": "b178c76acec7e5af9002c823ee7b8f71",
+          "size": 102312
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_MZ_UHD/Base/pakchunk56-UHD-WindowsNoEditor.pak",
+          "md5": "5525320b3f58cb54bb8e8297fe535623",
+          "size": 1667625135
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_MZ_UHD/Base/pakchunk56-UHD-WindowsNoEditor.pak",
+          "md5": "75fcd3632ce78848d05227214d221f73",
+          "size": 1461135030,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "e146ddaf3ba0d5e19f9cbcde48c4c227"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "b3e4cc6a813b0513653868a0559e4bcc"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "bf9e7e83e09ef6f914c7d8ba20ac3035"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "012a559719deb59f7adb735854fe2c7b"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "76ba753687dfa1983952e0de2a7c2ce6"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "e029c7a4efd45e77a85b3f432d3a69b5"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "819edacd51ba102a39e6709c8f37a0de"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "3014987dfcea2627f3258ae156157983"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "ed8dd45ab2f9e919960d286d2bfd582b"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "0b757085dcb9782e58fb916e2dc55b0b"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "a12866bbb73cd27b3b1c4c3ca069c8f6"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "4972f1c7430d5a3603d42448cd9b0af3"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "83f2a263766d1b7348bfc03e18088db4"
+            },
+            {
+              "start": 1363148800,
+              "end": 1461135029,
+              "md5": "8f15a1ab4aa6a36b0b676785b0b59e2a"
+            }
+          ]
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_MZ_UHD/Base/pakchunk56-UHD-WindowsNoEditor.sig",
+          "md5": "4b820226e56d6c9c1b0524fd3f1c5173",
+          "size": 89712
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_24_1797506814721.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_QQ_UHD/Base/pakchunk49-UHD-WindowsNoEditor.sig",
+          "md5": "0af4dff8a66ef7a99084bbf73fd84b95",
+          "size": 67156
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_QQ_UHD/Base/pakchunk49-UHD-WindowsNoEditor.pak",
+          "md5": "68cf233dd5b7ebaa75b955e069192971",
+          "size": 1091619215
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_QQ_UHD/Base/pakchunk49-UHD-WindowsNoEditor.pak",
+          "md5": "391cb2f8d9e4892b425c305085f7a8f8",
+          "size": 1944589503,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "6b94f4c079ab77aca745e4c91255f881"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "d4b8af0a05f78bfa6f5272280eeba4df"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "f4b20bd672f6755da6858da411e3ec4f"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "8cbe1a4ca02db31698b8f3fba293fdae"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "6b6abafb538e174d31c3cec3fa27c1ac"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "8515e6403131771abd606d1e6ce5d1df"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "2960aa93433aa1acc086f20423df4066"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "24ac4370ef243d555091e3876dd7a657"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "ce5b7e4947e92b35072d4d30d87d8b76"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "53a19c5f3f2a13ee8c5a4b31ff311517"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "e2493d2e4001d5b7fb7fcc980e22617f"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "8cdbe5797f394a9a4f03ac03432f3eee"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "2e200dc5cdffa966deaee20f00923e72"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "a2a2710911743ff7488bd13a5483db59"
+            },
+            {
+              "start": 1468006400,
+              "end": 1572863999,
+              "md5": "dea544cdf37fc0495b9f06d91e7cc2b5"
+            },
+            {
+              "start": 1572864000,
+              "end": 1677721599,
+              "md5": "31539f83f97d965a09325eaf67969cc2"
+            },
+            {
+              "start": 1677721600,
+              "end": 1782579199,
+              "md5": "0eac29afda5e814ebf15798b17f41bd9"
+            },
+            {
+              "start": 1782579200,
+              "end": 1887436799,
+              "md5": "6a489d98c42fb76eedd3e0b79b90e260"
+            },
+            {
+              "start": 1887436800,
+              "end": 1944589502,
+              "md5": "14bad18e39beb7b820b9c7d274a5f174"
+            }
+          ]
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_QQ_UHD/Base/pakchunk49-UHD-WindowsNoEditor.sig",
+          "md5": "33b92a99b40b6721e218d6bb42cba2fc",
+          "size": 119220
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_25_1797506815559.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_RLG_UHD/Base/pakchunk55-UHD-WindowsNoEditor.pak",
+          "md5": "f90136616c1eb8bd71cbc333bfb7ac30",
+          "size": 1329120015
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_RLG_UHD/Base/pakchunk55-UHD-WindowsNoEditor.sig",
+          "md5": "cd853d2274e6d4bc5a0a203cbae7dc1e",
+          "size": 81652
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_RLG_UHD/Base/pakchunk55-UHD-WindowsNoEditor.pak",
+          "md5": "46eb96d12b2bf568c439337af94c31e3",
+          "size": 1417463807,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "2ebec9049e6f3293da384a926ad52cce"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "ccf53935dab0a90e8045e55b2754d95b"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "75d1015d6cd556b5bd2e9a419bab375c"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "61c3d119504033023fc778fb8d0a7d6d"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "c833faea1f20c5a73310b20b4b1fa77d"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "23f35d36bd8c99bf05aeea7f459a1c8c"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "0328452e4d4de1a5f0b2057ec559151f"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "b52eebe4ac06a281676e7146ec81bcb2"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "c96fd550a0aa404213e5fec93760e00f"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "f5c76ce1889cdf65cbf45e7e9fc3bcf3"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "2ff985f0227e8392f0437f905c23a770"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "924649097b04229af5221c42a12aef99"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "52a91e19591eaf05b54a89e5de32afb1"
+            },
+            {
+              "start": 1363148800,
+              "end": 1417463806,
+              "md5": "8d282223908c8a578ab9dffc6cd3fc81"
+            }
+          ]
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_RLG_UHD/Base/pakchunk55-UHD-WindowsNoEditor.sig",
+          "md5": "f11deff67db34bc952cd9714583960c1",
+          "size": 87044
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_26_1797506815705.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_SuiBo_UHD/Base/pakchunk52-UHD-WindowsNoEditor.pak",
+          "md5": "112253ad73d900f7f5a818c5b70b4244",
+          "size": 302034582
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_SuiBo_UHD/Base/pakchunk52-UHD-WindowsNoEditor.sig",
+          "md5": "46bc484fe0c42a6f6d956cb2df8e8d46",
+          "size": 18964
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_SuiBo_UHD/Base/pakchunk52-UHD-WindowsNoEditor.pak",
+          "md5": "3e4e1ccaf9c6e80dac9f199d487d9a25",
+          "size": 301940790,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "8b7bd10a7cc7c7ff92be20f02945f6c5"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "653a9f5de03db42ee85475be38b4134e"
+            },
+            {
+              "start": 209715200,
+              "end": 301940789,
+              "md5": "c27f8adc2ec6a4a52ac081842e4c135c"
+            }
+          ]
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_SuiBo_UHD/Base/pakchunk52-UHD-WindowsNoEditor.sig",
+          "md5": "dcc0677c00fed13eab63ce1f0d3f636e",
+          "size": 18960
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_27_1797506815721.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_WXSG_UHD/Base/pakchunk57-UHD-WindowsNoEditor.sig",
+          "md5": "293ca68d8f9414b9c99967617986a57f",
+          "size": 65336
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_WXSG_UHD/Base/pakchunk57-UHD-WindowsNoEditor.pak",
+          "md5": "4dd8f8b9aa9800c45f0613f008173f49",
+          "size": 1061758614
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_WXSG_UHD/Base/pakchunk57-UHD-WindowsNoEditor.pak",
+          "md5": "4a10849c8d5528f27936e75cb4b4f363",
+          "size": 1186587446,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "e72df1b63140659fef38eabc2243d3dd"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "c71ea5040435f87ffa728973c700258a"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "1483f5e5c1714534e7a75f6184fb5d91"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "a0d504b571e426baaa7c959d55affd62"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "fa558b5e204ae6ef8747e6dc4d9d56a3"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "9263a0f20c553f8abec4f0222d6f4eb6"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "d1dd7e2b508745ae2507e5d10b97ec36"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "cef9cd88bbb4fea58c97334345bbec00"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "2cc338fa97ac08a42461c4c260dcbe6d"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "beb3e187dde3e78c9d22dc112ae32dc1"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "164e8692a26d63e73227c882f649fda4"
+            },
+            {
+              "start": 1153433600,
+              "end": 1186587445,
+              "md5": "7989151699af119232ad8537f9391c4b"
+            }
+          ]
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_WXSG_UHD/Base/pakchunk57-UHD-WindowsNoEditor.sig",
+          "md5": "ea631d4f6bb97f0a1c5af5d6639235d8",
+          "size": 72952
+        }
+      ]
+    },
+    {
+      "dest": "3.8.0_4.0.0_group_28_1797506816112.krpdiff",
+      "srcFiles": [
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_Xueyuan_UHD/Base/pakchunk53-UHD-WindowsNoEditor.pak",
+          "md5": "81bd690f887f27c20cd89259be367867",
+          "size": 5442647151
+        },
+        {
+          "dest": "Client/Saved/Resources/3.8.0/Option_Pack_Xueyuan_UHD/Base/pakchunk53-UHD-WindowsNoEditor.sig",
+          "md5": "33b668b9bb4752b3188c79d801992871",
+          "size": 332724
+        }
+      ],
+      "dstFiles": [
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_Xueyuan_UHD/Base/pakchunk53-UHD-WindowsNoEditor.sig",
+          "md5": "e0930feb7fd731b5d9b9cd1c47337d3b",
+          "size": 351388
+        },
+        {
+          "dest": "Client/Saved/Resources/4.0.0/Option_Pack_Xueyuan_UHD/Base/pakchunk53-UHD-WindowsNoEditor.pak",
+          "md5": "3f2923aaf37d0120a8f874bb508900f4",
+          "size": 5748461247,
+          "chunkInfos": [
+            {
+              "start": 0,
+              "end": 104857599,
+              "md5": "5ab2520b48ab493e0cfe1fd2df344b90"
+            },
+            {
+              "start": 104857600,
+              "end": 209715199,
+              "md5": "2e6569f54f172aa005bfdf1653f42ff7"
+            },
+            {
+              "start": 209715200,
+              "end": 314572799,
+              "md5": "f9c13f2d804931334e041960a5af2dc5"
+            },
+            {
+              "start": 314572800,
+              "end": 419430399,
+              "md5": "0a2ef4ab1a67aa534ad5cfe08a30fc9f"
+            },
+            {
+              "start": 419430400,
+              "end": 524287999,
+              "md5": "57df626de9dc5aefc52fcbf5d03e535a"
+            },
+            {
+              "start": 524288000,
+              "end": 629145599,
+              "md5": "b380708dcc77ba420643044ecf2049e2"
+            },
+            {
+              "start": 629145600,
+              "end": 734003199,
+              "md5": "a027f9ea9c84a49287bad83a01ade832"
+            },
+            {
+              "start": 734003200,
+              "end": 838860799,
+              "md5": "d6b949ce054d6413ddf9e57defcf7c71"
+            },
+            {
+              "start": 838860800,
+              "end": 943718399,
+              "md5": "b671df2b8e6fd0f8e82af869f8565c30"
+            },
+            {
+              "start": 943718400,
+              "end": 1048575999,
+              "md5": "d48a5afd0792090b58b45e559a12b853"
+            },
+            {
+              "start": 1048576000,
+              "end": 1153433599,
+              "md5": "b9d85df92191f84b38b11212915709eb"
+            },
+            {
+              "start": 1153433600,
+              "end": 1258291199,
+              "md5": "984cf95f38bb0ca7a79e2ff106b63ef2"
+            },
+            {
+              "start": 1258291200,
+              "end": 1363148799,
+              "md5": "b433472faea4edf40a7e559dec8cc4c2"
+            },
+            {
+              "start": 1363148800,
+              "end": 1468006399,
+              "md5": "a036e09191eb261cf302d89610e0e26f"
+            },
+            {
+              "start": 1468006400,
+              "end": 1572863999,
+              "md5": "69a1e0226734580e112744dff38fce20"
+            },
+            {
+              "start": 1572864000,
+              "end": 1677721599,
+              "md5": "acf8eb53afbf4a6ee2bef2c91054d07d"
+            },
+            {
+              "start": 1677721600,
+              "end": 1782579199,
+              "md5": "5fe343adbf87df30090115a927cc43aa"
+            },
+            {
+              "start": 1782579200,
+              "end": 1887436799,
+              "md5": "9ba6d2bb5205a2e5201087e181fb4ca5"
+            },
+            {
+              "start": 1887436800,
+              "end": 1992294399,
+              "md5": "46a16625454c9670d37cf03bc98240a3"
+            },
+            {
+              "start": 1992294400,
+              "end": 2097151999,
+              "md5": "95304b0483190a34886cd8bfac58cc58"
+            },
+            {
+              "start": 2097152000,
+              "end": 2202009599,
+              "md5": "c43cda616f8f39dba84f92f13df39c7a"
+            },
+            {
+              "start": 2202009600,
+              "end": 2306867199,
+              "md5": "4e589594fb4493818c7709f6e4bc0342"
+            },
+            {
+              "start": 2306867200,
+              "end": 2411724799,
+              "md5": "395635b31cfde5502516913abf61cf19"
+            },
+            {
+              "start": 2411724800,
+              "end": 2516582399,
+              "md5": "2b3608894839db9c555ab0923dd06704"
+            },
+            {
+              "start": 2516582400,
+              "end": 2621439999,
+              "md5": "4942649543fe6ab81a6db7406800d971"
+            },
+            {
+              "start": 2621440000,
+              "end": 2726297599,
+              "md5": "0c7cbaaa568cd22c6197e22fbb1b5a47"
+            },
+            {
+              "start": 2726297600,
+              "end": 2831155199,
+              "md5": "a963c7d8cff70f1e5f7dd1d976d89a00"
+            },
+            {
+              "start": 2831155200,
+              "end": 2936012799,
+              "md5": "5faf5a99a0de8880903036d1f0d74cb1"
+            },
+            {
+              "start": 2936012800,
+              "end": 3040870399,
+              "md5": "e6e3219a547d833f57261b267431c7e7"
+            },
+            {
+              "start": 3040870400,
+              "end": 3145727999,
+              "md5": "1948a0083669dc5122f58e4894923628"
+            },
+            {
+              "start": 3145728000,
+              "end": 3250585599,
+              "md5": "5c9e5c936efce724b49afbad386929d0"
+            },
+            {
+              "start": 3250585600,
+              "end": 3355443199,
+              "md5": "11f83d2ed258d7f5f9a9e27d93abef32"
+            },
+            {
+              "start": 3355443200,
+              "end": 3460300799,
+              "md5": "c26d63683c59005bb18b46cab9e92b39"
+            },
+            {
+              "start": 3460300800,
+              "end": 3565158399,
+              "md5": "b8d8826d944f91b573456cf474011ddb"
+            },
+            {
+              "start": 3565158400,
+              "end": 3670015999,
+              "md5": "f784816592e2631ba9d775a10cbffb72"
+            },
+            {
+              "start": 3670016000,
+              "end": 3774873599,
+              "md5": "500f0f6ccd53f8b2f03caa07744e5649"
+            },
+            {
+              "start": 3774873600,
+              "end": 3879731199,
+              "md5": "28d03558781cc46a043a09b2bbf301f3"
+            },
+            {
+              "start": 3879731200,
+              "end": 3984588799,
+              "md5": "770e09483ae403a830aa5248ef829d70"
+            },
+            {
+              "start": 3984588800,
+              "end": 4089446399,
+              "md5": "a710e7989e25c1861356550718924f86"
+            },
+            {
+              "start": 4089446400,
+              "end": 4194303999,
+              "md5": "5dca4e1feefce00ee82a96d8c4f254e5"
+            },
+            {
+              "start": 4194304000,
+              "end": 4299161599,
+              "md5": "685c00497eee3e1c13b5e0210614647a"
+            },
+            {
+              "start": 4299161600,
+              "end": 4404019199,
+              "md5": "3edc2035e318ef40157a68042e26a4b1"
+            },
+            {
+              "start": 4404019200,
+              "end": 4508876799,
+              "md5": "81ad3705ad7248d551e76cfa90cc7918"
+            },
+            {
+              "start": 4508876800,
+              "end": 4613734399,
+              "md5": "6a8c4bfbbd157f2ca573696fa9aa3ec0"
+            },
+            {
+              "start": 4613734400,
+              "end": 4718591999,
+              "md5": "931eafa8d90947cc56c2f41fce462a6b"
+            },
+            {
+              "start": 4718592000,
+              "end": 4823449599,
+              "md5": "058d48896df24fe6959bc790925cd7cf"
+            },
+            {
+              "start": 4823449600,
+              "end": 4928307199,
+              "md5": "d25d08fca81057ff52f6f2e5ead65e4e"
+            },
+            {
+              "start": 4928307200,
+              "end": 5033164799,
+              "md5": "6add3627c433d94abaa7739869368b1c"
+            },
+            {
+              "start": 5033164800,
+              "end": 5138022399,
+              "md5": "fdc6acd46d09e685a1063bff3d9c8047"
+            },
+            {
+              "start": 5138022400,
+              "end": 5242879999,
+              "md5": "d22f9397f8df34a5beee341051f47e3f"
+            },
+            {
+              "start": 5242880000,
+              "end": 5347737599,
+              "md5": "5d9b0ca5fe136f17fa99b03781010d2a"
+            },
+            {
+              "start": 5347737600,
+              "end": 5452595199,
+              "md5": "82e0a24a24096a23ddfe452b638a520f"
+            },
+            {
+              "start": 5452595200,
+              "end": 5557452799,
+              "md5": "03ed0a007b79febf08d4cd09051d167e"
+            },
+            {
+              "start": 5557452800,
+              "end": 5662310399,
+              "md5": "910021de09cb75624fb2de39e1a6ad9e"
+            },
+            {
+              "start": 5662310400,
+              "end": 5748461246,
+              "md5": "14ae2a90b9af3f6efeffe45fad729f10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "applyTypes": [
+    "group"
+  ],
+  "tagGroups": {
+    "min": {
+      "exclude_prefixes": [
+        "Client/Saved/Resources/4.0.0/"
+      ]
+    }
+  }
+}

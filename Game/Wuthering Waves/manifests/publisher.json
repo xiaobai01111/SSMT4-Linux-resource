@@ -216,6 +216,254 @@
           }
         },
         "version": "3.8.0"
+      },
+      "predownload": {
+        "cdns": [
+          "https://pcdownload-aliyun.aki-game.com/",
+          "https://pcdownload-huoshan.aki-game.com/",
+          "https://pcdownload-qcloud.aki-game.com/"
+        ],
+        "patches": {
+          "common": {
+            "0.0.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "2d67eebb6d463c71e8e579bb9e8cae30"
+            },
+            "1.0.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "10e3a9494ad488969c758b415f93b23e"
+            },
+            "1.0.2": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "10e3a9494ad488969c758b415f93b23e"
+            },
+            "1.1.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "7d7b3a110c79b072ffe711f6565d6910"
+            },
+            "1.2.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "213aca83233819109a045fefadce2923"
+            },
+            "1.3.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "4f18574ff6ce628b47cd185c2c244188"
+            },
+            "1.4.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "692b025c0a6fbdb60403c0e258125897"
+            },
+            "1.4.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "692b025c0a6fbdb60403c0e258125897"
+            },
+            "2.0.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "951132540ef7099933a6cd9441a7fe7c"
+            },
+            "2.0.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "951132540ef7099933a6cd9441a7fe7c"
+            },
+            "2.0.2": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "951132540ef7099933a6cd9441a7fe7c"
+            },
+            "2.0.3": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "951132540ef7099933a6cd9441a7fe7c"
+            },
+            "2.1.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "2057a11ddc060b724ede17680782755e"
+            },
+            "2.1.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "2057a11ddc060b724ede17680782755e"
+            },
+            "2.2.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "d55ac694f21ab793bc22c9f8e73bd24f"
+            },
+            "2.3.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "7decfac92eddb8ccf525ad7cf41a6b96"
+            },
+            "2.4.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "176c5ba3cc9a0a18f1846e844de988b6"
+            },
+            "2.4.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "176c5ba3cc9a0a18f1846e844de988b6"
+            },
+            "2.5.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "7ec080fcd3f566357114c1831677ea5a"
+            },
+            "2.5.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "7ec080fcd3f566357114c1831677ea5a"
+            },
+            "2.6.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "fd24afd58db8fc20782b7db4e62e3208"
+            },
+            "2.6.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "388d3f185ffa98d6234f56a3acdf13ae"
+            },
+            "2.6.2": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "388d3f185ffa98d6234f56a3acdf13ae"
+            },
+            "2.7.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "01f8238f1de13b2aa8abfa4687ad8097"
+            },
+            "2.8.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "fdb1e7545ee0bd51aa7990afd8803e11"
+            },
+            "3.0.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "c413d4ebdbc63f5c4437879608c7f194"
+            },
+            "3.0.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "c413d4ebdbc63f5c4437879608c7f194"
+            },
+            "3.0.2": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "c413d4ebdbc63f5c4437879608c7f194"
+            },
+            "3.1.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "41037e99bc8cc2c250b76798d225d832"
+            },
+            "3.2.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "1803e2fe4d2cbd6bccfd825c54df2320"
+            },
+            "3.2.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "1803e2fe4d2cbd6bccfd825c54df2320"
+            },
+            "3.3.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "c8605f3fec544898921a05b3e074bcbb"
+            },
+            "3.4.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "c3bb2b830fb818c5d408e2481705fd0e"
+            },
+            "3.4.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "8b5e99423b98052f92eb2e35fa307cca"
+            },
+            "3.5.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "08a225613e278044fadb9092fc01a963"
+            },
+            "3.5.2": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "11b61581a396ea5b5e0201447151e9b6"
+            },
+            "3.5.3": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "3a74fa88010d148b29ce56de5626aef4"
+            },
+            "3.6.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "fabcee0580d5dc6db420c7e016608720"
+            },
+            "3.6.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "87b0db1aacd5620ba0ace2e574ff525a"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/common/3.7.0/resources",
+              "md5": "13cf179345751791374adc3a902b57a0"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/common/3.7.1/resources",
+              "md5": "a5a997d03e7978ef7389d72801f4ef13"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/common/3.8.0/resources",
+              "md5": "7b0549b4048a65c55aa8d983c2b208e7"
+            }
+          },
+          "hd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "8deca4b609a77ec7b2db36d92b1401f6"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/hd/3.7.0/resources",
+              "md5": "3adab3337685d430118818d3dfa28f38"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/hd/3.7.1/resources",
+              "md5": "87d634b3d70c848b77d7b7bc2e477b05"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/hd/3.8.0/resources",
+              "md5": "cdeef318644989518add70f85de0000b"
+            }
+          },
+          "sd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "7c5203c02ff602564a8d6ac6656063d3"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/sd/3.7.0/resources",
+              "md5": "113638d045cb6fda23f75a300dc5efde"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/sd/3.7.1/resources",
+              "md5": "6875fb9a45a47d89aad061a77ea36124"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/sd/3.8.0/resources",
+              "md5": "a6588d5ca241446167e612ec61c4df43"
+            }
+          },
+          "uhd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/bb56a0990b77474bb6e75185c5e62aaa/zip",
+              "md5": "1084bcc97b8d1e99e489af3aa9c4e4b2"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/uhd/3.7.0/resources",
+              "md5": "fbd04c336bcabd7891ba121b9cdd13c3"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/uhd/3.7.1/resources",
+              "md5": "ac23be0cad08fd28f941b206c1b08f14"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G152/10004/4.0.0/d4ce7cc7b2ef4ac7b5215ccffbf47a7c/uhd/3.8.0/resources",
+              "md5": "43e4c5d3348862d604ad842ef4a9da09"
+            }
+          }
+        },
+        "qualities": {
+          "HD": {
+            "path": "bilibili/predownload/HD.json",
+            "sha256": "26c5936c5d8c1412414c98d12bf102c72559f3f7d159e24d048b24943b3b9f0f"
+          },
+          "SD": {
+            "path": "bilibili/predownload/SD.json",
+            "sha256": "fd9b2b61bd400bf21dab7be660c98191a844f102baa731e864551166630d02c1"
+          },
+          "UHD": {
+            "path": "bilibili/predownload/UHD.json",
+            "sha256": "73b768fdabbdffdc94fccfd7b244cf643c6940e82fa22dfcd32a7686f9bc3abd"
+          }
+        },
+        "version": "4.0.0"
       }
     },
     "cn": {
@@ -466,6 +714,286 @@
           }
         },
         "version": "3.8.0"
+      },
+      "predownload": {
+        "cdns": [
+          "https://pcdownload-aliyun.aki-game.com/",
+          "https://pcdownload-huoshan.aki-game.com/",
+          "https://pcdownload-qcloud.aki-game.com/"
+        ],
+        "patches": {
+          "common": {
+            "0.0.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "c73805b5f3fd13c90b302d603984a19d"
+            },
+            "1.0.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "0bc817d3701ae04ea54883bdca88b2aa"
+            },
+            "1.0.2": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "0bc817d3701ae04ea54883bdca88b2aa"
+            },
+            "1.1.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "644868044f64274bfc5c9bb0535c0520"
+            },
+            "1.2.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "7a58d0b715f41224fcff5398e490c31f"
+            },
+            "1.3.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "3ff6d89ec0997ebc1a6e97dc7959f892"
+            },
+            "1.4.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "61d71133967020da2e4b8e6ce46dfd41"
+            },
+            "1.4.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "61d71133967020da2e4b8e6ce46dfd41"
+            },
+            "1.4.2": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "4e797c191104d817e1c1c5ed405cc5e9"
+            },
+            "1.4.3": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "4e797c191104d817e1c1c5ed405cc5e9"
+            },
+            "2.0.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "96a5a0d4445a48792c620450f6ff965d"
+            },
+            "2.0.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "96a5a0d4445a48792c620450f6ff965d"
+            },
+            "2.0.2": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "96a5a0d4445a48792c620450f6ff965d"
+            },
+            "2.0.3": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "96a5a0d4445a48792c620450f6ff965d"
+            },
+            "2.1.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "b417f404eaf20142f7536943ecf87ac4"
+            },
+            "2.1.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "c627108fdef1401c3f2f064c28ef0ccf"
+            },
+            "2.2.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "541a4f8d2faf7f8f80cfa59cdefc3cba"
+            },
+            "2.2.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "541a4f8d2faf7f8f80cfa59cdefc3cba"
+            },
+            "2.3.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "5ab11237a56945f6eed4337298acae8b"
+            },
+            "2.3.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "5ab11237a56945f6eed4337298acae8b"
+            },
+            "2.4.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "dc2f0d5e21006c44e1550392096ca8ea"
+            },
+            "2.4.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "dc2f0d5e21006c44e1550392096ca8ea"
+            },
+            "2.5.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "319a8b0be0d08dc8d13d7662c7b5dfbf"
+            },
+            "2.5.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "319a8b0be0d08dc8d13d7662c7b5dfbf"
+            },
+            "2.6.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "c6da372c1e958d0c2d81f0ee179ce230"
+            },
+            "2.6.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "b1b4c72f476abf8850bf38e8367fcb35"
+            },
+            "2.6.2": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "b1b4c72f476abf8850bf38e8367fcb35"
+            },
+            "2.7.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "e0b197ed1b2f2e3b16b40d1145e31948"
+            },
+            "2.8.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "c4e35a3b99d60457c4ac263d3c4e5ef4"
+            },
+            "3.0.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "8f5199604c78fc7a3aba0ac9e74389de"
+            },
+            "3.0.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "8f5199604c78fc7a3aba0ac9e74389de"
+            },
+            "3.0.2": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "8f5199604c78fc7a3aba0ac9e74389de"
+            },
+            "3.0.3": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "8f5199604c78fc7a3aba0ac9e74389de"
+            },
+            "3.1.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "cbfa9c72a38ddb64e75c99d49c0eaac9"
+            },
+            "3.1.2": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "cbfa9c72a38ddb64e75c99d49c0eaac9"
+            },
+            "3.1.3": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "cbfa9c72a38ddb64e75c99d49c0eaac9"
+            },
+            "3.2.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "f7e7f812f3d6dfcce0b9a4fc348c73de"
+            },
+            "3.2.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "f7e7f812f3d6dfcce0b9a4fc348c73de"
+            },
+            "3.2.2": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "ed35f24177c829619db571fa67c3ca4c"
+            },
+            "3.3.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "983510e3aa64de98ac0e9282ec4690b5"
+            },
+            "3.4.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "347866965cabad89cd4bcf62f03a48f0"
+            },
+            "3.4.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "554036c4cc4e0d407ac60f9caa47c8d7"
+            },
+            "3.5.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "10a0cf74927e3908a0b33792b06ab041"
+            },
+            "3.5.2": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "30a045d9d61a662d2bf09192c58780ab"
+            },
+            "3.5.3": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "30a045d9d61a662d2bf09192c58780ab"
+            },
+            "3.6.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "161222adb8bf3b9cc7f0432553778c57"
+            },
+            "3.6.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "424899694a8e6aca8e8935607ad68b9d"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/common/3.7.0/resources",
+              "md5": "5c44eb6bf5992a8b6640826fd152f4ba"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/common/3.7.1/resources",
+              "md5": "17a655e6c84a89f22b50a7bf0718c087"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/common/3.8.0/resources",
+              "md5": "fd15fdb1c59fd3830e71e647e9320906"
+            }
+          },
+          "hd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "2e2a3d11f26ed04488d625052f5bd728"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/hd/3.7.0/resources",
+              "md5": "687578dc3cd3910ce8a5ab80dc58af40"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/hd/3.7.1/resources",
+              "md5": "642ad9da9bee0506ed422e7eaf7b9ac0"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/hd/3.8.0/resources",
+              "md5": "18d2abb7c1af15551ef90e6b9b8c2dbe"
+            }
+          },
+          "sd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "034307f57b34c2329dfef2b969982afa"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/sd/3.7.0/resources",
+              "md5": "73efef06a717200a7671b02d6002e3c1"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/sd/3.7.1/resources",
+              "md5": "f488516b5bc8f46623502f4c9b751651"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/sd/3.8.0/resources",
+              "md5": "6eb2555bcd9db63da6e27f9821ec4776"
+            }
+          },
+          "uhd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/a66fee60ed794ee2af93b1e7df7c7d94/zip",
+              "md5": "4e0f49b4485b73c933f2a1daaf16fe05"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/uhd/3.7.0/resources",
+              "md5": "4d84fdeff699dc7fa02e53975647f182"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/uhd/3.7.1/resources",
+              "md5": "eb2d03deab1fc19481fecfbe0bf491ec"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G152/10003/4.0.0/0d9b609a48504946bd02577fa7f0a81f/uhd/3.8.0/resources",
+              "md5": "b788a557f4db07c136e2d486eb0365b6"
+            }
+          }
+        },
+        "qualities": {
+          "HD": {
+            "path": "cn/predownload/HD.json",
+            "sha256": "129415a8b52410d207aaa3ce18943b037c81243a519885c2e3cbe9def1df6dad"
+          },
+          "SD": {
+            "path": "cn/predownload/SD.json",
+            "sha256": "e0a38b66a84da38fbcca2ff7b8bed68b8c7fa6a59d7d8b2923437b378d5d68a5"
+          },
+          "UHD": {
+            "path": "cn/predownload/UHD.json",
+            "sha256": "9cd449f0526fdf8d53606f890548852847e2d61deeea192ddcea18fbf704c91d"
+          }
+        },
+        "version": "4.0.0"
       }
     },
     "global": {
@@ -740,6 +1268,310 @@
           }
         },
         "version": "3.8.0"
+      },
+      "predownload": {
+        "cdns": [
+          "https://hw-pcdownload-akamai.aki-game.net/",
+          "https://hw-pcdownload-aws.aki-game.net/",
+          "https://hw-pcdownload-qcloud.aki-game.net/"
+        ],
+        "patches": {
+          "common": {
+            "0.0.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "c687fb77c77179c46fad24d46d408f7f"
+            },
+            "1.0.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "ec388114e5f6b0ee7a2ad0a4765056a0"
+            },
+            "1.0.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "ec388114e5f6b0ee7a2ad0a4765056a0"
+            },
+            "1.1.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "36b531a97213ff2f53493dd2c7cc2ab8"
+            },
+            "1.2.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "34c4313ef63676d2dfd31d4fc9c090ec"
+            },
+            "1.3.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "7cb16b6af73a19c819ac1e8a28678166"
+            },
+            "1.4.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "72fc664d0b035c6fc15c8d94c1394d0c"
+            },
+            "1.4.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "72fc664d0b035c6fc15c8d94c1394d0c"
+            },
+            "1.4.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "72fc664d0b035c6fc15c8d94c1394d0c"
+            },
+            "2.0.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "23f9952903ec40d3f56a5956c2ad74ff"
+            },
+            "2.0.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "23f9952903ec40d3f56a5956c2ad74ff"
+            },
+            "2.0.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "23f9952903ec40d3f56a5956c2ad74ff"
+            },
+            "2.1.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "4e49a7bc06fedb15c68195c27bf2923f"
+            },
+            "2.1.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "4e49a7bc06fedb15c68195c27bf2923f"
+            },
+            "2.2.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "7e35eb8827ee32d852553606d4e3fd85"
+            },
+            "2.2.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "a54e9e9f0f055c6243d8499de639529f"
+            },
+            "2.3.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "b7033d3f675ffa3590ab03ee3f2d6005"
+            },
+            "2.3.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "b7033d3f675ffa3590ab03ee3f2d6005"
+            },
+            "2.4.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "5a7474e648ee5c3f02b70313f7a26184"
+            },
+            "2.4.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "5a7474e648ee5c3f02b70313f7a26184"
+            },
+            "2.4.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "5a7474e648ee5c3f02b70313f7a26184"
+            },
+            "2.4.3": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "5a7474e648ee5c3f02b70313f7a26184"
+            },
+            "2.5.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "3d2618c90c97386e06297ebd207a8aec"
+            },
+            "2.5.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "3d2618c90c97386e06297ebd207a8aec"
+            },
+            "2.6.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "3c3991e154c7325f67303098f89222e0"
+            },
+            "2.6.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "8f7f216f2637aaeb1cf494e6519749a3"
+            },
+            "2.6.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "8f7f216f2637aaeb1cf494e6519749a3"
+            },
+            "2.7.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "00ee57d1d3dc53b37a75316f79412dbe"
+            },
+            "2.8.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "183f0d17c0213ebcdf695eb261b6254d"
+            },
+            "2.8.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "2511b69908111552129b693aa37c2119"
+            },
+            "3.0.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "00e7949a614bb8759d9f023672331b0c"
+            },
+            "3.0.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "00e7949a614bb8759d9f023672331b0c"
+            },
+            "3.0.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "00e7949a614bb8759d9f023672331b0c"
+            },
+            "3.0.3": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "00e7949a614bb8759d9f023672331b0c"
+            },
+            "3.1.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "8cc1cb09df8739f35cfe497ddb74a820"
+            },
+            "3.1.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "8cc1cb09df8739f35cfe497ddb74a820"
+            },
+            "3.1.4": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "1e1eda2731f35a50e33ed095c9060102"
+            },
+            "3.2.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "6054f1acb00f7df2f8d7beef900ceb83"
+            },
+            "3.2.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "6054f1acb00f7df2f8d7beef900ceb83"
+            },
+            "3.2.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "6054f1acb00f7df2f8d7beef900ceb83"
+            },
+            "3.3.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "7d7404b70be1aa029f4000a53e1e20df"
+            },
+            "3.3.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "a618ca653a5b5a5ef546c01195b318fa"
+            },
+            "3.4.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "aa19011ca3736c431e9f90a09de9eed2"
+            },
+            "3.4.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "21610f8ae97792b608cb3637c2dada78"
+            },
+            "3.5.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "dfbb708be73a8ab06389afa3ab003e08"
+            },
+            "3.5.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "dfbb708be73a8ab06389afa3ab003e08"
+            },
+            "3.5.3": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "dfbb708be73a8ab06389afa3ab003e08"
+            },
+            "3.6.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "75db7f44b32fea8fcb552a49fcffff8b"
+            },
+            "3.6.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "75db7f44b32fea8fcb552a49fcffff8b"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.0/resources",
+              "md5": "aeabc0f9411d7fb67d610d0e1743a1c1"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.1/resources",
+              "md5": "d5422ce2469b872a2415e0ef7252d491"
+            },
+            "3.7.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.7.2/resources",
+              "md5": "e9f0660092d3a47d6aee7bd5797e85df"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/common/3.8.0/resources",
+              "md5": "85c2cd571b0039b6ff29564371db0e20"
+            }
+          },
+          "hd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "3d0ddedd4209e0819acf87deec20bee6"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.0/resources",
+              "md5": "b70ab3ec4040db5d237f35455f631f14"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.1/resources",
+              "md5": "f46c556445df8e3f0c2437a2d39db09e"
+            },
+            "3.7.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.7.2/resources",
+              "md5": "96c1005a05f5065ff18ac77129bad195"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/hd/3.8.0/resources",
+              "md5": "c2d022fa66e5ad0d2c89555d95da4f38"
+            }
+          },
+          "sd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "6f26c7afcc71bbdd9882c4cd5b0d356f"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/sd/3.7.0/resources",
+              "md5": "5e7648387a0b29a5e09552dbc3403e5a"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/sd/3.7.1/resources",
+              "md5": "f25cbc121fa15f20369ca215ec2fdaba"
+            },
+            "3.7.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/sd/3.7.2/resources",
+              "md5": "7b72171a3aee877599877c0d448588fe"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/sd/3.8.0/resources",
+              "md5": "9cd5d4e24da9fa77ac776524491966e0"
+            }
+          },
+          "uhd": {
+            "0.0.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/d25033c8831643a89d658797f1b177a7/zip",
+              "md5": "c974159e9850e21f10279fe1adce43d5"
+            },
+            "3.7.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/uhd/3.7.0/resources",
+              "md5": "743e12d28a5952d0f31cfcac051f002e"
+            },
+            "3.7.1": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/uhd/3.7.1/resources",
+              "md5": "bfc175b396afaa9c0ab5cdf17996fe33"
+            },
+            "3.7.2": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/uhd/3.7.2/resources",
+              "md5": "1a318afcf55be3e26d3b1847e0200f1e"
+            },
+            "3.8.0": {
+              "base_path": "launcher/game/G153/50004/4.0.0/dc0ef69fe9b9420384602b0608f51e2b/uhd/3.8.0/resources",
+              "md5": "bc270d8c76e23272c6a46048e9af8789"
+            }
+          }
+        },
+        "qualities": {
+          "HD": {
+            "path": "global/predownload/HD.json",
+            "sha256": "8cb125425ea8d881de9d320a44e2abe26ee39ffa94ba4f9093488f8c7442cb5e"
+          },
+          "SD": {
+            "path": "global/predownload/SD.json",
+            "sha256": "00d90e2f2e47c9431571448f8150f60cf1cbdf88b81c569f1dedd4ae1301e95b"
+          },
+          "UHD": {
+            "path": "global/predownload/UHD.json",
+            "sha256": "b6f321af57942311ee986c61fef26cbdd7e3addbda9bdd11ca4a79d99c336376"
+          }
+        },
+        "version": "4.0.0"
       }
     }
   },
