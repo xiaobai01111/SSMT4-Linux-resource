@@ -27,6 +27,12 @@
         "version": "4.7.0"
       },
       "installFolder": "Star Rail Games",
+      "predownload": {
+        "path": "global/predownload.json",
+        "sha256": "9d69014188cda5df38e6efcaafb8fbfdde3743acbf10f0b86db944654bee4392",
+        "size": 9544,
+        "version": "4.8.0"
+      },
       "publisherBiz": "hkrpg_global",
       "publisherGameId": "4ziysqXOQ8"
     }

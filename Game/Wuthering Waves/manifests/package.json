@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "ae120a6ce59751ca34c51e194e40bf0820682c2f3a6f91e05b4da01a8cc7bdb5",
+      "sha256": "d46eb3359883659a049e746ab748879b57e787e6745157fc7088870984f86cd5",
       "size": 4283
     },
     {
@@ -17,53 +17,53 @@
     },
     {
       "path": "manifests/index.json",
-      "sha256": "4b60430c80c20bd55c696aa59533dc0ebd71d9d0cdf5e6d2a5822cf76c7d6d68",
+      "sha256": "8fb50ff83750f95df8d92f965168c97ba5090fc21cd78f8a8b7caf993d2c9ef7",
       "size": 2411
     },
     {
       "path": "manifests/releases/bilibili/HD.json",
-      "sha256": "a0277bd71f49b54865cfcfdfeb52fe38cebc33aa02959fd5f2fe4a2bb10f9abb",
-      "size": 823822
+      "sha256": "536855a4c31fe9a85682d929012f9e89d9e33166ef5dfe825a1a6bf85420b3ec",
+      "size": 813633
     },
     {
       "path": "manifests/releases/bilibili/SD.json",
-      "sha256": "5732ecc77d300c2370d1852c424c01984bfe86f4fe54900551ba2e9271b5985d",
-      "size": 823793
+      "sha256": "cf9e2944a85503937af30c4f884856e58dcc697598dc7ec5bdc678011fddc0bf",
+      "size": 813604
     },
     {
       "path": "manifests/releases/bilibili/UHD.json",
-      "sha256": "37246cd9ced256e7a889a0e24c002c7448c3d024c4cc90878b110837621522d7",
-      "size": 824671
+      "sha256": "3b0a016cc5e692a3ed974795ffa1fec53e09b22052362fba723323afc8823fc3",
+      "size": 814538
     },
     {
       "path": "manifests/releases/cn/HD.json",
-      "sha256": "e25572382d9c53a52eda7eb4030805bad871dfd401960b0da4cf615a758df67c",
-      "size": 756891
+      "sha256": "8e9fa111e62b932e86df189deb6f5b9157f747af8e41aa6b9c6ed47a2120b437",
+      "size": 746702
     },
     {
       "path": "manifests/releases/cn/SD.json",
-      "sha256": "894cfe936e6625ccf4532efa0752148141b7b8e81fbfc8828150d84b1abf08e9",
-      "size": 756862
+      "sha256": "6f398b095c91df680e57786e23345f3b7892cc97b24fb638f19de6bc712b2a43",
+      "size": 746673
     },
     {
       "path": "manifests/releases/cn/UHD.json",
-      "sha256": "8ef328c55e1cc73caa701a9ee7c26c1fdc1abb5ec9679b2d1749ad9655182e40",
-      "size": 757740
+      "sha256": "f63ea00a457af0f3c20f6cfdae0106adf0ef914fb760554f61771dbb2faad118",
+      "size": 747607
     },
     {
       "path": "manifests/releases/global/HD.json",
-      "sha256": "111cdccc819bb1328ccb12d6457fb26714b4337707e68edd0e582a6ca3602fe3",
-      "size": 689642
+      "sha256": "a510127c638734a48b658e804ab5115ff6ac30319a2562b46a71e47f511fc8b7",
+      "size": 680254
     },
     {
       "path": "manifests/releases/global/SD.json",
-      "sha256": "4704fc1dec8d7c821cfe8eb1f3bedc9a46486530f66b1ee3b2e68fc5d2fc58fe",
-      "size": 689613
+      "sha256": "be769d989dc4450f29377c772713684a858273305656a656c1478bea42be9301",
+      "size": 680225
     },
     {
       "path": "manifests/releases/global/UHD.json",
-      "sha256": "1e57df8639bd8a41fd6a279438af54d3c6617a7ab0a3167e5ebfd2e720c8ef2d",
-      "size": 690491
+      "sha256": "58d6a7fa3d79dc360a00876fce97a93dc3ff4e56f4a678dd9525f2b5516db3a6",
+      "size": 681159
     }
   ],
   "id": "wuthering-waves",
