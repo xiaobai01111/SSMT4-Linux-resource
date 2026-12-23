@@ -5,16 +5,16 @@
   "install": {
     "components": [
       {
-        "chunkPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC",
-        "manifest": "manifests/sophon/6110fa9c21b26d52920107fb5e71d9d2.zst",
-        "unpackedBytes": 15295671,
-        "unpackedMd5": "6110fa9c21b26d52920107fb5e71d9d2"
+        "chunkPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J",
+        "manifest": "manifests/sophon/f96b4779b59103c1eacb8a69487b9896.zst",
+        "unpackedBytes": 15369616,
+        "unpackedMd5": "f96b4779b59103c1eacb8a69487b9896"
       },
       {
-        "chunkPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC",
-        "manifest": "manifests/sophon/538657f961efa5766813f93b24963fb4.zst",
-        "unpackedBytes": 1640633,
-        "unpackedMd5": "538657f961efa5766813f93b24963fb4"
+        "chunkPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J",
+        "manifest": "manifests/sophon/bab92492677e569b02b055697b70127b.zst",
+        "unpackedBytes": 1669295,
+        "unpackedMd5": "bab92492677e569b02b055697b70127b"
       }
     ],
     "kind": "sophon"
@@ -23,7 +23,7 @@
   "selection": {
     "channel": "cn",
     "quality": "",
-    "version": "4.7.0"
+    "version": "4.8.0"
   },
   "type": "game-install-target"
 }

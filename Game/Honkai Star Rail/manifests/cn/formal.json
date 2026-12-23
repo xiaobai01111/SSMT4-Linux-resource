@@ -5,14 +5,14 @@
       "categoryType": "CATEGORY_TYPE_RESOURCE",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J"
       },
       "manifest": {
-        "compressedBytes": 7842325,
+        "compressedBytes": 7876124,
         "compression": "zstd",
-        "unpackedBytes": 15295671,
-        "unpackedMd5": "6110fa9c21b26d52920107fb5e71d9d2",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_0e4269e70b1ad07e_6110fa9c21b26d52920107fb5e71d9d2"
+        "unpackedBytes": 15369616,
+        "unpackedMd5": "f96b4779b59103c1eacb8a69487b9896",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J/manifest_0ad3576e936f5820_f96b4779b59103c1eacb8a69487b9896"
       },
       "matchingField": "game",
       "name": "正式环境-游戏包体",
@@ -20,10 +20,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 96071,
-        "compressedBytes": 103377164480,
-        "fileCount": 11580,
-        "unpackedBytes": 105915142069
+        "chunkCount": 96413,
+        "compressedBytes": 103603688830,
+        "fileCount": 11794,
+        "unpackedBytes": 106181818979
       }
     },
     {
@@ -31,14 +31,14 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J"
       },
       "manifest": {
-        "compressedBytes": 857061,
+        "compressedBytes": 872219,
         "compression": "zstd",
-        "unpackedBytes": 1640633,
-        "unpackedMd5": "538657f961efa5766813f93b24963fb4",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_d661cb6b87d9177d_538657f961efa5766813f93b24963fb4"
+        "unpackedBytes": 1669295,
+        "unpackedMd5": "bab92492677e569b02b055697b70127b",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J/manifest_8f3663b4d5079e52_bab92492677e569b02b055697b70127b"
       },
       "matchingField": "zh-cn",
       "name": "正式环境-中文语音包",
@@ -46,10 +46,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 10951,
-        "compressedBytes": 12614513978,
-        "fileCount": 350,
-        "unpackedBytes": 12633174396
+        "chunkCount": 11144,
+        "compressedBytes": 12843134324,
+        "fileCount": 354,
+        "unpackedBytes": 12862620320
       }
     },
     {
@@ -57,14 +57,14 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J"
       },
       "manifest": {
-        "compressedBytes": 1042647,
+        "compressedBytes": 1063299,
         "compression": "zstd",
-        "unpackedBytes": 1982948,
-        "unpackedMd5": "17e27e86e8c125fe5fdf0654cfe9d913",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_4ea0efd4ec903433_17e27e86e8c125fe5fdf0654cfe9d913"
+        "unpackedBytes": 2021793,
+        "unpackedMd5": "611b22cff256592b2c4206d39d16a10d",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J/manifest_d9e015ff7edcdd86_611b22cff256592b2c4206d39d16a10d"
       },
       "matchingField": "en-us",
       "name": "正式环境-英语语音包",
@@ -72,10 +72,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 13314,
-        "compressedBytes": 15322525874,
-        "fileCount": 350,
-        "unpackedBytes": 15413893040
+        "chunkCount": 13577,
+        "compressedBytes": 15632048945,
+        "fileCount": 354,
+        "unpackedBytes": 15724481953
       }
     },
     {
@@ -83,14 +83,14 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J"
       },
       "manifest": {
-        "compressedBytes": 1071450,
+        "compressedBytes": 1090568,
         "compression": "zstd",
-        "unpackedBytes": 2037541,
-        "unpackedMd5": "f3a0dd773aaa81884162e43914802abb",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_5dcf20a8b89c6d06_f3a0dd773aaa81884162e43914802abb"
+        "unpackedBytes": 2073485,
+        "unpackedMd5": "aa0238e245201ac7a8d1031ac120168b",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J/manifest_239bd781a34f6047_aa0238e245201ac7a8d1031ac120168b"
       },
       "matchingField": "ja-jp",
       "name": "正式环境-日语语音包",
@@ -98,10 +98,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 13688,
-        "compressedBytes": 15632523451,
-        "fileCount": 350,
-        "unpackedBytes": 15832656038
+        "chunkCount": 13931,
+        "compressedBytes": 15929142163,
+        "fileCount": 354,
+        "unpackedBytes": 16132536908
       }
     },
     {
@@ -109,14 +109,14 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/chunks/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J"
       },
       "manifest": {
-        "compressedBytes": 869489,
+        "compressedBytes": 886720,
         "compression": "zstd",
-        "unpackedBytes": 1662850,
-        "unpackedMd5": "841f5ca2186abebbcf3bd8854a9af42b",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/jtxaUnbtOZLC/manifest_c0431fe18031980c_841f5ca2186abebbcf3bd8854a9af42b"
+        "unpackedBytes": 1695067,
+        "unpackedMd5": "b2a34cafe5e31205d1c25f1f46787988",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/4aQgvvi32W4J/manifest_101eedcb355f8961_b2a34cafe5e31205d1c25f1f46787988"
       },
       "matchingField": "ko-kr",
       "name": "正式环境-韩语语音包",
@@ -124,10 +124,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 11119,
-        "compressedBytes": 12563438186,
-        "fileCount": 350,
-        "unpackedBytes": 12798556374
+        "chunkCount": 11337,
+        "compressedBytes": 12803183128,
+        "fileCount": 354,
+        "unpackedBytes": 13042486628
       }
     }
   ],
@@ -260,22 +260,22 @@
       "categoryType": "CATEGORY_TYPE_RESOURCE",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10054"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/10054"
       },
       "fromVersions": {
-        "4.6.0": {
-          "chunkCount": 91,
-          "compressedBytes": 5823936268,
-          "fileCount": 11580,
-          "unpackedBytes": 5823936268
+        "4.7.0": {
+          "chunkCount": 68,
+          "compressedBytes": 4306250502,
+          "fileCount": 11794,
+          "unpackedBytes": 4306250502
         }
       },
       "manifest": {
-        "compressedBytes": 437126,
+        "compressedBytes": 473134,
         "compression": "zstd",
-        "unpackedBytes": 1892937,
-        "unpackedMd5": "1495f7743cbd6512f9aa96c11601539f",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_b662972e2f1c8c78_1495f7743cbd6512f9aa96c11601539f"
+        "unpackedBytes": 2077003,
+        "unpackedMd5": "fd8d21aa1a05fbf8af653fc5475170ad",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/manifest_1abd24603f3ea5f3_fd8d21aa1a05fbf8af653fc5475170ad"
       },
       "matchingField": "game",
       "name": "正式环境-游戏包体",
@@ -288,22 +288,22 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10055"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/10055"
       },
       "fromVersions": {
-        "4.6.0": {
+        "4.7.0": {
           "chunkCount": 3,
-          "compressedBytes": 219180076,
-          "fileCount": 350,
-          "unpackedBytes": 219180076
+          "compressedBytes": 227141133,
+          "fileCount": 354,
+          "unpackedBytes": 227141133
         }
       },
       "manifest": {
-        "compressedBytes": 11650,
+        "compressedBytes": 11419,
         "compression": "zstd",
-        "unpackedBytes": 88079,
-        "unpackedMd5": "89e9431085ad31106a78fdb03f2f3820",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_fe10a9cba362ff40_89e9431085ad31106a78fdb03f2f3820"
+        "unpackedBytes": 85942,
+        "unpackedMd5": "4f2957d772b656fa0717e07b0b3fd644",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/manifest_4a2b149ba0ed8d1e_4f2957d772b656fa0717e07b0b3fd644"
       },
       "matchingField": "zh-cn",
       "name": "正式环境-中文语音包",
@@ -316,22 +316,22 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10056"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/10056"
       },
       "fromVersions": {
-        "4.6.0": {
-          "chunkCount": 4,
-          "compressedBytes": 301332976,
-          "fileCount": 350,
-          "unpackedBytes": 301332976
+        "4.7.0": {
+          "chunkCount": 3,
+          "compressedBytes": 306400994,
+          "fileCount": 354,
+          "unpackedBytes": 306400994
         }
       },
       "manifest": {
-        "compressedBytes": 11558,
+        "compressedBytes": 11520,
         "compression": "zstd",
-        "unpackedBytes": 85008,
-        "unpackedMd5": "ecc8c348b1ec80a34478887a200a6be8",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_94aaee532ec422a7_ecc8c348b1ec80a34478887a200a6be8"
+        "unpackedBytes": 85050,
+        "unpackedMd5": "1d9189c07e090e098c775b8788381b53",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/manifest_abe91388739d3f44_1d9189c07e090e098c775b8788381b53"
       },
       "matchingField": "en-us",
       "name": "正式环境-英语语音包",
@@ -344,22 +344,22 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10057"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/10057"
       },
       "fromVersions": {
-        "4.6.0": {
+        "4.7.0": {
           "chunkCount": 3,
-          "compressedBytes": 274228889,
-          "fileCount": 350,
-          "unpackedBytes": 274228889
+          "compressedBytes": 294086358,
+          "fileCount": 354,
+          "unpackedBytes": 294086358
         }
       },
       "manifest": {
-        "compressedBytes": 11592,
+        "compressedBytes": 11417,
         "compression": "zstd",
-        "unpackedBytes": 85495,
-        "unpackedMd5": "91695149efd09e3460b5612df3019a18",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_6266d539baa9ada2_91695149efd09e3460b5612df3019a18"
+        "unpackedBytes": 84480,
+        "unpackedMd5": "4fab45543b31abdb580100ffc26bb2fd",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/manifest_5742162494df9b2d_4fab45543b31abdb580100ffc26bb2fd"
       },
       "matchingField": "ja-jp",
       "name": "正式环境-日语语音包",
@@ -372,22 +372,22 @@
       "categoryType": "CATEGORY_TYPE_AUDIO",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/10058"
+        "urlPrefix": "https://autopatchcn.bhsr.com/client/sophon/diffs/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/10058"
       },
       "fromVersions": {
-        "4.6.0": {
+        "4.7.0": {
           "chunkCount": 3,
-          "compressedBytes": 232178858,
-          "fileCount": 350,
-          "unpackedBytes": 232178858
+          "compressedBytes": 239902753,
+          "fileCount": 354,
+          "unpackedBytes": 239902753
         }
       },
       "manifest": {
-        "compressedBytes": 12179,
+        "compressedBytes": 11912,
         "compression": "zstd",
-        "unpackedBytes": 89529,
-        "unpackedMd5": "5102942a51466c4e6efba976df86907a",
-        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261030/4.7.0/a5DGInxRg4Xo/manifest_d2e61402a94c5852_5102942a51466c4e6efba976df86907a"
+        "unpackedBytes": 87373,
+        "unpackedMd5": "8a51ebe5fb16bb22d0ceaea1eff42287",
+        "url": "https://autopatchcn.bhsr.com/client/sophon/manifests/cxi9zq9xwjk0/20261211/4.8.0/mFKkYspS12wA/manifest_e6c02a0ac5b0edde_8a51ebe5fb16bb22d0ceaea1eff42287"
       },
       "matchingField": "ko-kr",
       "name": "正式环境-韩语语音包",
@@ -397,5 +397,5 @@
     }
   ],
   "protocol": "sophon",
-  "version": "4.7.0"
+  "version": "4.8.0"
 }

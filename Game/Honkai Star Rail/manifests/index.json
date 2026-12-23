@@ -6,18 +6,18 @@
       "selection": {
         "channel": "cn",
         "quality": "",
-        "version": "4.7.0"
+        "version": "4.8.0"
       },
-      "sha256": "24daa9437476e91a1e2787298a27dd81147e916185ca5c83309b1d78f6096179"
+      "sha256": "f9c930a4ad5ee1e6434f9b9a126f6a7073b7f637a63225dd19430f7f1290b079"
     },
     {
       "path": "manifests/releases/global/default.quality.json",
       "selection": {
         "channel": "global",
         "quality": "",
-        "version": "4.7.0"
+        "version": "4.8.0"
       },
-      "sha256": "dabec6396ef0ff1ed3a7a53ee2643d523da26bfb2d969a5f188865c29c336973"
+      "sha256": "9d89d775fe26755ae721c9cb959bcc8d9040746df4656bc713ee81d4d2d6c201"
     }
   ],
   "schema": 2,

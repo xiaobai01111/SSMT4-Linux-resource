@@ -1,0 +1,58 @@
+{
+  "components": [
+    {
+      "categoryId": "10175",
+      "categoryType": "CATEGORY_TYPE_RESOURCE",
+      "chunks": {
+        "compression": "zstd",
+        "urlPrefix": "https://autopatchkr.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/QOR31Da5POuq"
+      },
+      "manifest": {
+        "compressedBytes": 105602,
+        "compression": "zstd",
+        "unpackedBytes": 208861,
+        "unpackedMd5": "c9ebdbdabc84c6d46dc197155c41cb31",
+        "url": "https://autopatchkr.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/QOR31Da5POuq/manifest_aa03f3bd42408e83_c9ebdbdabc84c6d46dc197155c41cb31"
+      },
+      "matchingField": "game",
+      "name": "【新】【KR】游戏资源-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ],
+      "stats": {
+        "chunkCount": 1296,
+        "compressedBytes": 872573023,
+        "fileCount": 271,
+        "unpackedBytes": 1412489519
+      }
+    },
+    {
+      "categoryId": "10180",
+      "categoryType": "CATEGORY_TYPE_RESOURCE",
+      "chunks": {
+        "compression": "zstd",
+        "urlPrefix": "https://autopatchkr.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/QOR31Da5POuq"
+      },
+      "manifest": {
+        "compressedBytes": 2364053,
+        "compression": "zstd",
+        "unpackedBytes": 4404248,
+        "unpackedMd5": "fbdb0478ab7339654f0fec8c13e1cab4",
+        "url": "https://autopatchkr.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/QOR31Da5POuq/manifest_a8b3b904e1d98c32_fbdb0478ab7339654f0fec8c13e1cab4"
+      },
+      "matchingField": "asb",
+      "name": "【KR】ASB-外网",
+      "scenarios": [
+        "CATEGORY_SCENARIO_FULL"
+      ],
+      "stats": {
+        "chunkCount": 29764,
+        "compressedBytes": 31762720763,
+        "fileCount": 838,
+        "unpackedBytes": 34854190836
+      }
+    }
+  ],
+  "protocol": "sophon",
+  "version": "9.2.0"
+}

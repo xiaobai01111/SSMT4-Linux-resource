@@ -4,17 +4,11 @@
       "entry": "StarRail.exe",
       "formal": {
         "path": "cn/formal.json",
-        "sha256": "356dae90f37748631ff264c91b2c049f88ca7a62cb5dcd78173410306f1b7dde",
+        "sha256": "659f55e1b498f9f25d53deeee6da2b5e89068ca483d1f29096af506680d96e55",
         "size": 14412,
-        "version": "4.7.0"
-      },
-      "installFolder": "Star Rail Game",
-      "predownload": {
-        "path": "cn/predownload.json",
-        "sha256": "69131e79dc6537d6dbef128f75cdf86d5b059d3cbda03abb129c5be0b9107829",
-        "size": 9444,
         "version": "4.8.0"
       },
+      "installFolder": "Star Rail Game",
       "publisherBiz": "hkrpg_cn",
       "publisherGameId": "64kMb5iAWu"
     },
@@ -22,17 +16,11 @@
       "entry": "StarRail.exe",
       "formal": {
         "path": "global/formal.json",
-        "sha256": "6a093782dd65d2a4f16932cc311e477378b49887466f940eef4369c0bf6ccc5a",
+        "sha256": "68393f9db05a78893a3e68c15901d99db04692a5ef6ab4df001b2f4531b68f77",
         "size": 14688,
-        "version": "4.7.0"
-      },
-      "installFolder": "Star Rail Games",
-      "predownload": {
-        "path": "global/predownload.json",
-        "sha256": "9d69014188cda5df38e6efcaafb8fbfdde3743acbf10f0b86db944654bee4392",
-        "size": 9544,
         "version": "4.8.0"
       },
+      "installFolder": "Star Rail Games",
       "publisherBiz": "hkrpg_global",
       "publisherGameId": "4ziysqXOQ8"
     }

@@ -5,16 +5,16 @@
   "install": {
     "components": [
       {
-        "chunkPrefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261030/4.7.0/83LId4LQZKoD",
-        "manifest": "manifests/sophon/38615c5752d4bdeb90700ad54e5a54b1.zst",
-        "unpackedBytes": 15298561,
-        "unpackedMd5": "38615c5752d4bdeb90700ad54e5a54b1"
+        "chunkPrefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+        "manifest": "manifests/sophon/c8c6f4e5c58c2fb5135fac24c535a4ca.zst",
+        "unpackedBytes": 15370043,
+        "unpackedMd5": "c8c6f4e5c58c2fb5135fac24c535a4ca"
       },
       {
-        "chunkPrefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261030/4.7.0/83LId4LQZKoD",
-        "manifest": "manifests/sophon/17e27e86e8c125fe5fdf0654cfe9d913.zst",
-        "unpackedBytes": 1982948,
-        "unpackedMd5": "17e27e86e8c125fe5fdf0654cfe9d913"
+        "chunkPrefix": "https://autopatchos.starrails.com/client/sophon/chunks/cxi9x2wxybk0/20261211/4.8.0/YDPwEaoFeN1r",
+        "manifest": "manifests/sophon/611b22cff256592b2c4206d39d16a10d.zst",
+        "unpackedBytes": 2021793,
+        "unpackedMd5": "611b22cff256592b2c4206d39d16a10d"
       }
     ],
     "kind": "sophon"
@@ -23,7 +23,7 @@
   "selection": {
     "channel": "global",
     "quality": "",
-    "version": "4.7.0"
+    "version": "4.8.0"
   },
   "type": "game-install-target"
 }

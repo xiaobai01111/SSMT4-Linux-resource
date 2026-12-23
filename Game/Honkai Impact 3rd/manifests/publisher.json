@@ -21,6 +21,12 @@
         "version": "9.1.0"
       },
       "installFolder": "Honkai Impact 3rd game",
+      "predownload": {
+        "path": "global/predownload.json",
+        "sha256": "1e78f4e12540531fde3626f91f229de6bb6c2de142790e41528a122eae72c6f9",
+        "size": 1960,
+        "version": "9.2.0"
+      },
       "publisherBiz": "bh3_global",
       "publisherGameId": "5TIVvvcwtM"
     },
@@ -33,6 +39,12 @@
         "version": "9.1.0"
       },
       "installFolder": "Houkai3rd game",
+      "predownload": {
+        "path": "jp/predownload.json",
+        "sha256": "f25bd870b265fe368a4d3273e65543e5937df075de666bb0e599c85f8f4b9597",
+        "size": 1954,
+        "version": "9.2.0"
+      },
       "publisherBiz": "bh3_global",
       "publisherGameId": "g0mMIvshDb"
     },
@@ -45,6 +57,12 @@
         "version": "9.1.0"
       },
       "installFolder": "Honkai Impact 3rd kr game",
+      "predownload": {
+        "path": "kr/predownload.json",
+        "sha256": "952d8a9f7bf26ea82e6e1dade202e88afa4e06c9944ee4e0788f6572c9f5cf06",
+        "size": 1954,
+        "version": "9.2.0"
+      },
       "publisherBiz": "bh3_global",
       "publisherGameId": "uxB4MC7nzC"
     },
@@ -57,6 +75,12 @@
         "version": "9.1.0"
       },
       "installFolder": "Honkai Impact 3 game",
+      "predownload": {
+        "path": "sea/predownload.json",
+        "sha256": "efee30348e97e01d777d7b254c8273aa7ab58968172d77f92281cdb88461cb0e",
+        "size": 1956,
+        "version": "9.2.0"
+      },
       "publisherBiz": "bh3_global",
       "publisherGameId": "bxPTXSET5t"
     },
@@ -69,6 +93,12 @@
         "version": "9.1.0"
       },
       "installFolder": "Honkai Impact 3rd asia game",
+      "predownload": {
+        "path": "tw/predownload.json",
+        "sha256": "c1a31cc4c6ab29cf37aa0868e487170b58239df8bbd5f0e9b52c2393c65c4ae5",
+        "size": 1962,
+        "version": "9.2.0"
+      },
       "publisherBiz": "bh3_global",
       "publisherGameId": "wkE5P5WsIf"
     }
