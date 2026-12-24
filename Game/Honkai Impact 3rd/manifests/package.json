@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "sources.toml",
-      "sha256": "bc778e0125472407975add79299622d5a276ae1e20c8552ac8e1854b909dd439",
+      "sha256": "4dd73218590bc08ebc3a54e6dbe68a17b1212bdb701a078911811668797eac98",
       "size": 4218
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "manifests/index.json",
-      "sha256": "541e216dbeb659f1febb7db47e973184672503b9dcf1a930ba888231a19029d1",
+      "sha256": "f95a46ae2ea7521c914feb11711f6d726d0461b902116c558b9cee4739137f6f",
       "size": 1673
     },
     {
@@ -27,33 +27,28 @@
     },
     {
       "path": "manifests/releases/global/default.quality.json",
-      "sha256": "0be88ffb03f8b0a3250b580ae1d4bdfc6485892ee32df5ce6f81331f9d3418f6",
+      "sha256": "e2b0eda71e6608a54e0f3917ef400657d321c74d2e0308ce1a737693d49ebbcd",
       "size": 913
     },
     {
       "path": "manifests/releases/jp/default.quality.json",
-      "sha256": "10ccd30b0f8c6bb52a471ab48097910967ddfbd32ec07a8688ae7a40320725cd",
+      "sha256": "b284e8a1be4bc733983dc05ebe4092d4ef32f00985e909a55ac7c15afec3a788",
       "size": 907
     },
     {
       "path": "manifests/releases/kr/default.quality.json",
-      "sha256": "119c9e9fce2df40ff89ed5e807622d526a34aa664ca1efa9576538a7a090e316",
+      "sha256": "637ff6d30e6f34bd5f0c958a76c5fc8f1011c3dced7d52e11cd2ffdbc041a8fd",
       "size": 907
     },
     {
       "path": "manifests/releases/sea/default.quality.json",
-      "sha256": "8e6d71040ebd029fe62af408d3293f8ed24cc1a661daed26f0e0bbc7ddf8c6a9",
+      "sha256": "ee4743faf9fceb3f02ba0fbf5aff84a93dc393e285070ed6e53bbcc07cdcf180",
       "size": 908
     },
     {
       "path": "manifests/releases/tw/default.quality.json",
-      "sha256": "ca4ecb44709cd2ea3d39318dbe4cd5c9bbae971191b58255be1fad66f53a3093",
+      "sha256": "f48131d261e55af246064dc49ab4a1c2de9a0d0f7840a67d2d83290d1f5fb0c1",
       "size": 911
-    },
-    {
-      "path": "manifests/sophon/022a404a92ff01c74feb0c35921c6e04.zst",
-      "sha256": "f4d6e8cb0216960b4ef1a1f13e7aa775de4d8c5e60e5a1743ae599ef60860590",
-      "size": 2385982
     },
     {
       "path": "manifests/sophon/088e8629b4b8bc21d5a201a628f75545.zst",
@@ -61,44 +56,44 @@
       "size": 2347544
     },
     {
-      "path": "manifests/sophon/094fd6f62976785fde06c73b4f3d2b1f.zst",
-      "sha256": "445777a2cd6934842670a4a77b4afbbf8ecfc0a18f46d8514176cd98615b678c",
-      "size": 2312354
+      "path": "manifests/sophon/2268bdbd344a5ade79d869db0813f3e8.zst",
+      "sha256": "68926e018ad4d473262812a7539c052301538271a1643ce7f4f297de8b9ee388",
+      "size": 106586
     },
     {
-      "path": "manifests/sophon/114412bee1711a32bc75f04713ec44ce.zst",
-      "sha256": "ab383a6bd2b4dafb1e6a771fed3a962c2a953e0fdf6667a990cc55b2f68d4175",
-      "size": 106294
+      "path": "manifests/sophon/2a6d866691ce40b5ebaee0f1c7411eee.zst",
+      "sha256": "e48beb5def0e16b73bcc81013ba6288a41b88abf87e364b167fa7a34d3498b55",
+      "size": 2443804
     },
     {
-      "path": "manifests/sophon/1ecb213b82d56d1c43a9b7742493fb71.zst",
-      "sha256": "a67d90291ff8e4394c658fb1ca9ed1fc83b90cb57fcb3753be5e891ae9beb538",
-      "size": 104732
+      "path": "manifests/sophon/7dda54270161321951f55b0cb30031a4.zst",
+      "sha256": "495b08b994132678b9e3a685fd01884f49070855e743d6a94c821520680e7247",
+      "size": 105238
     },
     {
-      "path": "manifests/sophon/4097dbbb08b3931dd48531682a9a277c.zst",
-      "sha256": "1d4a307091f372f8065ef6e55c5a993dc52a711bfd972a6703a9119978c2c93e",
-      "size": 110522
+      "path": "manifests/sophon/9b27d59b93ae692f52f61df359833470.zst",
+      "sha256": "57f5c6d3502b73e5d891266ee63ab65bbba82040ec7e730793187464d147cd83",
+      "size": 110888
     },
     {
-      "path": "manifests/sophon/5fac572b66a2e59bdffe3fbf3641a2ef.zst",
-      "sha256": "c5f09c07e672be7ead7a5187444beac155a70992ad2ccb3bf5171cfd2cb2f57f",
-      "size": 2328934
+      "path": "manifests/sophon/b97e1d3fbe9ee2337acf4a1e5436e929.zst",
+      "sha256": "e7ea03aa7e8d9d02fedc848af46e407e4a027204b07db1e46459fa822500a83d",
+      "size": 2423267
     },
     {
-      "path": "manifests/sophon/8995cc9d5338be0ecd1a41b3ea39e85b.zst",
-      "sha256": "2d0be645c737848f0873c3e0328e52503029a2f2f456286ee734e89e75da742d",
-      "size": 2406972
+      "path": "manifests/sophon/c9ebdbdabc84c6d46dc197155c41cb31.zst",
+      "sha256": "6a6e39ebb0aa833e77c0a5bea37c8d97ce420c44cf0f97e7cd6707b63ff90fd0",
+      "size": 105602
     },
     {
-      "path": "manifests/sophon/ad1e5601d72b35cc9762fe4dfa5078a7.zst",
-      "sha256": "1854e1fc4be268b2721e8bf88e759c24c5b6518734fd6ed13e7b7d091b235a4f",
-      "size": 104554
+      "path": "manifests/sophon/cd92a3dfe3dc35a50c65b21161a8aa6b.zst",
+      "sha256": "f4cd641b2e9ac7565b4ed1fb65372efba9b7c8f549df5fde77199a67379ff0a7",
+      "size": 2365283
     },
     {
-      "path": "manifests/sophon/dd931a31d0d936463113e0f0311c4d9e.zst",
-      "sha256": "aa9b4b39e57cfa27d4fd75bff1fe3f75cccb57531816ed198bf0d4f9a23ea071",
-      "size": 106143
+      "path": "manifests/sophon/cdf107acfff43615adb88a895cb185ac.zst",
+      "sha256": "ad5822bd325e7e1a6ffdc319f883e6483c340d13c61b201478c0f9c3acb27307",
+      "size": 2348274
     },
     {
       "path": "manifests/sophon/dee7a377dec0f0c8257bf72518ee3530.zst",
@@ -106,9 +101,14 @@
       "size": 125202
     },
     {
-      "path": "manifests/sophon/ee9d634d2263bb88f8774a968e8e92f0.zst",
-      "sha256": "e729d3421936f20c93102b6fb82ae467241919b1ad932d78b5aefefe0c33594e",
-      "size": 2329750
+      "path": "manifests/sophon/e253a8c926ee974eea5192a477e25398.zst",
+      "sha256": "8ac01060b2ee6f5b7cbe2be865d94642397c2b1c5dcf2c8bacb018e70979177b",
+      "size": 106480
+    },
+    {
+      "path": "manifests/sophon/fbdb0478ab7339654f0fec8c13e1cab4.zst",
+      "sha256": "8e669d5943acd520fc8857776fe63ef4301191770bf420e8f1ea57bf8657cb5a",
+      "size": 2364053
     }
   ],
   "id": "honkai-impact-3rd",

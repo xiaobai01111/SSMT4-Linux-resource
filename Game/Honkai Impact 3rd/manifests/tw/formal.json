@@ -5,14 +5,14 @@
       "categoryType": "CATEGORY_TYPE_RESOURCE",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchasia.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261014/9.1.0/c1m55Dbp3dCu"
+        "urlPrefix": "https://autopatchasia.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/fSh9AahaZgnt"
       },
       "manifest": {
-        "compressedBytes": 104554,
+        "compressedBytes": 105238,
         "compression": "zstd",
-        "unpackedBytes": 207992,
-        "unpackedMd5": "ad1e5601d72b35cc9762fe4dfa5078a7",
-        "url": "https://autopatchasia.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261014/9.1.0/c1m55Dbp3dCu/manifest_dcadbbb2998c39af_ad1e5601d72b35cc9762fe4dfa5078a7"
+        "unpackedBytes": 208490,
+        "unpackedMd5": "7dda54270161321951f55b0cb30031a4",
+        "url": "https://autopatchasia.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/fSh9AahaZgnt/manifest_70657b192988f965_7dda54270161321951f55b0cb30031a4"
       },
       "matchingField": "game",
       "name": "【新】【TW】游戏资源-外网",
@@ -20,10 +20,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 1290,
-        "compressedBytes": 879326178,
-        "fileCount": 270,
-        "unpackedBytes": 1402151864
+        "chunkCount": 1293,
+        "compressedBytes": 881549063,
+        "fileCount": 271,
+        "unpackedBytes": 1420464460
       }
     },
     {
@@ -31,14 +31,14 @@
       "categoryType": "CATEGORY_TYPE_RESOURCE",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchasia.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261014/9.1.0/c1m55Dbp3dCu"
+        "urlPrefix": "https://autopatchasia.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/fSh9AahaZgnt"
       },
       "manifest": {
-        "compressedBytes": 2329750,
+        "compressedBytes": 2365283,
         "compression": "zstd",
-        "unpackedBytes": 4338903,
-        "unpackedMd5": "ee9d634d2263bb88f8774a968e8e92f0",
-        "url": "https://autopatchasia.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261014/9.1.0/c1m55Dbp3dCu/manifest_934c17497e116be7_ee9d634d2263bb88f8774a968e8e92f0"
+        "unpackedBytes": 4406070,
+        "unpackedMd5": "cd92a3dfe3dc35a50c65b21161a8aa6b",
+        "url": "https://autopatchasia.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/fSh9AahaZgnt/manifest_c00f84accda80697_cd92a3dfe3dc35a50c65b21161a8aa6b"
       },
       "matchingField": "asb",
       "name": "【TW】ASB-外网",
@@ -46,10 +46,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 29330,
-        "compressedBytes": 31349241263,
-        "fileCount": 811,
-        "unpackedBytes": 34391652098
+        "chunkCount": 29776,
+        "compressedBytes": 31779683301,
+        "fileCount": 838,
+        "unpackedBytes": 34870244305
       }
     }
   ],
@@ -67,5 +67,5 @@
     "version": "9.1.0"
   },
   "protocol": "sophon",
-  "version": "9.1.0"
+  "version": "9.2.0"
 }

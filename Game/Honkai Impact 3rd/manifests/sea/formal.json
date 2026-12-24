@@ -5,14 +5,14 @@
       "categoryType": "CATEGORY_TYPE_RESOURCE",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchos.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261014/9.1.0/j0O5C3ukOIoA"
+        "urlPrefix": "https://autopatchos.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/hYOlgI3nzLA4"
       },
       "manifest": {
-        "compressedBytes": 106143,
+        "compressedBytes": 106586,
         "compression": "zstd",
-        "unpackedBytes": 210687,
-        "unpackedMd5": "dd931a31d0d936463113e0f0311c4d9e",
-        "url": "https://autopatchos.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261014/9.1.0/j0O5C3ukOIoA/manifest_a8303e526105b088_dd931a31d0d936463113e0f0311c4d9e"
+        "unpackedBytes": 210801,
+        "unpackedMd5": "2268bdbd344a5ade79d869db0813f3e8",
+        "url": "https://autopatchos.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/hYOlgI3nzLA4/manifest_988f6cd760089c0b_2268bdbd344a5ade79d869db0813f3e8"
       },
       "matchingField": "game",
       "name": "【新】【SEA】游戏资源-外网",
@@ -21,9 +21,9 @@
       ],
       "stats": {
         "chunkCount": 1309,
-        "compressedBytes": 887210265,
-        "fileCount": 270,
-        "unpackedBytes": 1422204874
+        "compressedBytes": 889257878,
+        "fileCount": 271,
+        "unpackedBytes": 1440519922
       }
     },
     {
@@ -31,14 +31,14 @@
       "categoryType": "CATEGORY_TYPE_RESOURCE",
       "chunks": {
         "compression": "zstd",
-        "urlPrefix": "https://autopatchos.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261014/9.1.0/j0O5C3ukOIoA"
+        "urlPrefix": "https://autopatchos.honkaiimpact3.com/ptpublic/rel/chunk/chunks/ely3gl46n56o/20261216/9.2.0/hYOlgI3nzLA4"
       },
       "manifest": {
-        "compressedBytes": 2406972,
+        "compressedBytes": 2443804,
         "compression": "zstd",
-        "unpackedBytes": 4491052,
-        "unpackedMd5": "8995cc9d5338be0ecd1a41b3ea39e85b",
-        "url": "https://autopatchos.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261014/9.1.0/j0O5C3ukOIoA/manifest_412e2113d7b04958_8995cc9d5338be0ecd1a41b3ea39e85b"
+        "unpackedBytes": 4561095,
+        "unpackedMd5": "2a6d866691ce40b5ebaee0f1c7411eee",
+        "url": "https://autopatchos.honkaiimpact3.com/ptpublic/rel/chunk/manifests/ely3gl46n56o/20261216/9.2.0/hYOlgI3nzLA4/manifest_1d38c17ad14e35fc_2a6d866691ce40b5ebaee0f1c7411eee"
       },
       "matchingField": "asb",
       "name": "【SEA】ASB-外网",
@@ -46,10 +46,10 @@
         "CATEGORY_SCENARIO_FULL"
       ],
       "stats": {
-        "chunkCount": 30359,
-        "compressedBytes": 32474642764,
-        "fileCount": 838,
-        "unpackedBytes": 35609008590
+        "chunkCount": 30825,
+        "compressedBytes": 32929897823,
+        "fileCount": 865,
+        "unpackedBytes": 36114135435
       }
     }
   ],
@@ -67,5 +67,5 @@
     "version": "9.1.0"
   },
   "protocol": "sophon",
-  "version": "9.1.0"
+  "version": "9.2.0"
 }

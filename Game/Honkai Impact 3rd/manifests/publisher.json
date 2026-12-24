@@ -16,17 +16,11 @@
       "entry": "BH3.exe",
       "formal": {
         "path": "global/formal.json",
-        "sha256": "52d9f3789958d7ea5476127e94f39296b0406abcedd1a81b32403ba2484f6262",
+        "sha256": "3b9b2e4509cd2abd688956895a55a394d58f975611069b75591a90adb003a6a9",
         "size": 2369,
-        "version": "9.1.0"
-      },
-      "installFolder": "Honkai Impact 3rd game",
-      "predownload": {
-        "path": "global/predownload.json",
-        "sha256": "1e78f4e12540531fde3626f91f229de6bb6c2de142790e41528a122eae72c6f9",
-        "size": 1960,
         "version": "9.2.0"
       },
+      "installFolder": "Honkai Impact 3rd game",
       "publisherBiz": "bh3_global",
       "publisherGameId": "5TIVvvcwtM"
     },
@@ -34,17 +28,11 @@
       "entry": "BH3.exe",
       "formal": {
         "path": "jp/formal.json",
-        "sha256": "e995357d0dccbe03121e0497374e881cec39f8902b78a3d0e30c661fad53d912",
+        "sha256": "75f1a939dfe52a6751c163a1ce52e9a51a424872f5513a9a713d3adf2bfeab1a",
         "size": 2361,
-        "version": "9.1.0"
-      },
-      "installFolder": "Houkai3rd game",
-      "predownload": {
-        "path": "jp/predownload.json",
-        "sha256": "f25bd870b265fe368a4d3273e65543e5937df075de666bb0e599c85f8f4b9597",
-        "size": 1954,
         "version": "9.2.0"
       },
+      "installFolder": "Houkai3rd game",
       "publisherBiz": "bh3_global",
       "publisherGameId": "g0mMIvshDb"
     },
@@ -52,17 +40,11 @@
       "entry": "BH3.exe",
       "formal": {
         "path": "kr/formal.json",
-        "sha256": "4637df4616529623cca48a7d83ebbf5cda4982fe7915c169a286730e35a5be22",
+        "sha256": "e775dc7eebe085596511fcf0526d6f32e096ab503c5701e19b2379404a7927e5",
         "size": 2361,
-        "version": "9.1.0"
-      },
-      "installFolder": "Honkai Impact 3rd kr game",
-      "predownload": {
-        "path": "kr/predownload.json",
-        "sha256": "952d8a9f7bf26ea82e6e1dade202e88afa4e06c9944ee4e0788f6572c9f5cf06",
-        "size": 1954,
         "version": "9.2.0"
       },
+      "installFolder": "Honkai Impact 3rd kr game",
       "publisherBiz": "bh3_global",
       "publisherGameId": "uxB4MC7nzC"
     },
@@ -70,17 +52,11 @@
       "entry": "BH3.exe",
       "formal": {
         "path": "sea/formal.json",
-        "sha256": "6e3c09d0f0c6fafe778d7c6daa5ec6fdc173abea1ec2615416d4357b8c531ca5",
+        "sha256": "59a7264dbe9b51fe6c6c4d3010d1938dce773d4ccb96cfa872846de84941c709",
         "size": 2369,
-        "version": "9.1.0"
-      },
-      "installFolder": "Honkai Impact 3 game",
-      "predownload": {
-        "path": "sea/predownload.json",
-        "sha256": "efee30348e97e01d777d7b254c8273aa7ab58968172d77f92281cdb88461cb0e",
-        "size": 1956,
         "version": "9.2.0"
       },
+      "installFolder": "Honkai Impact 3 game",
       "publisherBiz": "bh3_global",
       "publisherGameId": "bxPTXSET5t"
     },
@@ -88,17 +64,11 @@
       "entry": "BH3.exe",
       "formal": {
         "path": "tw/formal.json",
-        "sha256": "f3aa6232c1fcc5066ab8529713281c5b0eca70e4f61b18312b317ee9c42b2d20",
+        "sha256": "5dd2cef8680e0bb267e302cadb2de02c066f078f81323927e3a79fc5e82ba32d",
         "size": 2371,
-        "version": "9.1.0"
-      },
-      "installFolder": "Honkai Impact 3rd asia game",
-      "predownload": {
-        "path": "tw/predownload.json",
-        "sha256": "c1a31cc4c6ab29cf37aa0868e487170b58239df8bbd5f0e9b52c2393c65c4ae5",
-        "size": 1962,
         "version": "9.2.0"
       },
+      "installFolder": "Honkai Impact 3rd asia game",
       "publisherBiz": "bh3_global",
       "publisherGameId": "wkE5P5WsIf"
     }
